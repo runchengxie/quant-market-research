@@ -78,3 +78,16 @@ def test_unknown_industry_and_invalid_keys():
     p.loc[0, 'size_score'] = np.inf
     with pytest.raises(ValueError, match='finite size'):
         build_target_support(p)
+
+
+def test_formation_eligibility_preserves_original_size_cohort_and_missing_reason():
+    p=panel()
+    p['formation_eligible']=True
+    p.loc[0,'formation_eligible']=False
+    targets,support,_=build_target_support(p,eligibility_column='formation_eligible')
+    s=support.query("scope=='smallest_20pct'").iloc[0]
+    assert s.original_cohort_count==6
+    assert s.common_signal_count==5
+    assert s.missing_signal_count==0
+    assert s.eligibility_rejected_count==1
+    assert 'S06' not in set(targets.query("scope=='smallest_20pct'").symbol)

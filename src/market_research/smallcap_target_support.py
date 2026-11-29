@@ -10,7 +10,7 @@ FACTORS = ('size_score', 'lowvol_score', 'activity_20d_score')
 ARMS = ('benchmark', 'exclude_high_turnover', 'low_turnover')
 
 
-def build_target_support(panel: pd.DataFrame):
+def build_target_support(panel: pd.DataFrame, *, eligibility_column: str | None = None):
     """Return security targets, support and aggregate formation diagnostics.
 
     Scores are archived, not PIT certified. Increasing low-turnover score means
@@ -21,7 +21,15 @@ def build_target_support(panel: pd.DataFrame):
     required = ['trade_date', 'symbol', 'industry_l1', 'signal_low_turnover', *FACTORS]
     if set(required) - set(panel):
         raise ValueError('missing target-support columns')
+    if eligibility_column is not None:
+        required.append(eligibility_column)
+        if eligibility_column not in panel:
+            raise ValueError('missing eligibility column')
     frame = panel[required].copy()
+    if eligibility_column is not None:
+        if any(not isinstance(v, (bool, np.bool_)) for v in frame[eligibility_column].dropna().unique()):
+            raise ValueError('eligibility must be boolean or unknown')
+        frame[eligibility_column] = frame[eligibility_column].astype('boolean')
     frame['trade_date'] = pd.to_datetime(frame.trade_date, errors='raise')
     if frame.empty or frame[['trade_date', 'symbol']].isna().any().any():
         raise ValueError('empty panel or missing keys')
@@ -43,11 +51,15 @@ def build_target_support(panel: pd.DataFrame):
             sd = day[factor].std(ddof=0)
             day[factor] = (day[factor] - day[factor].mean()) / sd if sd > 0 else np.nan
         for scope, cohort in [('all', day), ('smallest_20pct', day.loc[small])]:
-            common = cohort.loc[cohort.signal_low_turnover.notna()].copy()
+            eligible = (cohort[eligibility_column].fillna(False) if eligibility_column is not None
+                        else pd.Series(True,index=cohort.index))
+            common = cohort.loc[cohort.signal_low_turnover.notna() & eligible].copy()
             n = len(common)
             key_date = date.date().isoformat()
             record = {'date': key_date, 'scope': scope, 'original_cohort_count': len(cohort),
-                      'common_signal_count': n, 'missing_signal_count': len(cohort) - n,
+                      'common_signal_count': n,
+                      'missing_signal_count': int(cohort.signal_low_turnover.isna().sum()),
+                      'eligibility_rejected_count': int((~eligible).sum()),
                       'signal_coverage': n / len(cohort) if len(cohort) else np.nan,
                       'status': 'supported' if n >= 5 else 'insufficient_support'}
             support.append(record)
