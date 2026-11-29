@@ -12,9 +12,9 @@ The machine-readable source is [task-registry.json](task-registry.json). Waiting
 | --- | --- | --- | --- | --- |
 | [SC-001](#sc-001) | P0 | Done (bounded deliverable) | Identify retained source versions | — |
 | [SC-002](#sc-002) | P0 | Partial | Resolve the 120-session replay discrepancy | SC-001 |
-| [SC-003](#sc-003) | P0 | Waiting for evidence | Certify historical membership | SC-001 |
+| [SC-003](#sc-003) | P0 | Partial | Certify historical membership | SC-001 |
 | [SC-004](#sc-004) | P0 | Partial | Reconcile prices and corporate actions | SC-001 |
-| [SC-005](#sc-005) | P0 | Waiting for evidence | Fix missing-price and delisting treatment | SC-003, SC-004 |
+| [SC-005](#sc-005) | P0 | Partial | Fix missing-price and delisting treatment | SC-003, SC-004 |
 | [SC-006](#sc-006) | P0 | Done (bounded deliverable) | Specify the common timing contract | SC-001 |
 | [SC-007](#sc-007) | P0 | Done (bounded deliverable) | Build matched three-arm target support | SC-001 |
 | [SC-008](#sc-008) | P0 | Partial | Extend the shared share/cash ledger | SC-006, SC-007 |
@@ -33,7 +33,7 @@ The machine-readable source is [task-registry.json](task-registry.json). Waiting
 | [SC-021](#sc-021) | P1 | Partial | Predefine pressure events and controls | SC-001 |
 | [SC-022](#sc-022) | P1 | Waiting for evidence | Replay frozen-cohort stress exits | SC-003, SC-005, SC-008, SC-019, SC-021 |
 | [SC-023](#sc-023) | P2 | Waiting for evidence | Map capital, participation and exit capacity | SC-020, SC-022 |
-| [SC-024](#sc-024) | P2 | Waiting for evidence | Audit historical financial coverage | SC-003 |
+| [SC-024](#sc-024) | P2 | Partial | Audit historical financial coverage | SC-003 |
 | [SC-025](#sc-025) | P2 | Waiting for evidence | Run market-characteristic ablations | SC-009, SC-010, SC-016 |
 | [SC-026](#sc-026) | P2 | Waiting for evidence | Test quality and valuation incrementally | SC-024, SC-025 |
 | [SC-027](#sc-027) | P0 | Partial | Draft one timestamped prospective protocol | SC-001 |
@@ -66,13 +66,15 @@ Evidence: [source 1](https://github.com/runchengxie/quant-market-research/blob/m
 <a id="sc-003"></a>
 ## SC-003 · Certify historical membership
 
-P0 · Waiting for evidence · quant-market-data-platform
+P0 · Partial · quant-market-data-platform
 
 Acceptance: Each formation membership has dated source/version, ST, listing and trading-eligibility evidence.
 
 Next action: Audit the historical membership release and keep unresolved classifications.
 
-Unmet gate: Archived scores alone do not certify historical eligibility.
+Unmet gate: Input diagnostics are complete; historical knowledge, full account valuation and executable performance remain unverified.
+
+Evidence: [source 1](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/experiments/smallcap-input-admission-20261129.md)
 
 <a id="sc-004"></a>
 ## SC-004 · Reconcile prices and corporate actions
@@ -83,18 +85,22 @@ Acceptance: Raw/adjusted prices, shares and cash reconcile across splits, divide
 
 Next action: Prioritize unresolved 2008–2016 jumps and retain unmatched events.
 
-Evidence: [source 1](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/factors/smallcap-style-attribution.md)
+Unmet gate: Input diagnostics are complete; historical knowledge, full account valuation and executable performance remain unverified.
+
+Evidence: [source 1](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/factors/smallcap-style-attribution.md) · [source 2](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/experiments/smallcap-input-admission-20261129.md)
 
 <a id="sc-005"></a>
 ## SC-005 · Fix missing-price and delisting treatment
 
-P0 · Waiting for evidence · quant-market-research
+P0 · Partial · quant-market-research
 
 Acceptance: Every selected holding remains in the ledger; unknown valuations are never silently zeroed or replaced.
 
 Next action: Bind interval valuation and settlement policies to an auditable source release.
 
-Unmet gate: Complete historical terminal valuations and interval coverage are not yet certified.
+Unmet gate: Input diagnostics are complete; historical knowledge, full account valuation and executable performance remain unverified.
+
+Evidence: [source 1](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/experiments/smallcap-input-admission-20261129.md)
 
 <a id="sc-006"></a>
 ## SC-006 · Specify the common timing contract
@@ -127,7 +133,9 @@ Acceptance: Reconcile positions, cash, fees, actions, failures and terminal valu
 
 Next action: Reuse the existing ledger pilot; gate extension on timing and historical inputs.
 
-Evidence: [source 1](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/factors/smallcap-style-attribution.md)
+Unmet gate: Input diagnostics are complete; historical knowledge, full account valuation and executable performance remain unverified.
+
+Evidence: [source 1](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/factors/smallcap-style-attribution.md) · [source 2](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/experiments/smallcap-input-admission-20261129.md)
 
 <a id="sc-009"></a>
 ## SC-009 · Compare three matched net long-only accounts
@@ -149,7 +157,9 @@ Acceptance: Document lag, unit, sign, clipping, standardization universe and cov
 
 Next action: Separate archived proxies from newly reproducible size/beta/volatility/liquidity descriptors.
 
-Evidence: [source 1](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/factors/smallcap-style-attribution.md)
+Unmet gate: Input diagnostics are complete; historical knowledge, full account valuation and executable performance remain unverified.
+
+Evidence: [source 1](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/factors/smallcap-style-attribution.md) · [source 2](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/experiments/smallcap-input-admission-20261129.md)
 
 <a id="sc-011"></a>
 ## SC-011 · Recover historical industry vintages
@@ -204,7 +214,9 @@ Acceptance: Common support/date comparisons separate low volatility, activity, i
 
 Next action: Pair the three-arm accounts with ablation and control-order sensitivities.
 
-Evidence: [source 1](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/factors/low-turnover.md) · [source 2](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/experiments/smallcap-target-support-20261128.md)
+Unmet gate: Input diagnostics are complete; historical knowledge, full account valuation and executable performance remain unverified.
+
+Evidence: [source 1](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/factors/low-turnover.md) · [source 2](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/experiments/smallcap-target-support-20261128.md) · [source 3](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/experiments/smallcap-input-admission-20261129.md)
 
 <a id="sc-016"></a>
 ## SC-016 · Evaluate head calibration and monotonicity
@@ -226,7 +238,9 @@ Acceptance: Compare a predeclared grid under matched risk/cost/eligibility and r
 
 Next action: Extend existing exposure-only K comparisons after net-account admission.
 
-Evidence: [source 1](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/factors/smallcap-style-attribution.md)
+Unmet gate: Input diagnostics are complete; historical knowledge, full account valuation and executable performance remain unverified.
+
+Evidence: [source 1](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/factors/smallcap-style-attribution.md) · [source 2](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/experiments/smallcap-input-admission-20261129.md)
 
 <a id="sc-018"></a>
 ## SC-018 · Separate holding buffers from signal smoothing
@@ -248,7 +262,9 @@ Acceptance: Decisions, arrival quotes, trades, fees and unfilled inventory share
 
 Next action: Extend the two-date fitness review without claiming universal coverage.
 
-Evidence: [source 1](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/factors/smallcap-style-attribution.md)
+Unmet gate: Input diagnostics are complete; historical knowledge, full account valuation and executable performance remain unverified.
+
+Evidence: [source 1](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/factors/smallcap-style-attribution.md) · [source 2](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/experiments/smallcap-input-admission-20261129.md)
 
 <a id="sc-020"></a>
 ## SC-020 · Estimate matched cost scenarios and calibration
@@ -297,13 +313,15 @@ Unmet gate: Capacity depends on admitted execution and stress evidence.
 <a id="sc-024"></a>
 ## SC-024 · Audit historical financial coverage
 
-P2 · Waiting for evidence · quant-market-data-platform
+P2 · Partial · quant-market-data-platform
 
 Acceptance: Announcement-dated versions and loss/negative-equity/missing-report rules cover the intended microcap universe.
 
 Next action: Measure coverage by date and size; retain the restricted post-2020 quality sample separately.
 
-Unmet gate: Existing quality diagnostics mainly cover post-2020 top-800 stocks.
+Unmet gate: Input diagnostics are complete; historical knowledge, full account valuation and executable performance remain unverified.
+
+Evidence: [source 1](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/experiments/smallcap-input-admission-20261129.md)
 
 <a id="sc-025"></a>
 ## SC-025 · Run market-characteristic ablations

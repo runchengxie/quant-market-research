@@ -20,6 +20,7 @@ def main():
     if out==repo or repo in out.parents:
         raise ValueError('external output required')
     out.mkdir(parents=True,exist_ok=False)
+    input_hashes={str(f):sha(f) for f in [a.panel,a.member_flags]}
     source=pd.read_parquet(a.panel)
     f=pd.read_parquet(a.member_flags)
     # The full-universe benchmark contains every finite raw-score member.
@@ -38,6 +39,8 @@ def main():
     metrics.to_csv(out/'formation-metrics.csv',index=False)
     numeric=[c for c in metrics if c not in ['date','scope','arm']]
     metrics.groupby(['scope','arm'])[numeric].mean().reset_index().to_csv(out/'summary.csv',index=False)
+    if any(sha(Path(f))!=h for f,h in input_hashes.items()):
+        raise ValueError('input changed during read')
     result={'schema':'smallcap.reconstructed-targets.v1','input_panel_sha256':sha(a.panel),
             'formation_flags_sha256':sha(a.member_flags),
             'formations':int(targets.date.nunique()),'groups':int(metrics.shape[0]),

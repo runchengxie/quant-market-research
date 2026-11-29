@@ -20,6 +20,7 @@ def main():
     if out==repo or repo in out.parents:
         raise ValueError('external output required')
     out.mkdir(parents=True,exist_ok=False)
+    input_hashes={str(f):sha(f) for f in [a.targets,a.member_flags]}
     t=pd.read_parquet(a.targets)
     t['date']=pd.to_datetime(t.date).dt.strftime('%Y%m%d')
     f=pd.read_parquet(a.member_flags).query("scope=='all' and arm=='benchmark'")
@@ -32,6 +33,8 @@ def main():
     numeric=[c for c in g if c not in ['date','scope','arm']]
     grouped=g.groupby(['scope','arm'])[numeric]
     grouped.mean().join(grouped.count().add_suffix('_valid_groups')).reset_index().to_csv(out/'summary.csv',index=False)
+    if any(sha(Path(f))!=h for f,h in input_hashes.items()):
+        raise ValueError('input changed during read')
     (out/'receipt.json').write_text(json.dumps({'schema':'smallcap.reweighted-admission.v1',
       'target_sha256':sha(a.targets),'member_flags_sha256':sha(a.member_flags),
       'groups':len(g),'censored_groups':int(g.censored.sum()),

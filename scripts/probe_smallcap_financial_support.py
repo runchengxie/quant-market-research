@@ -22,6 +22,7 @@ def main():
     if out==repo or repo in out.parents:
         raise ValueError('external output required')
     out.mkdir(parents=True,exist_ok=False)
+    input_hashes={str(f):sha(f) for f in [a.targets]}
     files=sorted((a.financial_root/'data').rglob('*.parquet'))
     fingerprints={str(f):sha(f) for f in files}
     target=pd.read_parquet(a.targets)
@@ -55,6 +56,8 @@ def main():
     pd.DataFrame(rows).to_csv(out/'group-support.csv',index=False)
     summary=pd.DataFrame(rows).groupby(['scope','arm'])[['disclosure_only_weight','observed_vintage_weight']].mean().reset_index()
     summary.to_csv(out/'summary.csv',index=False)
+    if any(sha(Path(f))!=h for f,h in input_hashes.items()):
+        raise ValueError('input changed during read')
     receipt={'schema':'smallcap.financial-support.v1','target_sha256':sha(a.targets),
         'runner_sha256':sha(Path(__file__)),
         'implementation_sha256':sha(repo/'src/market_research/smallcap_financial_support.py'),
