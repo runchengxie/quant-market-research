@@ -1,7 +1,7 @@
 {
   "schema": "smallcap.entry-accounts-reviewed.v1",
   "reviewedOn": "2026-11-29",
-  "implementationRevision": "daa5dfdb30a36049506ffcdfafa0c0966e1b6a67",
+  "implementationRevision": "015919f79ee7f32834f63b6d37a30100010367aa",
   "providerRevision": "be616e6ba4b225222f7c335e37051545c4a63759",
   "providerMode": "clean source core+SDK, not installed release admission",
   "formations": 137,
@@ -115,5 +115,7 @@
     "Raw-open fills, fractional shares, zero financing and proportional0/10bps fees are supplied paper assumptions. No board lots, spread, impact, actual commissions or fill matching.",
     "No inherited inventory exists at the open; the pilot neither carries corporate-action entitlements nor sells positions. Multi-day settlement, T+1, delisting and exit recovery remain open.",
     "Engine core+SDK is source-bound at the stated revision, not an installed-provider release or broker admission."
-  ]
+  ],
+  "maxQuantityReconciliationErrorShares": 0.0,
+  "maxFillFeeReconciliationErrorCny": 2.2737367544323206e-10
 }
