@@ -55,8 +55,8 @@
       "position_budget_ratio_100m_1pct_valid_dates": 134,
       "position_budget_ratio_100m_3pct_valid_dates": 134,
       "position_budget_ratio_100m_5pct_valid_dates": 134,
-      "funding_ratio_median": 8.1195122291,
-      "funding_ratio_p95": 19.6778240769
+      "funding_ratio_10m_1pct_median": 8.1195122291,
+      "funding_ratio_10m_1pct_p95": 19.6778240769
     },
     {
       "signal": "raw",
@@ -95,8 +95,8 @@
       "position_budget_ratio_100m_1pct_valid_dates": 134,
       "position_budget_ratio_100m_3pct_valid_dates": 134,
       "position_budget_ratio_100m_5pct_valid_dates": 134,
-      "funding_ratio_median": 7.8366887121,
-      "funding_ratio_p95": 20.6911700105
+      "funding_ratio_10m_1pct_median": 7.8366887121,
+      "funding_ratio_10m_1pct_p95": 20.6911700105
     },
     {
       "signal": "raw",
@@ -135,8 +135,8 @@
       "position_budget_ratio_100m_1pct_valid_dates": 134,
       "position_budget_ratio_100m_3pct_valid_dates": 134,
       "position_budget_ratio_100m_5pct_valid_dates": 134,
-      "funding_ratio_median": 8.958041079,
-      "funding_ratio_p95": 25.8121186489
+      "funding_ratio_10m_1pct_median": 8.958041079,
+      "funding_ratio_10m_1pct_p95": 25.8121186489
     },
     {
       "signal": "raw",
@@ -175,8 +175,8 @@
       "position_budget_ratio_100m_1pct_valid_dates": 134,
       "position_budget_ratio_100m_3pct_valid_dates": 134,
       "position_budget_ratio_100m_5pct_valid_dates": 134,
-      "funding_ratio_median": 8.958041079,
-      "funding_ratio_p95": 25.8121186489
+      "funding_ratio_10m_1pct_median": 8.958041079,
+      "funding_ratio_10m_1pct_p95": 25.8121186489
     },
     {
       "signal": "raw",
@@ -215,8 +215,8 @@
       "position_budget_ratio_100m_1pct_valid_dates": 134,
       "position_budget_ratio_100m_3pct_valid_dates": 134,
       "position_budget_ratio_100m_5pct_valid_dates": 134,
-      "funding_ratio_median": 9.9223612568,
-      "funding_ratio_p95": 30.930580379
+      "funding_ratio_10m_1pct_median": 9.9223612568,
+      "funding_ratio_10m_1pct_p95": 30.930580379
     },
     {
       "signal": "raw",
@@ -255,8 +255,8 @@
       "position_budget_ratio_100m_1pct_valid_dates": 134,
       "position_budget_ratio_100m_3pct_valid_dates": 134,
       "position_budget_ratio_100m_5pct_valid_dates": 134,
-      "funding_ratio_median": 9.9223612568,
-      "funding_ratio_p95": 30.930580379
+      "funding_ratio_10m_1pct_median": 9.9223612568,
+      "funding_ratio_10m_1pct_p95": 30.930580379
     },
     {
       "signal": "raw",
@@ -295,8 +295,8 @@
       "position_budget_ratio_100m_1pct_valid_dates": 134,
       "position_budget_ratio_100m_3pct_valid_dates": 134,
       "position_budget_ratio_100m_5pct_valid_dates": 134,
-      "funding_ratio_median": 3.8402041738,
-      "funding_ratio_p95": 143.8424013432
+      "funding_ratio_10m_1pct_median": 3.8402041738,
+      "funding_ratio_10m_1pct_p95": 143.8424013432
     },
     {
       "signal": "raw",
@@ -335,8 +335,8 @@
       "position_budget_ratio_100m_1pct_valid_dates": 134,
       "position_budget_ratio_100m_3pct_valid_dates": 134,
       "position_budget_ratio_100m_5pct_valid_dates": 134,
-      "funding_ratio_median": 3.9009840031,
-      "funding_ratio_p95": 169.6606998529
+      "funding_ratio_10m_1pct_median": 3.9009840031,
+      "funding_ratio_10m_1pct_p95": 169.6606998529
     },
     {
       "signal": "raw",
@@ -375,8 +375,8 @@
       "position_budget_ratio_100m_1pct_valid_dates": 134,
       "position_budget_ratio_100m_3pct_valid_dates": 134,
       "position_budget_ratio_100m_5pct_valid_dates": 134,
-      "funding_ratio_median": 4.4667300759,
-      "funding_ratio_p95": 98.9655026064
+      "funding_ratio_10m_1pct_median": 4.4667300759,
+      "funding_ratio_10m_1pct_p95": 98.9655026064
     },
     {
       "signal": "raw",
@@ -415,8 +415,8 @@
       "position_budget_ratio_100m_1pct_valid_dates": 134,
       "position_budget_ratio_100m_3pct_valid_dates": 134,
       "position_budget_ratio_100m_5pct_valid_dates": 134,
-      "funding_ratio_median": 4.4988988067,
-      "funding_ratio_p95": 122.2833130656
+      "funding_ratio_10m_1pct_median": 4.4988988067,
+      "funding_ratio_10m_1pct_p95": 122.2833130656
     },
     {
       "signal": "raw",
@@ -455,8 +455,8 @@
       "position_budget_ratio_100m_1pct_valid_dates": 134,
       "position_budget_ratio_100m_3pct_valid_dates": 134,
       "position_budget_ratio_100m_5pct_valid_dates": 134,
-      "funding_ratio_median": 4.9902142629,
-      "funding_ratio_p95": 67.688323304
+      "funding_ratio_10m_1pct_median": 4.9902142629,
+      "funding_ratio_10m_1pct_p95": 67.688323304
     },
     {
       "signal": "raw",
@@ -495,8 +495,8 @@
       "position_budget_ratio_100m_1pct_valid_dates": 134,
       "position_budget_ratio_100m_3pct_valid_dates": 134,
       "position_budget_ratio_100m_5pct_valid_dates": 134,
-      "funding_ratio_median": 5.3615835809,
-      "funding_ratio_p95": 67.688323304
+      "funding_ratio_10m_1pct_median": 5.3615835809,
+      "funding_ratio_10m_1pct_p95": 67.688323304
     },
     {
       "signal": "raw",
@@ -535,8 +535,8 @@
       "position_budget_ratio_100m_1pct_valid_dates": 134,
       "position_budget_ratio_100m_3pct_valid_dates": 134,
       "position_budget_ratio_100m_5pct_valid_dates": 134,
-      "funding_ratio_median": 2.5888176663,
-      "funding_ratio_p95": 124.8314439155
+      "funding_ratio_10m_1pct_median": 2.5888176663,
+      "funding_ratio_10m_1pct_p95": 124.8314439155
     },
     {
       "signal": "raw",
@@ -575,8 +575,8 @@
       "position_budget_ratio_100m_1pct_valid_dates": 134,
       "position_budget_ratio_100m_3pct_valid_dates": 134,
       "position_budget_ratio_100m_5pct_valid_dates": 134,
-      "funding_ratio_median": 2.7062719202,
-      "funding_ratio_p95": 151.6377506386
+      "funding_ratio_10m_1pct_median": 2.7062719202,
+      "funding_ratio_10m_1pct_p95": 151.6377506386
     },
     {
       "signal": "raw",
@@ -615,8 +615,8 @@
       "position_budget_ratio_100m_1pct_valid_dates": 134,
       "position_budget_ratio_100m_3pct_valid_dates": 134,
       "position_budget_ratio_100m_5pct_valid_dates": 134,
-      "funding_ratio_median": 3.1448656132,
-      "funding_ratio_p95": 122.8366917549
+      "funding_ratio_10m_1pct_median": 3.1448656132,
+      "funding_ratio_10m_1pct_p95": 122.8366917549
     },
     {
       "signal": "raw",
@@ -655,8 +655,8 @@
       "position_budget_ratio_100m_1pct_valid_dates": 134,
       "position_budget_ratio_100m_3pct_valid_dates": 134,
       "position_budget_ratio_100m_5pct_valid_dates": 134,
-      "funding_ratio_median": 3.157494582,
-      "funding_ratio_p95": 112.4048916274
+      "funding_ratio_10m_1pct_median": 3.157494582,
+      "funding_ratio_10m_1pct_p95": 112.4048916274
     },
     {
       "signal": "raw",
@@ -695,8 +695,8 @@
       "position_budget_ratio_100m_1pct_valid_dates": 134,
       "position_budget_ratio_100m_3pct_valid_dates": 134,
       "position_budget_ratio_100m_5pct_valid_dates": 134,
-      "funding_ratio_median": 3.6142660191,
-      "funding_ratio_p95": 95.5246449055
+      "funding_ratio_10m_1pct_median": 3.6142660191,
+      "funding_ratio_10m_1pct_p95": 95.5246449055
     },
     {
       "signal": "raw",
@@ -735,8 +735,8 @@
       "position_budget_ratio_100m_1pct_valid_dates": 134,
       "position_budget_ratio_100m_3pct_valid_dates": 134,
       "position_budget_ratio_100m_5pct_valid_dates": 134,
-      "funding_ratio_median": 3.6726055251,
-      "funding_ratio_p95": 103.0770683798
+      "funding_ratio_10m_1pct_median": 3.6726055251,
+      "funding_ratio_10m_1pct_p95": 103.0770683798
     },
     {
       "signal": "raw",
@@ -775,8 +775,8 @@
       "position_budget_ratio_100m_1pct_valid_dates": 134,
       "position_budget_ratio_100m_3pct_valid_dates": 134,
       "position_budget_ratio_100m_5pct_valid_dates": 134,
-      "funding_ratio_median": 1.4376428199,
-      "funding_ratio_p95": 81.2066224281
+      "funding_ratio_10m_1pct_median": 1.4376428199,
+      "funding_ratio_10m_1pct_p95": 81.2066224281
     },
     {
       "signal": "raw",
@@ -815,8 +815,8 @@
       "position_budget_ratio_100m_1pct_valid_dates": 134,
       "position_budget_ratio_100m_3pct_valid_dates": 134,
       "position_budget_ratio_100m_5pct_valid_dates": 134,
-      "funding_ratio_median": 1.4243192476,
-      "funding_ratio_p95": 81.2066224281
+      "funding_ratio_10m_1pct_median": 1.4243192476,
+      "funding_ratio_10m_1pct_p95": 81.2066224281
     },
     {
       "signal": "raw",
@@ -855,8 +855,8 @@
       "position_budget_ratio_100m_1pct_valid_dates": 134,
       "position_budget_ratio_100m_3pct_valid_dates": 134,
       "position_budget_ratio_100m_5pct_valid_dates": 134,
-      "funding_ratio_median": 1.7847111678,
-      "funding_ratio_p95": 92.9952215035
+      "funding_ratio_10m_1pct_median": 1.7847111678,
+      "funding_ratio_10m_1pct_p95": 92.9952215035
     },
     {
       "signal": "raw",
@@ -895,8 +895,8 @@
       "position_budget_ratio_100m_1pct_valid_dates": 134,
       "position_budget_ratio_100m_3pct_valid_dates": 134,
       "position_budget_ratio_100m_5pct_valid_dates": 134,
-      "funding_ratio_median": 1.7847111678,
-      "funding_ratio_p95": 92.9952215035
+      "funding_ratio_10m_1pct_median": 1.7847111678,
+      "funding_ratio_10m_1pct_p95": 92.9952215035
     },
     {
       "signal": "raw",
@@ -935,8 +935,8 @@
       "position_budget_ratio_100m_1pct_valid_dates": 134,
       "position_budget_ratio_100m_3pct_valid_dates": 134,
       "position_budget_ratio_100m_5pct_valid_dates": 134,
-      "funding_ratio_median": 2.18374416,
-      "funding_ratio_p95": 92.1157885024
+      "funding_ratio_10m_1pct_median": 2.18374416,
+      "funding_ratio_10m_1pct_p95": 92.1157885024
     },
     {
       "signal": "raw",
@@ -975,8 +975,8 @@
       "position_budget_ratio_100m_1pct_valid_dates": 134,
       "position_budget_ratio_100m_3pct_valid_dates": 134,
       "position_budget_ratio_100m_5pct_valid_dates": 134,
-      "funding_ratio_median": 2.18374416,
-      "funding_ratio_p95": 93.6765483621
+      "funding_ratio_10m_1pct_median": 2.18374416,
+      "funding_ratio_10m_1pct_p95": 93.6765483621
     },
     {
       "signal": "raw",
@@ -1015,8 +1015,8 @@
       "position_budget_ratio_100m_1pct_valid_dates": 134,
       "position_budget_ratio_100m_3pct_valid_dates": 134,
       "position_budget_ratio_100m_5pct_valid_dates": 134,
-      "funding_ratio_median": 0.9743709355,
-      "funding_ratio_p95": 54.1377482854
+      "funding_ratio_10m_1pct_median": 0.9743709355,
+      "funding_ratio_10m_1pct_p95": 54.1377482854
     },
     {
       "signal": "raw",
@@ -1055,8 +1055,8 @@
       "position_budget_ratio_100m_1pct_valid_dates": 134,
       "position_budget_ratio_100m_3pct_valid_dates": 134,
       "position_budget_ratio_100m_5pct_valid_dates": 134,
-      "funding_ratio_median": 0.9784625772,
-      "funding_ratio_p95": 54.1377482854
+      "funding_ratio_10m_1pct_median": 0.9784625772,
+      "funding_ratio_10m_1pct_p95": 54.1377482854
     },
     {
       "signal": "raw",
@@ -1095,8 +1095,8 @@
       "position_budget_ratio_100m_1pct_valid_dates": 134,
       "position_budget_ratio_100m_3pct_valid_dates": 134,
       "position_budget_ratio_100m_5pct_valid_dates": 134,
-      "funding_ratio_median": 1.2541197374,
-      "funding_ratio_p95": 67.5223871647
+      "funding_ratio_10m_1pct_median": 1.2541197374,
+      "funding_ratio_10m_1pct_p95": 67.5223871647
     },
     {
       "signal": "raw",
@@ -1135,8 +1135,8 @@
       "position_budget_ratio_100m_1pct_valid_dates": 134,
       "position_budget_ratio_100m_3pct_valid_dates": 134,
       "position_budget_ratio_100m_5pct_valid_dates": 134,
-      "funding_ratio_median": 1.2541197374,
-      "funding_ratio_p95": 67.5223871647
+      "funding_ratio_10m_1pct_median": 1.2541197374,
+      "funding_ratio_10m_1pct_p95": 67.5223871647
     },
     {
       "signal": "raw",
@@ -1175,8 +1175,8 @@
       "position_budget_ratio_100m_1pct_valid_dates": 134,
       "position_budget_ratio_100m_3pct_valid_dates": 134,
       "position_budget_ratio_100m_5pct_valid_dates": 134,
-      "funding_ratio_median": 1.5718478913,
-      "funding_ratio_p95": 78.3650351298
+      "funding_ratio_10m_1pct_median": 1.5718478913,
+      "funding_ratio_10m_1pct_p95": 78.3650351298
     },
     {
       "signal": "raw",
@@ -1215,8 +1215,8 @@
       "position_budget_ratio_100m_1pct_valid_dates": 134,
       "position_budget_ratio_100m_3pct_valid_dates": 134,
       "position_budget_ratio_100m_5pct_valid_dates": 134,
-      "funding_ratio_median": 1.5718478913,
-      "funding_ratio_p95": 78.3650351298
+      "funding_ratio_10m_1pct_median": 1.5718478913,
+      "funding_ratio_10m_1pct_p95": 78.3650351298
     },
     {
       "signal": "raw",
@@ -1255,8 +1255,8 @@
       "position_budget_ratio_100m_1pct_valid_dates": 134,
       "position_budget_ratio_100m_3pct_valid_dates": 134,
       "position_budget_ratio_100m_5pct_valid_dates": 134,
-      "funding_ratio_median": 0.5467669552,
-      "funding_ratio_p95": 27.0688741427
+      "funding_ratio_10m_1pct_median": 0.5467669552,
+      "funding_ratio_10m_1pct_p95": 27.0688741427
     },
     {
       "signal": "raw",
@@ -1295,8 +1295,8 @@
       "position_budget_ratio_100m_1pct_valid_dates": 134,
       "position_budget_ratio_100m_3pct_valid_dates": 134,
       "position_budget_ratio_100m_5pct_valid_dates": 134,
-      "funding_ratio_median": 0.5467669552,
-      "funding_ratio_p95": 27.0688741427
+      "funding_ratio_10m_1pct_median": 0.5467669552,
+      "funding_ratio_10m_1pct_p95": 27.0688741427
     },
     {
       "signal": "raw",
@@ -1335,8 +1335,8 @@
       "position_budget_ratio_100m_1pct_valid_dates": 134,
       "position_budget_ratio_100m_3pct_valid_dates": 134,
       "position_budget_ratio_100m_5pct_valid_dates": 134,
-      "funding_ratio_median": 0.6663874118,
-      "funding_ratio_p95": 37.5093365424
+      "funding_ratio_10m_1pct_median": 0.6663874118,
+      "funding_ratio_10m_1pct_p95": 37.5093365424
     },
     {
       "signal": "raw",
@@ -1375,8 +1375,8 @@
       "position_budget_ratio_100m_1pct_valid_dates": 134,
       "position_budget_ratio_100m_3pct_valid_dates": 134,
       "position_budget_ratio_100m_5pct_valid_dates": 134,
-      "funding_ratio_median": 0.6663874118,
-      "funding_ratio_p95": 37.5093365424
+      "funding_ratio_10m_1pct_median": 0.6663874118,
+      "funding_ratio_10m_1pct_p95": 37.5093365424
     },
     {
       "signal": "raw",
@@ -1415,8 +1415,8 @@
       "position_budget_ratio_100m_1pct_valid_dates": 134,
       "position_budget_ratio_100m_3pct_valid_dates": 134,
       "position_budget_ratio_100m_5pct_valid_dates": 134,
-      "funding_ratio_median": 0.83844629,
-      "funding_ratio_p95": 45.3787875969
+      "funding_ratio_10m_1pct_median": 0.83844629,
+      "funding_ratio_10m_1pct_p95": 45.3787875969
     },
     {
       "signal": "raw",
@@ -1455,8 +1455,8 @@
       "position_budget_ratio_100m_1pct_valid_dates": 134,
       "position_budget_ratio_100m_3pct_valid_dates": 134,
       "position_budget_ratio_100m_5pct_valid_dates": 134,
-      "funding_ratio_median": 0.83844629,
-      "funding_ratio_p95": 45.3787875969
+      "funding_ratio_10m_1pct_median": 0.83844629,
+      "funding_ratio_10m_1pct_p95": 45.3787875969
     },
     {
       "signal": "raw",
@@ -1495,8 +1495,8 @@
       "position_budget_ratio_100m_1pct_valid_dates": 134,
       "position_budget_ratio_100m_3pct_valid_dates": 134,
       "position_budget_ratio_100m_5pct_valid_dates": 134,
-      "funding_ratio_median": 0.4100752164,
-      "funding_ratio_p95": 20.301655607
+      "funding_ratio_10m_1pct_median": 0.4100752164,
+      "funding_ratio_10m_1pct_p95": 20.301655607
     },
     {
       "signal": "raw",
@@ -1535,8 +1535,8 @@
       "position_budget_ratio_100m_1pct_valid_dates": 134,
       "position_budget_ratio_100m_3pct_valid_dates": 134,
       "position_budget_ratio_100m_5pct_valid_dates": 134,
-      "funding_ratio_median": 0.4100752164,
-      "funding_ratio_p95": 20.301655607
+      "funding_ratio_10m_1pct_median": 0.4100752164,
+      "funding_ratio_10m_1pct_p95": 20.301655607
     },
     {
       "signal": "raw",
@@ -1575,8 +1575,8 @@
       "position_budget_ratio_100m_1pct_valid_dates": 134,
       "position_budget_ratio_100m_3pct_valid_dates": 134,
       "position_budget_ratio_100m_5pct_valid_dates": 134,
-      "funding_ratio_median": 0.5193272709,
-      "funding_ratio_p95": 28.8687607339
+      "funding_ratio_10m_1pct_median": 0.5193272709,
+      "funding_ratio_10m_1pct_p95": 28.8687607339
     },
     {
       "signal": "raw",
@@ -1615,8 +1615,8 @@
       "position_budget_ratio_100m_1pct_valid_dates": 134,
       "position_budget_ratio_100m_3pct_valid_dates": 134,
       "position_budget_ratio_100m_5pct_valid_dates": 134,
-      "funding_ratio_median": 0.5193272709,
-      "funding_ratio_p95": 28.8687607339
+      "funding_ratio_10m_1pct_median": 0.5193272709,
+      "funding_ratio_10m_1pct_p95": 28.8687607339
     },
     {
       "signal": "raw",
@@ -1655,8 +1655,8 @@
       "position_budget_ratio_100m_1pct_valid_dates": 134,
       "position_budget_ratio_100m_3pct_valid_dates": 134,
       "position_budget_ratio_100m_5pct_valid_dates": 134,
-      "funding_ratio_median": 0.655521486,
-      "funding_ratio_p95": 35.975542153
+      "funding_ratio_10m_1pct_median": 0.655521486,
+      "funding_ratio_10m_1pct_p95": 35.975542153
     },
     {
       "signal": "raw",
@@ -1695,8 +1695,8 @@
       "position_budget_ratio_100m_1pct_valid_dates": 134,
       "position_budget_ratio_100m_3pct_valid_dates": 134,
       "position_budget_ratio_100m_5pct_valid_dates": 134,
-      "funding_ratio_median": 0.655521486,
-      "funding_ratio_p95": 35.975542153
+      "funding_ratio_10m_1pct_median": 0.655521486,
+      "funding_ratio_10m_1pct_p95": 35.975542153
     },
     {
       "signal": "residual",
@@ -1735,8 +1735,8 @@
       "position_budget_ratio_100m_1pct_valid_dates": 134,
       "position_budget_ratio_100m_3pct_valid_dates": 134,
       "position_budget_ratio_100m_5pct_valid_dates": 134,
-      "funding_ratio_median": 2.6663872764,
-      "funding_ratio_p95": 11.0297046954
+      "funding_ratio_10m_1pct_median": 2.6663872764,
+      "funding_ratio_10m_1pct_p95": 11.0297046954
     },
     {
       "signal": "residual",
@@ -1775,8 +1775,8 @@
       "position_budget_ratio_100m_1pct_valid_dates": 134,
       "position_budget_ratio_100m_3pct_valid_dates": 134,
       "position_budget_ratio_100m_5pct_valid_dates": 134,
-      "funding_ratio_median": 2.6407447733,
-      "funding_ratio_p95": 11.134789763
+      "funding_ratio_10m_1pct_median": 2.6407447733,
+      "funding_ratio_10m_1pct_p95": 11.134789763
     },
     {
       "signal": "residual",
@@ -1815,8 +1815,8 @@
       "position_budget_ratio_100m_1pct_valid_dates": 134,
       "position_budget_ratio_100m_3pct_valid_dates": 134,
       "position_budget_ratio_100m_5pct_valid_dates": 134,
-      "funding_ratio_median": 2.7406553215,
-      "funding_ratio_p95": 11.3465258004
+      "funding_ratio_10m_1pct_median": 2.7406553215,
+      "funding_ratio_10m_1pct_p95": 11.3465258004
     },
     {
       "signal": "residual",
@@ -1855,8 +1855,8 @@
       "position_budget_ratio_100m_1pct_valid_dates": 134,
       "position_budget_ratio_100m_3pct_valid_dates": 134,
       "position_budget_ratio_100m_5pct_valid_dates": 134,
-      "funding_ratio_median": 2.7406553215,
-      "funding_ratio_p95": 11.3465258004
+      "funding_ratio_10m_1pct_median": 2.7406553215,
+      "funding_ratio_10m_1pct_p95": 11.3465258004
     },
     {
       "signal": "residual",
@@ -1895,8 +1895,8 @@
       "position_budget_ratio_100m_1pct_valid_dates": 134,
       "position_budget_ratio_100m_3pct_valid_dates": 134,
       "position_budget_ratio_100m_5pct_valid_dates": 134,
-      "funding_ratio_median": 3.0477925336,
-      "funding_ratio_p95": 11.009636327
+      "funding_ratio_10m_1pct_median": 3.0477925336,
+      "funding_ratio_10m_1pct_p95": 11.009636327
     },
     {
       "signal": "residual",
@@ -1935,8 +1935,8 @@
       "position_budget_ratio_100m_1pct_valid_dates": 134,
       "position_budget_ratio_100m_3pct_valid_dates": 134,
       "position_budget_ratio_100m_5pct_valid_dates": 134,
-      "funding_ratio_median": 3.0477925336,
-      "funding_ratio_p95": 11.009636327
+      "funding_ratio_10m_1pct_median": 3.0477925336,
+      "funding_ratio_10m_1pct_p95": 11.009636327
     },
     {
       "signal": "residual",
@@ -1975,8 +1975,8 @@
       "position_budget_ratio_100m_1pct_valid_dates": 134,
       "position_budget_ratio_100m_3pct_valid_dates": 134,
       "position_budget_ratio_100m_5pct_valid_dates": 134,
-      "funding_ratio_median": 1.3630603479,
-      "funding_ratio_p95": 5.3271536806
+      "funding_ratio_10m_1pct_median": 1.3630603479,
+      "funding_ratio_10m_1pct_p95": 5.3271536806
     },
     {
       "signal": "residual",
@@ -2015,8 +2015,8 @@
       "position_budget_ratio_100m_1pct_valid_dates": 134,
       "position_budget_ratio_100m_3pct_valid_dates": 134,
       "position_budget_ratio_100m_5pct_valid_dates": 134,
-      "funding_ratio_median": 1.3565241356,
-      "funding_ratio_p95": 5.3271536806
+      "funding_ratio_10m_1pct_median": 1.3565241356,
+      "funding_ratio_10m_1pct_p95": 5.3271536806
     },
     {
       "signal": "residual",
@@ -2055,8 +2055,8 @@
       "position_budget_ratio_100m_1pct_valid_dates": 134,
       "position_budget_ratio_100m_3pct_valid_dates": 134,
       "position_budget_ratio_100m_5pct_valid_dates": 134,
-      "funding_ratio_median": 1.4423773666,
-      "funding_ratio_p95": 5.6477889956
+      "funding_ratio_10m_1pct_median": 1.4423773666,
+      "funding_ratio_10m_1pct_p95": 5.6477889956
     },
     {
       "signal": "residual",
@@ -2095,8 +2095,8 @@
       "position_budget_ratio_100m_1pct_valid_dates": 134,
       "position_budget_ratio_100m_3pct_valid_dates": 134,
       "position_budget_ratio_100m_5pct_valid_dates": 134,
-      "funding_ratio_median": 1.4423773666,
-      "funding_ratio_p95": 5.6477889956
+      "funding_ratio_10m_1pct_median": 1.4423773666,
+      "funding_ratio_10m_1pct_p95": 5.6477889956
     },
     {
       "signal": "residual",
@@ -2135,8 +2135,8 @@
       "position_budget_ratio_100m_1pct_valid_dates": 134,
       "position_budget_ratio_100m_3pct_valid_dates": 134,
       "position_budget_ratio_100m_5pct_valid_dates": 134,
-      "funding_ratio_median": 1.5680215637,
-      "funding_ratio_p95": 6.0152337914
+      "funding_ratio_10m_1pct_median": 1.5680215637,
+      "funding_ratio_10m_1pct_p95": 6.0152337914
     },
     {
       "signal": "residual",
@@ -2175,8 +2175,8 @@
       "position_budget_ratio_100m_1pct_valid_dates": 134,
       "position_budget_ratio_100m_3pct_valid_dates": 134,
       "position_budget_ratio_100m_5pct_valid_dates": 134,
-      "funding_ratio_median": 1.5680215637,
-      "funding_ratio_p95": 6.0152337914
+      "funding_ratio_10m_1pct_median": 1.5680215637,
+      "funding_ratio_10m_1pct_p95": 6.0152337914
     },
     {
       "signal": "residual",
@@ -2215,8 +2215,8 @@
       "position_budget_ratio_100m_1pct_valid_dates": 134,
       "position_budget_ratio_100m_3pct_valid_dates": 134,
       "position_budget_ratio_100m_5pct_valid_dates": 134,
-      "funding_ratio_median": 0.9916729735,
-      "funding_ratio_p95": 5.8037028522
+      "funding_ratio_10m_1pct_median": 0.9916729735,
+      "funding_ratio_10m_1pct_p95": 5.8037028522
     },
     {
       "signal": "residual",
@@ -2255,8 +2255,8 @@
       "position_budget_ratio_100m_1pct_valid_dates": 134,
       "position_budget_ratio_100m_3pct_valid_dates": 134,
       "position_budget_ratio_100m_5pct_valid_dates": 134,
-      "funding_ratio_median": 1.007628617,
-      "funding_ratio_p95": 5.2148785567
+      "funding_ratio_10m_1pct_median": 1.007628617,
+      "funding_ratio_10m_1pct_p95": 5.2148785567
     },
     {
       "signal": "residual",
@@ -2295,8 +2295,8 @@
       "position_budget_ratio_100m_1pct_valid_dates": 134,
       "position_budget_ratio_100m_3pct_valid_dates": 134,
       "position_budget_ratio_100m_5pct_valid_dates": 134,
-      "funding_ratio_median": 1.0163173241,
-      "funding_ratio_p95": 5.0893090937
+      "funding_ratio_10m_1pct_median": 1.0163173241,
+      "funding_ratio_10m_1pct_p95": 5.0893090937
     },
     {
       "signal": "residual",
@@ -2335,8 +2335,8 @@
       "position_budget_ratio_100m_1pct_valid_dates": 134,
       "position_budget_ratio_100m_3pct_valid_dates": 134,
       "position_budget_ratio_100m_5pct_valid_dates": 134,
-      "funding_ratio_median": 1.0261262194,
-      "funding_ratio_p95": 5.0893090937
+      "funding_ratio_10m_1pct_median": 1.0261262194,
+      "funding_ratio_10m_1pct_p95": 5.0893090937
     },
     {
       "signal": "residual",
@@ -2375,8 +2375,8 @@
       "position_budget_ratio_100m_1pct_valid_dates": 134,
       "position_budget_ratio_100m_3pct_valid_dates": 134,
       "position_budget_ratio_100m_5pct_valid_dates": 134,
-      "funding_ratio_median": 1.155300522,
-      "funding_ratio_p95": 4.7069058169
+      "funding_ratio_10m_1pct_median": 1.155300522,
+      "funding_ratio_10m_1pct_p95": 4.7069058169
     },
     {
       "signal": "residual",
@@ -2415,8 +2415,8 @@
       "position_budget_ratio_100m_1pct_valid_dates": 134,
       "position_budget_ratio_100m_3pct_valid_dates": 134,
       "position_budget_ratio_100m_5pct_valid_dates": 134,
-      "funding_ratio_median": 1.155300522,
-      "funding_ratio_p95": 4.7069058169
+      "funding_ratio_10m_1pct_median": 1.155300522,
+      "funding_ratio_10m_1pct_p95": 4.7069058169
     },
     {
       "signal": "residual",
@@ -2455,8 +2455,8 @@
       "position_budget_ratio_100m_1pct_valid_dates": 134,
       "position_budget_ratio_100m_3pct_valid_dates": 134,
       "position_budget_ratio_100m_5pct_valid_dates": 134,
-      "funding_ratio_median": 0.6749684782,
-      "funding_ratio_p95": 4.6102965287
+      "funding_ratio_10m_1pct_median": 0.6749684782,
+      "funding_ratio_10m_1pct_p95": 4.6102965287
     },
     {
       "signal": "residual",
@@ -2495,8 +2495,8 @@
       "position_budget_ratio_100m_1pct_valid_dates": 134,
       "position_budget_ratio_100m_3pct_valid_dates": 134,
       "position_budget_ratio_100m_5pct_valid_dates": 134,
-      "funding_ratio_median": 0.6437072489,
-      "funding_ratio_p95": 5.5291706454
+      "funding_ratio_10m_1pct_median": 0.6437072489,
+      "funding_ratio_10m_1pct_p95": 5.5291706454
     },
     {
       "signal": "residual",
@@ -2535,8 +2535,8 @@
       "position_budget_ratio_100m_1pct_valid_dates": 134,
       "position_budget_ratio_100m_3pct_valid_dates": 134,
       "position_budget_ratio_100m_5pct_valid_dates": 134,
-      "funding_ratio_median": 0.6441612264,
-      "funding_ratio_p95": 4.6980391567
+      "funding_ratio_10m_1pct_median": 0.6441612264,
+      "funding_ratio_10m_1pct_p95": 4.6980391567
     },
     {
       "signal": "residual",
@@ -2575,8 +2575,8 @@
       "position_budget_ratio_100m_1pct_valid_dates": 134,
       "position_budget_ratio_100m_3pct_valid_dates": 134,
       "position_budget_ratio_100m_5pct_valid_dates": 134,
-      "funding_ratio_median": 0.6441612264,
-      "funding_ratio_p95": 4.6980391567
+      "funding_ratio_10m_1pct_median": 0.6441612264,
+      "funding_ratio_10m_1pct_p95": 4.6980391567
     },
     {
       "signal": "residual",
@@ -2615,8 +2615,8 @@
       "position_budget_ratio_100m_1pct_valid_dates": 134,
       "position_budget_ratio_100m_3pct_valid_dates": 134,
       "position_budget_ratio_100m_5pct_valid_dates": 134,
-      "funding_ratio_median": 0.7183430189,
-      "funding_ratio_p95": 4.425172194
+      "funding_ratio_10m_1pct_median": 0.7183430189,
+      "funding_ratio_10m_1pct_p95": 4.425172194
     },
     {
       "signal": "residual",
@@ -2655,8 +2655,8 @@
       "position_budget_ratio_100m_1pct_valid_dates": 134,
       "position_budget_ratio_100m_3pct_valid_dates": 134,
       "position_budget_ratio_100m_5pct_valid_dates": 134,
-      "funding_ratio_median": 0.7183430189,
-      "funding_ratio_p95": 4.425172194
+      "funding_ratio_10m_1pct_median": 0.7183430189,
+      "funding_ratio_10m_1pct_p95": 4.425172194
     },
     {
       "signal": "residual",
@@ -2695,8 +2695,8 @@
       "position_budget_ratio_100m_1pct_valid_dates": 134,
       "position_budget_ratio_100m_3pct_valid_dates": 134,
       "position_budget_ratio_100m_5pct_valid_dates": 134,
-      "funding_ratio_median": 0.4927331838,
-      "funding_ratio_p95": 4.1855543458
+      "funding_ratio_10m_1pct_median": 0.4927331838,
+      "funding_ratio_10m_1pct_p95": 4.1855543458
     },
     {
       "signal": "residual",
@@ -2735,8 +2735,8 @@
       "position_budget_ratio_100m_1pct_valid_dates": 134,
       "position_budget_ratio_100m_3pct_valid_dates": 134,
       "position_budget_ratio_100m_5pct_valid_dates": 134,
-      "funding_ratio_median": 0.5871616952,
-      "funding_ratio_p95": 4.1855543458
+      "funding_ratio_10m_1pct_median": 0.5871616952,
+      "funding_ratio_10m_1pct_p95": 4.1855543458
     },
     {
       "signal": "residual",
@@ -2775,8 +2775,8 @@
       "position_budget_ratio_100m_1pct_valid_dates": 134,
       "position_budget_ratio_100m_3pct_valid_dates": 134,
       "position_budget_ratio_100m_5pct_valid_dates": 134,
-      "funding_ratio_median": 0.4877977001,
-      "funding_ratio_p95": 4.1129720886
+      "funding_ratio_10m_1pct_median": 0.4877977001,
+      "funding_ratio_10m_1pct_p95": 4.1129720886
     },
     {
       "signal": "residual",
@@ -2815,8 +2815,8 @@
       "position_budget_ratio_100m_1pct_valid_dates": 134,
       "position_budget_ratio_100m_3pct_valid_dates": 134,
       "position_budget_ratio_100m_5pct_valid_dates": 134,
-      "funding_ratio_median": 0.4877977001,
-      "funding_ratio_p95": 4.1201560512
+      "funding_ratio_10m_1pct_median": 0.4877977001,
+      "funding_ratio_10m_1pct_p95": 4.1201560512
     },
     {
       "signal": "residual",
@@ -2855,8 +2855,8 @@
       "position_budget_ratio_100m_1pct_valid_dates": 134,
       "position_budget_ratio_100m_3pct_valid_dates": 134,
       "position_budget_ratio_100m_5pct_valid_dates": 134,
-      "funding_ratio_median": 0.5432115789,
-      "funding_ratio_p95": 3.9932691027
+      "funding_ratio_10m_1pct_median": 0.5432115789,
+      "funding_ratio_10m_1pct_p95": 3.9932691027
     },
     {
       "signal": "residual",
@@ -2895,8 +2895,8 @@
       "position_budget_ratio_100m_1pct_valid_dates": 134,
       "position_budget_ratio_100m_3pct_valid_dates": 134,
       "position_budget_ratio_100m_5pct_valid_dates": 134,
-      "funding_ratio_median": 0.5432115789,
-      "funding_ratio_p95": 3.9932691027
+      "funding_ratio_10m_1pct_median": 0.5432115789,
+      "funding_ratio_10m_1pct_p95": 3.9932691027
     },
     {
       "signal": "residual",
@@ -2935,8 +2935,8 @@
       "position_budget_ratio_100m_1pct_valid_dates": 134,
       "position_budget_ratio_100m_3pct_valid_dates": 134,
       "position_budget_ratio_100m_5pct_valid_dates": 134,
-      "funding_ratio_median": 0.3691290542,
-      "funding_ratio_p95": 7.6786711302
+      "funding_ratio_10m_1pct_median": 0.3691290542,
+      "funding_ratio_10m_1pct_p95": 7.6786711302
     },
     {
       "signal": "residual",
@@ -2975,8 +2975,8 @@
       "position_budget_ratio_100m_1pct_valid_dates": 134,
       "position_budget_ratio_100m_3pct_valid_dates": 134,
       "position_budget_ratio_100m_5pct_valid_dates": 134,
-      "funding_ratio_median": 0.4214469483,
-      "funding_ratio_p95": 6.8125651663
+      "funding_ratio_10m_1pct_median": 0.4214469483,
+      "funding_ratio_10m_1pct_p95": 6.8125651663
     },
     {
       "signal": "residual",
@@ -3015,8 +3015,8 @@
       "position_budget_ratio_100m_1pct_valid_dates": 134,
       "position_budget_ratio_100m_3pct_valid_dates": 134,
       "position_budget_ratio_100m_5pct_valid_dates": 134,
-      "funding_ratio_median": 0.3252003149,
-      "funding_ratio_p95": 3.941699368
+      "funding_ratio_10m_1pct_median": 0.3252003149,
+      "funding_ratio_10m_1pct_p95": 3.941699368
     },
     {
       "signal": "residual",
@@ -3055,8 +3055,8 @@
       "position_budget_ratio_100m_1pct_valid_dates": 134,
       "position_budget_ratio_100m_3pct_valid_dates": 134,
       "position_budget_ratio_100m_5pct_valid_dates": 134,
-      "funding_ratio_median": 0.3422977302,
-      "funding_ratio_p95": 3.7608336434
+      "funding_ratio_10m_1pct_median": 0.3422977302,
+      "funding_ratio_10m_1pct_p95": 3.7608336434
     },
     {
       "signal": "residual",
@@ -3095,8 +3095,8 @@
       "position_budget_ratio_100m_1pct_valid_dates": 134,
       "position_budget_ratio_100m_3pct_valid_dates": 134,
       "position_budget_ratio_100m_5pct_valid_dates": 134,
-      "funding_ratio_median": 0.3464812358,
-      "funding_ratio_p95": 3.9246548691
+      "funding_ratio_10m_1pct_median": 0.3464812358,
+      "funding_ratio_10m_1pct_p95": 3.9246548691
     },
     {
       "signal": "residual",
@@ -3135,8 +3135,8 @@
       "position_budget_ratio_100m_1pct_valid_dates": 134,
       "position_budget_ratio_100m_3pct_valid_dates": 134,
       "position_budget_ratio_100m_5pct_valid_dates": 134,
-      "funding_ratio_median": 0.3464812358,
-      "funding_ratio_p95": 3.4574354043
+      "funding_ratio_10m_1pct_median": 0.3464812358,
+      "funding_ratio_10m_1pct_p95": 3.4574354043
     },
     {
       "signal": "residual",
@@ -3175,8 +3175,8 @@
       "position_budget_ratio_100m_1pct_valid_dates": 134,
       "position_budget_ratio_100m_3pct_valid_dates": 134,
       "position_budget_ratio_100m_5pct_valid_dates": 134,
-      "funding_ratio_median": 0.3167475011,
-      "funding_ratio_p95": 10.1557109767
+      "funding_ratio_10m_1pct_median": 0.3167475011,
+      "funding_ratio_10m_1pct_p95": 10.1557109767
     },
     {
       "signal": "residual",
@@ -3215,8 +3215,8 @@
       "position_budget_ratio_100m_1pct_valid_dates": 134,
       "position_budget_ratio_100m_3pct_valid_dates": 134,
       "position_budget_ratio_100m_5pct_valid_dates": 134,
-      "funding_ratio_median": 0.3428010579,
-      "funding_ratio_p95": 11.8738711695
+      "funding_ratio_10m_1pct_median": 0.3428010579,
+      "funding_ratio_10m_1pct_p95": 11.8738711695
     },
     {
       "signal": "residual",
@@ -3255,8 +3255,8 @@
       "position_budget_ratio_100m_1pct_valid_dates": 134,
       "position_budget_ratio_100m_3pct_valid_dates": 134,
       "position_budget_ratio_100m_5pct_valid_dates": 134,
-      "funding_ratio_median": 0.2930519981,
-      "funding_ratio_p95": 5.7691713609
+      "funding_ratio_10m_1pct_median": 0.2930519981,
+      "funding_ratio_10m_1pct_p95": 5.7691713609
     },
     {
       "signal": "residual",
@@ -3295,8 +3295,8 @@
       "position_budget_ratio_100m_1pct_valid_dates": 134,
       "position_budget_ratio_100m_3pct_valid_dates": 134,
       "position_budget_ratio_100m_5pct_valid_dates": 134,
-      "funding_ratio_median": 0.3016980464,
-      "funding_ratio_p95": 7.1745030003
+      "funding_ratio_10m_1pct_median": 0.3016980464,
+      "funding_ratio_10m_1pct_p95": 7.1745030003
     },
     {
       "signal": "residual",
@@ -3335,8 +3335,8 @@
       "position_budget_ratio_100m_1pct_valid_dates": 134,
       "position_budget_ratio_100m_3pct_valid_dates": 134,
       "position_budget_ratio_100m_5pct_valid_dates": 134,
-      "funding_ratio_median": 0.2918294038,
-      "funding_ratio_p95": 3.7632480623
+      "funding_ratio_10m_1pct_median": 0.2918294038,
+      "funding_ratio_10m_1pct_p95": 3.7632480623
     },
     {
       "signal": "residual",
@@ -3375,8 +3375,8 @@
       "position_budget_ratio_100m_1pct_valid_dates": 134,
       "position_budget_ratio_100m_3pct_valid_dates": 134,
       "position_budget_ratio_100m_5pct_valid_dates": 134,
-      "funding_ratio_median": 0.2995262957,
-      "funding_ratio_p95": 4.1038071454
+      "funding_ratio_10m_1pct_median": 0.2995262957,
+      "funding_ratio_10m_1pct_p95": 4.1038071454
     }
   ],
   "sourceHashes": {

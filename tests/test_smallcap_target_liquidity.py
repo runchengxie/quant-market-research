@@ -57,3 +57,19 @@ def test_adv_rejects_unmatched_request_dates_and_duplicate_requests():
     with pytest.raises(ValueError,match='request'):
         lagged_adv(c)
     c.close()
+
+
+def test_interior_unsupported_formation_cannot_bridge_targets():
+    from market_research.smallcap_target_liquidity import require_contiguous_support
+    with pytest.raises(ValueError,match='interior'):
+        require_contiguous_support([1,2,3,4],[2,4])
+    require_contiguous_support([1,2,3,4],[3,4])
+
+
+def test_published_funding_tail_names_identify_the_scenario():
+    import json
+    from pathlib import Path
+    data=json.loads((Path(__file__).parents[1]/'studies/smallcap_investability/target-liquidity-reviewed.json').read_text())
+    for row in data['rows']:
+        assert 'funding_ratio_10m_1pct_median' in row
+        assert 'funding_ratio_10m_1pct_p95' in row

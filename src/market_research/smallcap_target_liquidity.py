@@ -76,3 +76,13 @@ def lagged_adv(con):
       SELECT date,symbol,valid_sessions,
         CASE WHEN valid_sessions=20 AND mean_amount>0 THEN mean_amount ELSE NULL END adv20_cny
       FROM support ORDER BY date,symbol''').fetchdf()
+
+
+def require_contiguous_support(formations, supported):
+    """Allow unsupported warmup/tail, reject an interior gap before target changes."""
+    actual=set(supported)
+    if not actual:
+        raise ValueError('no supported formations')
+    expected={d for d in formations if min(actual)<=d<=max(actual)}
+    if actual!=expected:
+        raise ValueError('unsupported interior formation; target transitions cannot bridge')

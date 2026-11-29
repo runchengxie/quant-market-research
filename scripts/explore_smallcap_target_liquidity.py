@@ -7,7 +7,7 @@ from pathlib import Path
 import duckdb
 import pandas as pd
 
-from market_research.smallcap_target_liquidity import compare_targets, lagged_adv
+from market_research.smallcap_target_liquidity import compare_targets, lagged_adv, require_contiguous_support
 from run_smallcap_admission import sha
 
 p=argparse.ArgumentParser(description=__doc__)
@@ -30,6 +30,7 @@ d['date']=pd.to_datetime(d.trade_date)
 # Original archive size cohorts precede eligibility and common-score filtering.
 d=d.sort_values(['date','symbol'])
 d=d[d.groupby('date').size_score.rank(method='first',pct=True).le(.2)].copy()
+archive_dates=sorted(d.date.unique())
 f=pd.read_parquet(a.member_flags).query("scope=='all' and arm=='benchmark'")
 f['date']=pd.to_datetime(f.date,format='%Y%m%d')
 reject=['formation_quote_missing','formation_status_unknown','formation_st','formation_list_date_unknown','prelisting','instrument_missing','observed_delisted']
@@ -39,6 +40,7 @@ d=d[d.eligible.eq(True)].copy()
 d['raw']=d.signal_low_turnover
 d['residual']=d.signal_low_turnover_residual_size_lowvol_liquidity_returns
 d=d.dropna(subset=['raw','residual'])
+require_contiguous_support(archive_dates,d.date.unique())
 requests=d[['date','symbol']].drop_duplicates()
 calendar=pd.read_parquet(loc['paths']['calendar'])
 calendar=calendar[calendar.exchange.eq('SSE')&calendar.is_open.eq(1)][['cal_date']].drop_duplicates().sort_values('cal_date')
