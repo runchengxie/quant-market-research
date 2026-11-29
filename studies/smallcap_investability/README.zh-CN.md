@@ -29,7 +29,7 @@
 | [SC-017](#sc-017) | P2 | 部分完成 | 运行K与权重强度对照 | SC-009, SC-012 |
 | [SC-018](#sc-018) | P2 | 部分完成 | 区分持有缓冲与信号平滑 | SC-007, SC-008 |
 | [SC-019](#sc-019) | P1 | 部分完成 | 审计执行时钟与订单证据 | SC-001 |
-| [SC-020](#sc-020) | P1 | 等待证据 | 估计匹配成本情景与校准 | SC-008, SC-019 |
+| [SC-020](#sc-020) | P1 | 部分完成 | 估计匹配成本情景与校准 | SC-008, SC-019 |
 | [SC-021](#sc-021) | P1 | 部分完成 | 预定义压力事件与对照 | SC-001 |
 | [SC-022](#sc-022) | P1 | 等待证据 | 重放固定持仓的压力退出 | SC-003, SC-005, SC-008, SC-019, SC-021 |
 | [SC-023](#sc-023) | P2 | 部分完成 | 绘制资金、参与率与退出容量 | SC-020, SC-022 |
@@ -131,11 +131,11 @@ P0 · 部分完成 · quant-market-research
 
 验收：使用共享提供方，在获准历史上核对仓位、现金、费用、公司行动、失败与终值。
 
-下一步：复用已有账本试点，按时点及历史输入门槛扩展。
+下一步：将固定引擎来源的入场日试点扩展到获准的多日库存、手数／权益／结算及含价格漂移的调仓。
 
-未满足门槛：输入诊断已完成；历史已知性、完整账户估值与可成交绩效仍未验证。
+未满足门槛：822个独立零股纸面账户完成对账，仍未认证连续、历史可得或可成交账本。
 
-已有证据：[source 1](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/factors/smallcap-style-attribution.md) · [source 2](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/experiments/smallcap-input-admission-20261129.md)
+已有证据：[source 1](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/factors/smallcap-style-attribution.md) · [source 2](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/experiments/smallcap-input-admission-20261129.md) · [source 3](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/experiments/smallcap-entry-accounts-20261129.md)
 
 <a id="sc-009"></a>
 ## SC-009 · 比较三组配对多头净账户
@@ -264,18 +264,20 @@ P1 · 部分完成 · quant-market-research
 
 未满足门槛：输入诊断已完成；历史已知性、完整账户估值与可成交绩效仍未验证。
 
-已有证据：[source 1](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/factors/smallcap-style-attribution.md) · [source 2](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/experiments/smallcap-input-admission-20261129.md)
+已有证据：[source 1](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/factors/smallcap-style-attribution.md) · [source 2](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/experiments/smallcap-input-admission-20261129.md) · [source 3](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/experiments/smallcap-entry-accounts-20261129.md)
 
 <a id="sc-020"></a>
 ## SC-020 · 估计匹配成本情景与校准
 
-P1 · 等待证据 · quant-market-research
+P1 · 部分完成 · quant-market-research
 
 验收：区分费用、价差、冲击、延迟并避免重复收费；情景假设与真实校准分开。
 
-下一步：先做配对账户情景，匹配执行证据获准后才拟合冲击。
+下一步：以按日期获准的费用表替代仅入场比例费假设，再加入退出、价差／冲击／延迟，避免重复收费。
 
-未满足门槛：现有报价／账户情景不足以确立经券商执行校准的成本。
+未满足门槛：仅完成配对0／10基点入场费用记账情景；没有校准成本、实际成交或净策略收益。
+
+已有证据：[source 1](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/experiments/smallcap-entry-accounts-20261129.md)
 
 <a id="sc-021"></a>
 ## SC-021 · 预定义压力事件与对照

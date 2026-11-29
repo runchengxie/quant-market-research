@@ -23,3 +23,14 @@ def test_observed_quote_gates_and_unknowns():
         entry_requests({'A':.7},{},1000,0)
     with pytest.raises(ValueError):
         entry_requests({'A':1.},{},1000,-1)
+
+
+def test_quote_lookup_rejects_identical_duplicate_rows_and_keeps_absence_unknown():
+    import pandas as pd
+    from market_research.smallcap_entry_requests import quote_lookup
+    frame=pd.DataFrame([{'entry_date':'20200102','symbol':'A','source_symbol':'A',**quote()}])
+    with pytest.raises(ValueError,match='duplicate'):
+        quote_lookup(pd.concat([frame,frame]))
+    absent=pd.DataFrame([{'entry_date':'20200102','symbol':'B','source_symbol':None,**quote(open=None)}])
+    result=quote_lookup(pd.concat([frame,absent]))
+    assert 'A' in result['20200102'] and 'B' not in result['20200102']

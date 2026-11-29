@@ -25,3 +25,10 @@ def entry_requests(weights, quotes, capital, fee_bps):
             price=q['open'] if reason is None else None,
             fee=quantity*q['open']*fee_bps/10000 if reason is None else 0.,reason=reason))
     return rows
+
+
+def quote_lookup(frame):
+    if frame.duplicated(['entry_date','symbol']).any():
+        raise ValueError('duplicate entry quotes')
+    return {d:g.loc[g.source_symbol.notna()].drop(columns='source_symbol').set_index('symbol').to_dict('index')
+            for d,g in frame.groupby('entry_date')}

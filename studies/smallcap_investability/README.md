@@ -29,7 +29,7 @@ The machine-readable source is [task-registry.json](task-registry.json). Waiting
 | [SC-017](#sc-017) | P2 | Partial | Run K × weighting comparisons | SC-009, SC-012 |
 | [SC-018](#sc-018) | P2 | Partial | Separate holding buffers from signal smoothing | SC-007, SC-008 |
 | [SC-019](#sc-019) | P1 | Partial | Audit execution clocks and order evidence | SC-001 |
-| [SC-020](#sc-020) | P1 | Waiting for evidence | Estimate matched cost scenarios and calibration | SC-008, SC-019 |
+| [SC-020](#sc-020) | P1 | Partial | Estimate matched cost scenarios and calibration | SC-008, SC-019 |
 | [SC-021](#sc-021) | P1 | Partial | Predefine pressure events and controls | SC-001 |
 | [SC-022](#sc-022) | P1 | Waiting for evidence | Replay frozen-cohort stress exits | SC-003, SC-005, SC-008, SC-019, SC-021 |
 | [SC-023](#sc-023) | P2 | Partial | Map capital, participation and exit capacity | SC-020, SC-022 |
@@ -131,11 +131,11 @@ P0 · Partial · quant-market-research
 
 Acceptance: Reconcile positions, cash, fees, actions, failures and terminal valuation over the admitted history using the shared provider.
 
-Next action: Reuse the existing ledger pilot; gate extension on timing and historical inputs.
+Next action: Extend the source-bound entry-day Engine pilot to admitted multi-day inventory, lot/entitlement/settlement and drift-aware rebalances.
 
-Unmet gate: Input diagnostics are complete; historical knowledge, full account valuation and executable performance remain unverified.
+Unmet gate: 822 independent fractional paper accounts reconcile; no continuous, historical or executable ledger is certified.
 
-Evidence: [source 1](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/factors/smallcap-style-attribution.md) · [source 2](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/experiments/smallcap-input-admission-20261129.md)
+Evidence: [source 1](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/factors/smallcap-style-attribution.md) · [source 2](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/experiments/smallcap-input-admission-20261129.md) · [source 3](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/experiments/smallcap-entry-accounts-20261129.md)
 
 <a id="sc-009"></a>
 ## SC-009 · Compare three matched net long-only accounts
@@ -264,18 +264,20 @@ Next action: Extend the two-date fitness review without claiming universal cover
 
 Unmet gate: Input diagnostics are complete; historical knowledge, full account valuation and executable performance remain unverified.
 
-Evidence: [source 1](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/factors/smallcap-style-attribution.md) · [source 2](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/experiments/smallcap-input-admission-20261129.md)
+Evidence: [source 1](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/factors/smallcap-style-attribution.md) · [source 2](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/experiments/smallcap-input-admission-20261129.md) · [source 3](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/experiments/smallcap-entry-accounts-20261129.md)
 
 <a id="sc-020"></a>
 ## SC-020 · Estimate matched cost scenarios and calibration
 
-P1 · Waiting for evidence · quant-market-research
+P1 · Partial · quant-market-research
 
 Acceptance: Separate fee/spread/impact/delay without double charging; scenario assumptions stay distinct from actual calibration.
 
-Next action: Start with matched account scenarios; fit impact only if matched execution evidence is admitted.
+Next action: Replace hypothetical entry-only proportional fees with dated admitted schedules; add exits, spread/impact/delay without double charging.
 
-Unmet gate: Existing quote/account scenarios do not establish broker-calibrated costs.
+Unmet gate: Matched0/10bps entry-fee accounting scenarios only. No calibrated costs, actual fills or net strategy returns.
+
+Evidence: [source 1](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/experiments/smallcap-entry-accounts-20261129.md)
 
 <a id="sc-021"></a>
 ## SC-021 · Predefine pressure events and controls

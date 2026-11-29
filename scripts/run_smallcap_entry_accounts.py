@@ -10,7 +10,7 @@ import sys
 import duckdb
 import pandas as pd
 
-from market_research.smallcap_entry_requests import entry_requests, positive
+from market_research.smallcap_entry_requests import entry_requests, positive, quote_lookup
 from run_smallcap_admission import sha
 
 p=argparse.ArgumentParser(description=__doc__)
@@ -51,11 +51,9 @@ scratch.mkdir()
 c.execute('SET temp_directory=?',[str(scratch)])
 c.register('requests',requests)
 c.read_parquet(list(loc['daily_files'])).create_view('daily')
-q=c.execute("SELECT DISTINCT r.entry_date,r.symbol,d.ts_code source_symbol,d.open,d.close,d.amount,d.is_suspended,d.up_limit FROM requests r LEFT JOIN daily d ON d.ts_code=r.symbol AND replace(d.trade_date,'-','')=r.entry_date").fetchdf()
+q=c.execute("SELECT r.entry_date,r.symbol,d.ts_code source_symbol,d.open,d.close,d.amount,d.is_suspended,d.up_limit FROM requests r LEFT JOIN daily d ON d.ts_code=r.symbol AND replace(d.trade_date,'-','')=r.entry_date").fetchdf()
 c.close()
-if q.duplicated(['entry_date','symbol']).any():
-    raise ValueError('duplicate entry quotes')
-quotes={d:g.loc[g.source_symbol.notna()].drop(columns='source_symbol').set_index('symbol').to_dict('index') for d,g in q.groupby('entry_date')}
+quotes=quote_lookup(q)
 rows=[]
 orders=[]
 checks=[]
