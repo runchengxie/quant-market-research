@@ -32,3 +32,16 @@ def quote_lookup(frame):
         raise ValueError('duplicate entry quotes')
     return {d:g.loc[g.source_symbol.notna()].drop(columns='source_symbol').set_index('symbol').to_dict('index')
             for d,g in frame.groupby('entry_date')}
+
+
+def verify_projection(expected_quantities,expected_fees,projection):
+    actual={s:q for s,q in projection.state.quantities.items() if q!=0}
+    if set(actual)!=set(expected_quantities):
+        raise ValueError('inventory symbols differ from supplied fills')
+    error=max((abs(actual[s]-q) for s,q in expected_quantities.items()),default=0.)
+    if any(not isclose(actual[s],q,rel_tol=1e-12,abs_tol=1e-9) for s,q in expected_quantities.items()):
+        raise ValueError('inventory quantity differs from supplied fills')
+    fee_error=abs(projection.fill_fees-expected_fees)
+    if not isfinite(projection.fill_fees) or fee_error>1e-6:
+        raise ValueError('fees differ from supplied fills')
+    return dict(quantity_error=error,fee_error=fee_error)

@@ -34,3 +34,16 @@ def test_quote_lookup_rejects_identical_duplicate_rows_and_keeps_absence_unknown
     absent=pd.DataFrame([{'entry_date':'20200102','symbol':'B','source_symbol':None,**quote(open=None)}])
     result=quote_lookup(pd.concat([frame,absent]))
     assert 'A' in result['20200102'] and 'B' not in result['20200102']
+
+
+def test_projection_audit_catches_missing_extra_inventory_and_wrong_fees():
+    from types import SimpleNamespace
+    from market_research.smallcap_entry_requests import verify_projection
+    def projection(q,fees):
+        return SimpleNamespace(state=SimpleNamespace(quantities=q),fill_fees=fees)
+    for quantities in [{},{'A':2.,'B':1.},{'A':1.}]:
+        with pytest.raises(ValueError,match='inventory'):
+            verify_projection({'A':2.},3.,projection(quantities,3.))
+    with pytest.raises(ValueError,match='fees'):
+        verify_projection({'A':2.},3.,projection({'A':2.},0.))
+    assert verify_projection({'A':2.},3.,projection({'A':2.},3.))=={'quantity_error':0.,'fee_error':0.}
