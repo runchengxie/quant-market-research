@@ -32,7 +32,7 @@ The machine-readable source is [task-registry.json](task-registry.json). Waiting
 | [SC-020](#sc-020) | P1 | Waiting for evidence | Estimate matched cost scenarios and calibration | SC-008, SC-019 |
 | [SC-021](#sc-021) | P1 | Partial | Predefine pressure events and controls | SC-001 |
 | [SC-022](#sc-022) | P1 | Waiting for evidence | Replay frozen-cohort stress exits | SC-003, SC-005, SC-008, SC-019, SC-021 |
-| [SC-023](#sc-023) | P2 | Waiting for evidence | Map capital, participation and exit capacity | SC-020, SC-022 |
+| [SC-023](#sc-023) | P2 | Partial | Map capital, participation and exit capacity | SC-020, SC-022 |
 | [SC-024](#sc-024) | P2 | Partial | Audit historical financial coverage | SC-003 |
 | [SC-025](#sc-025) | P2 | Waiting for evidence | Run market-characteristic ablations | SC-009, SC-010, SC-016 |
 | [SC-026](#sc-026) | P2 | Waiting for evidence | Test quality and valuation incrementally | SC-024, SC-025 |
@@ -159,7 +159,7 @@ Next action: Separate archived proxies from newly reproducible size/beta/volatil
 
 Unmet gate: Input diagnostics are complete; historical knowledge, full account valuation and executable performance remain unverified.
 
-Evidence: [source 1](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/factors/smallcap-style-attribution.md) · [source 2](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/experiments/smallcap-input-admission-20261129.md)
+Evidence: [source 1](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/factors/smallcap-style-attribution.md) · [source 2](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/experiments/smallcap-input-admission-20261129.md) · [source 3](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/experiments/smallcap-target-liquidity-20261129.md)
 
 <a id="sc-011"></a>
 ## SC-011 · Recover historical industry vintages
@@ -216,7 +216,7 @@ Next action: Pair the three-arm accounts with ablation and control-order sensiti
 
 Unmet gate: Input diagnostics are complete; historical knowledge, full account valuation and executable performance remain unverified.
 
-Evidence: [source 1](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/factors/low-turnover.md) · [source 2](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/experiments/smallcap-target-support-20261128.md) · [source 3](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/experiments/smallcap-input-admission-20261129.md)
+Evidence: [source 1](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/factors/low-turnover.md) · [source 2](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/experiments/smallcap-target-support-20261128.md) · [source 3](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/experiments/smallcap-input-admission-20261129.md) · [source 4](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/experiments/smallcap-target-liquidity-20261129.md)
 
 <a id="sc-016"></a>
 ## SC-016 · Evaluate head calibration and monotonicity
@@ -240,7 +240,7 @@ Next action: Extend existing exposure-only K comparisons after net-account admis
 
 Unmet gate: Input diagnostics are complete; historical knowledge, full account valuation and executable performance remain unverified.
 
-Evidence: [source 1](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/factors/smallcap-style-attribution.md) · [source 2](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/experiments/smallcap-input-admission-20261129.md)
+Evidence: [source 1](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/factors/smallcap-style-attribution.md) · [source 2](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/experiments/smallcap-input-admission-20261129.md) · [source 3](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/experiments/smallcap-target-liquidity-20261129.md)
 
 <a id="sc-018"></a>
 ## SC-018 · Separate holding buffers from signal smoothing
@@ -251,7 +251,7 @@ Acceptance: Same signals and dates; keep net returns, target changes, real turno
 
 Next action: Reuse historical buffer records as development evidence and construct paired ledger cases.
 
-Evidence: [source 1](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/factors/low-turnover.md)
+Evidence: [source 1](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/factors/low-turnover.md) · [source 2](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/experiments/smallcap-target-liquidity-20261129.md)
 
 <a id="sc-019"></a>
 ## SC-019 · Audit execution clocks and order evidence
@@ -302,13 +302,15 @@ Unmet gate: Pre-event qualified holdings and aligned executable observations nee
 <a id="sc-023"></a>
 ## SC-023 · Map capital, participation and exit capacity
 
-P2 · Waiting for evidence · quant-market-research
+P2 · Partial · quant-market-research
 
 Acceptance: Report net return, cost, unfilled inventory and exit time by capital/participation/horizon; do not equate ADV with capacity.
 
-Next action: Use the same cost and stress-exit source revisions across the grid.
+Next action: Carry all target members and unknown-ADV weights into the matched account and stress-exit experiment; do not interpret budget ratios as capacity.
 
-Unmet gate: Capacity depends on admitted execution and stress evidence.
+Unmet gate: Known-position lagged-volume funding proxies are measured. Matched costs, stress exits, unknown-ADV resolution and executable capacity remain unadmitted.
+
+Evidence: [source 1](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/experiments/smallcap-target-liquidity-20261129.md)
 
 <a id="sc-024"></a>
 ## SC-024 · Audit historical financial coverage
