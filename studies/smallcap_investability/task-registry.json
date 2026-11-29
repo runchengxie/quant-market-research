@@ -218,16 +218,17 @@
         "zh": "使用共享提供方，在获准历史上核对仓位、现金、费用、公司行动、失败与终值。"
       },
       "nextAction": {
-        "en": "Reuse the existing ledger pilot; gate extension on timing and historical inputs.",
-        "zh": "复用已有账本试点，按时点及历史输入门槛扩展。"
+        "en": "Extend the source-bound entry-day Engine pilot to admitted multi-day inventory, lot/entitlement/settlement and drift-aware rebalances.",
+        "zh": "将固定引擎来源的入场日试点扩展到获准的多日库存、手数／权益／结算及含价格漂移的调仓。"
       },
       "evidence": [
         "https://github.com/runchengxie/quant-market-research/blob/main/docs/research/factors/smallcap-style-attribution.md",
-        "https://github.com/runchengxie/quant-market-research/blob/main/docs/research/experiments/smallcap-input-admission-20261129.md"
+        "https://github.com/runchengxie/quant-market-research/blob/main/docs/research/experiments/smallcap-input-admission-20261129.md",
+        "https://github.com/runchengxie/quant-market-research/blob/main/docs/research/experiments/smallcap-entry-accounts-20261129.md"
       ],
       "gap": {
-        "en": "Input diagnostics are complete; historical knowledge, full account valuation and executable performance remain unverified.",
-        "zh": "输入诊断已完成；历史已知性、完整账户估值与可成交绩效仍未验证。"
+        "en": "822 independent fractional paper accounts reconcile; no continuous, historical or executable ledger is certified.",
+        "zh": "822个独立零股纸面账户完成对账，仍未认证连续、历史可得或可成交账本。"
       }
     },
     {
@@ -545,7 +546,8 @@
       },
       "evidence": [
         "https://github.com/runchengxie/quant-market-research/blob/main/docs/research/factors/smallcap-style-attribution.md",
-        "https://github.com/runchengxie/quant-market-research/blob/main/docs/research/experiments/smallcap-input-admission-20261129.md"
+        "https://github.com/runchengxie/quant-market-research/blob/main/docs/research/experiments/smallcap-input-admission-20261129.md",
+        "https://github.com/runchengxie/quant-market-research/blob/main/docs/research/experiments/smallcap-entry-accounts-20261129.md"
       ],
       "gap": {
         "en": "Input diagnostics are complete; historical knowledge, full account valuation and executable performance remain unverified.",
@@ -556,7 +558,7 @@
       "id": "SC-020",
       "priority": "P1",
       "workstream": "execution",
-      "status": "waiting",
+      "status": "partial",
       "title": {
         "en": "Estimate matched cost scenarios and calibration",
         "zh": "估计匹配成本情景与校准"
@@ -571,13 +573,15 @@
         "zh": "区分费用、价差、冲击、延迟并避免重复收费；情景假设与真实校准分开。"
       },
       "nextAction": {
-        "en": "Start with matched account scenarios; fit impact only if matched execution evidence is admitted.",
-        "zh": "先做配对账户情景，匹配执行证据获准后才拟合冲击。"
+        "en": "Replace hypothetical entry-only proportional fees with dated admitted schedules; add exits, spread/impact/delay without double charging.",
+        "zh": "以按日期获准的费用表替代仅入场比例费假设，再加入退出、价差／冲击／延迟，避免重复收费。"
       },
-      "evidence": [],
+      "evidence": [
+        "https://github.com/runchengxie/quant-market-research/blob/main/docs/research/experiments/smallcap-entry-accounts-20261129.md"
+      ],
       "gap": {
-        "en": "Existing quote/account scenarios do not establish broker-calibrated costs.",
-        "zh": "现有报价／账户情景不足以确立经券商执行校准的成本。"
+        "en": "Matched0/10bps entry-fee accounting scenarios only. No calibrated costs, actual fills or net strategy returns.",
+        "zh": "仅完成配对0／10基点入场费用记账情景；没有校准成本、实际成交或净策略收益。"
       }
     },
     {

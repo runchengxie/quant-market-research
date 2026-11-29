@@ -1,0 +1,121 @@
+{
+  "schema": "smallcap.entry-accounts-reviewed.v1",
+  "reviewedOn": "2026-11-29",
+  "implementationRevision": "015919f79ee7f32834f63b6d37a30100010367aa",
+  "providerRevision": "be616e6ba4b225222f7c335e37051545c4a63759",
+  "providerMode": "clean source core+SDK, not installed release admission",
+  "formations": 137,
+  "accounts": 822,
+  "capitalCny": 10000000.0,
+  "feeBpsScenarios": [
+    0,
+    10
+  ],
+  "completeCloseAccounts": 822,
+  "maxCashReconciliationErrorCny": 3.3103060559369624e-07,
+  "maxNavReconciliationErrorCny": 3.3155083656311035e-07,
+  "historicalEligibilityCertified": false,
+  "continuousStrategyReturnsComputed": false,
+  "executable": false,
+  "fractionalShares": true,
+  "rows": [
+    {
+      "arm": "benchmark",
+      "fee_bps": 0.0,
+      "target_names": 726.5766423357665,
+      "filled_names": 722.6788321167883,
+      "failed_weight": 0.005403885875048484,
+      "cash_fraction": 0.0054038858750469045,
+      "fill_fees": 0.0,
+      "held_names": 722.6788321167883,
+      "unresolved_marks": 0.0,
+      "close_projection_complete": 1.0,
+      "paper_only": 1.0,
+      "executable": 0.0
+    },
+    {
+      "arm": "benchmark",
+      "fee_bps": 10.0,
+      "target_names": 726.5766423357665,
+      "filled_names": 722.6788321167883,
+      "failed_weight": 0.005403885875048484,
+      "cash_fraction": 0.005403885875049749,
+      "fill_fees": 9936.025116133376,
+      "held_names": 722.6788321167883,
+      "unresolved_marks": 0.0,
+      "close_projection_complete": 1.0,
+      "paper_only": 1.0,
+      "executable": 0.0
+    },
+    {
+      "arm": "exclude_high_turnover",
+      "fee_bps": 0.0,
+      "target_names": 580.8905109489051,
+      "filled_names": 577.8248175182482,
+      "failed_weight": 0.005301397855580867,
+      "cash_fraction": 0.005301397855580828,
+      "fill_fees": 0.0,
+      "held_names": 577.8248175182482,
+      "unresolved_marks": 0.0,
+      "close_projection_complete": 1.0,
+      "paper_only": 1.0,
+      "executable": 0.0
+    },
+    {
+      "arm": "exclude_high_turnover",
+      "fee_bps": 10.0,
+      "target_names": 580.8905109489051,
+      "filled_names": 577.8248175182482,
+      "failed_weight": 0.005301397855580867,
+      "cash_fraction": 0.005301397855580948,
+      "fill_fees": 9937.048972471714,
+      "held_names": 577.8248175182482,
+      "unresolved_marks": 0.0,
+      "close_projection_complete": 1.0,
+      "paper_only": 1.0,
+      "executable": 0.0
+    },
+    {
+      "arm": "low_turnover",
+      "fee_bps": 0.0,
+      "target_names": 145.68613138686132,
+      "filled_names": 145.08759124087592,
+      "failed_weight": 0.004107800350079889,
+      "cash_fraction": 0.00410780035007985,
+      "fill_fees": 0.0,
+      "held_names": 145.08759124087592,
+      "unresolved_marks": 0.0,
+      "close_projection_complete": 1.0,
+      "paper_only": 1.0,
+      "executable": 0.0
+    },
+    {
+      "arm": "low_turnover",
+      "fee_bps": 10.0,
+      "target_names": 145.68613138686132,
+      "filled_names": 145.08759124087592,
+      "failed_weight": 0.004107800350079889,
+      "cash_fraction": 0.004107800350079963,
+      "fill_fees": 9948.973023475728,
+      "held_names": 145.08759124087592,
+      "unresolved_marks": 0.0,
+      "close_projection_complete": 1.0,
+      "paper_only": 1.0,
+      "executable": 0.0
+    }
+  ],
+  "sourceHashes": {
+    "summary.csv": "d550a872e76bb229c42a96931b0d580f52357c17491acef141071e35bd5fdddb",
+    "account-diagnostics.csv": "0cbc87117567f6bc9192b511f6eaee2fd3d1bb2ed650319722d15abf16b1d62e"
+  },
+  "limitations": [
+    "Each formation starts afresh with cash:822 independent one-session paper accounts, not a continuous137-month backtest.",
+    "Complete close means marks exist for supplied hypothetical fills; blocked target budgets remain cash. It does not certify all original target prices or monthly intervals.",
+    "Daily traded amount is ex-post and quote delivery timestamps are unverified. Gates do not prove what was executable at09:30.",
+    "Raw-open fills, fractional shares, zero financing and proportional0/10bps fees are supplied paper assumptions. No board lots, spread, impact, actual commissions or fill matching.",
+    "No inherited inventory exists at the open; the pilot neither carries corporate-action entitlements nor sells positions. Multi-day settlement, T+1, delisting and exit recovery remain open.",
+    "Engine core+SDK is source-bound at the stated revision, not an installed-provider release or broker admission."
+  ],
+  "maxQuantityReconciliationErrorShares": 0.0,
+  "maxFillFeeReconciliationErrorCny": 2.2737367544323206e-10
+}
