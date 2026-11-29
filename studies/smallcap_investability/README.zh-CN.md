@@ -12,9 +12,9 @@
 | --- | --- | --- | --- | --- |
 | [SC-001](#sc-001) | P0 | 已完成限定交付 | 固定保留来源与版本 | — |
 | [SC-002](#sc-002) | P0 | 部分完成 | 解释120日窗口复现差异 | SC-001 |
-| [SC-003](#sc-003) | P0 | 等待证据 | 认证历史入选资格 | SC-001 |
+| [SC-003](#sc-003) | P0 | 部分完成 | 认证历史入选资格 | SC-001 |
 | [SC-004](#sc-004) | P0 | 部分完成 | 核对价格与公司行动 | SC-001 |
-| [SC-005](#sc-005) | P0 | 等待证据 | 固定缺价与退市处理 | SC-003, SC-004 |
+| [SC-005](#sc-005) | P0 | 部分完成 | 固定缺价与退市处理 | SC-003, SC-004 |
 | [SC-006](#sc-006) | P0 | 已完成限定交付 | 明确共同交易时点契约 | SC-001 |
 | [SC-007](#sc-007) | P0 | 已完成限定交付 | 构建三组共同支持的目标名单 | SC-001 |
 | [SC-008](#sc-008) | P0 | 部分完成 | 扩展共同份额与现金账本 | SC-006, SC-007 |
@@ -33,7 +33,7 @@
 | [SC-021](#sc-021) | P1 | 部分完成 | 预定义压力事件与对照 | SC-001 |
 | [SC-022](#sc-022) | P1 | 等待证据 | 重放固定持仓的压力退出 | SC-003, SC-005, SC-008, SC-019, SC-021 |
 | [SC-023](#sc-023) | P2 | 等待证据 | 绘制资金、参与率与退出容量 | SC-020, SC-022 |
-| [SC-024](#sc-024) | P2 | 等待证据 | 审计历史财务覆盖 | SC-003 |
+| [SC-024](#sc-024) | P2 | 部分完成 | 审计历史财务覆盖 | SC-003 |
 | [SC-025](#sc-025) | P2 | 等待证据 | 运行市场特征剔除实验 | SC-009, SC-010, SC-016 |
 | [SC-026](#sc-026) | P2 | 等待证据 | 增量检验质量与估值 | SC-024, SC-025 |
 | [SC-027](#sc-027) | P0 | 部分完成 | 起草统一的前瞻协议 | SC-001 |
@@ -66,13 +66,15 @@ P0 · 部分完成 · quant-market-research
 <a id="sc-003"></a>
 ## SC-003 · 认证历史入选资格
 
-P0 · 等待证据 · quant-market-data-platform
+P0 · 部分完成 · quant-market-data-platform
 
 验收：每个形成日名单有时点来源、版本、ST、上市及交易资格证据。
 
 下一步：审查历史名单资产，保留未解决的资格分类。
 
-未满足门槛：仅凭归档评分不能认证历史入选资格。
+未满足门槛：输入诊断已完成；历史已知性、完整账户估值与可成交绩效仍未验证。
+
+已有证据：[source 1](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/experiments/smallcap-input-admission-20261129.md)
 
 <a id="sc-004"></a>
 ## SC-004 · 核对价格与公司行动
@@ -83,18 +85,22 @@ P0 · 部分完成 · quant-market-research
 
 下一步：优先核对2008至2016年未解决跳变，保留无法匹配的事件。
 
-已有证据：[source 1](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/factors/smallcap-style-attribution.md)
+未满足门槛：输入诊断已完成；历史已知性、完整账户估值与可成交绩效仍未验证。
+
+已有证据：[source 1](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/factors/smallcap-style-attribution.md) · [source 2](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/experiments/smallcap-input-admission-20261129.md)
 
 <a id="sc-005"></a>
 ## SC-005 · 固定缺价与退市处理
 
-P0 · 等待证据 · quant-market-research
+P0 · 部分完成 · quant-market-research
 
 验收：所有入选持仓留在账本，未知估值不静默置零或换股。
 
 下一步：将区间估值、结算政策绑定到可审计来源版本。
 
-未满足门槛：完整历史终值与区间覆盖尚未认证。
+未满足门槛：输入诊断已完成；历史已知性、完整账户估值与可成交绩效仍未验证。
+
+已有证据：[source 1](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/experiments/smallcap-input-admission-20261129.md)
 
 <a id="sc-006"></a>
 ## SC-006 · 明确共同交易时点契约
@@ -127,7 +133,9 @@ P0 · 部分完成 · quant-market-research
 
 下一步：复用已有账本试点，按时点及历史输入门槛扩展。
 
-已有证据：[source 1](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/factors/smallcap-style-attribution.md)
+未满足门槛：输入诊断已完成；历史已知性、完整账户估值与可成交绩效仍未验证。
+
+已有证据：[source 1](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/factors/smallcap-style-attribution.md) · [source 2](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/experiments/smallcap-input-admission-20261129.md)
 
 <a id="sc-009"></a>
 ## SC-009 · 比较三组配对多头净账户
@@ -149,7 +157,9 @@ P1 · 部分完成 · quant-market-research
 
 下一步：区分归档代理与可重新生成的规模、贝塔、波动、流动性描述符。
 
-已有证据：[source 1](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/factors/smallcap-style-attribution.md)
+未满足门槛：输入诊断已完成；历史已知性、完整账户估值与可成交绩效仍未验证。
+
+已有证据：[source 1](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/factors/smallcap-style-attribution.md) · [source 2](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/experiments/smallcap-input-admission-20261129.md)
 
 <a id="sc-011"></a>
 ## SC-011 · 恢复历史行业版本
@@ -204,7 +214,9 @@ P1 · 部分完成 · quant-market-research
 
 下一步：配对三组账户，做剔除实验及控制顺序敏感性。
 
-已有证据：[source 1](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/factors/low-turnover.md) · [source 2](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/experiments/smallcap-target-support-20261128.md)
+未满足门槛：输入诊断已完成；历史已知性、完整账户估值与可成交绩效仍未验证。
+
+已有证据：[source 1](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/factors/low-turnover.md) · [source 2](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/experiments/smallcap-target-support-20261128.md) · [source 3](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/experiments/smallcap-input-admission-20261129.md)
 
 <a id="sc-016"></a>
 ## SC-016 · 检验头部校准与单调性
@@ -226,7 +238,9 @@ P2 · 部分完成 · quant-market-research
 
 下一步：净账户获准后扩展现有仅暴露的K对照。
 
-已有证据：[source 1](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/factors/smallcap-style-attribution.md)
+未满足门槛：输入诊断已完成；历史已知性、完整账户估值与可成交绩效仍未验证。
+
+已有证据：[source 1](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/factors/smallcap-style-attribution.md) · [source 2](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/experiments/smallcap-input-admission-20261129.md)
 
 <a id="sc-018"></a>
 ## SC-018 · 区分持有缓冲与信号平滑
@@ -248,7 +262,9 @@ P1 · 部分完成 · quant-market-research
 
 下一步：扩展两日期适用性检查，不宣称普遍覆盖。
 
-已有证据：[source 1](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/factors/smallcap-style-attribution.md)
+未满足门槛：输入诊断已完成；历史已知性、完整账户估值与可成交绩效仍未验证。
+
+已有证据：[source 1](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/factors/smallcap-style-attribution.md) · [source 2](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/experiments/smallcap-input-admission-20261129.md)
 
 <a id="sc-020"></a>
 ## SC-020 · 估计匹配成本情景与校准
@@ -297,13 +313,15 @@ P2 · 等待证据 · quant-market-research
 <a id="sc-024"></a>
 ## SC-024 · 审计历史财务覆盖
 
-P2 · 等待证据 · quant-market-data-platform
+P2 · 部分完成 · quant-market-data-platform
 
 验收：公告时点版本及亏损、负净资产、缺报告规则覆盖目标微盘股票池。
 
 下一步：按日期和规模测量覆盖，将2020年后受限质量样本分开保留。
 
-未满足门槛：现有质量诊断主要覆盖2020年以后前800只股票。
+未满足门槛：输入诊断已完成；历史已知性、完整账户估值与可成交绩效仍未验证。
+
+已有证据：[source 1](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/experiments/smallcap-input-admission-20261129.md)
 
 <a id="sc-025"></a>
 ## SC-025 · 运行市场特征剔除实验

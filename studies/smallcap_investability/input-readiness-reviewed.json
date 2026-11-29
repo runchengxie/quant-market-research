@@ -1,0 +1,180 @@
+{
+  "schema": "smallcap.input-readiness-reviewed.v1",
+  "reviewedOn": "2026-11-29",
+  "sourceRevision": "66b92d834f2b5eb090e6380d32b654cb58b17bb5",
+  "formations": 137,
+  "groups": 822,
+  "intervalGroups": 816,
+  "censoredGroups": 6,
+  "originalCompleteEndpointGroups": 69,
+  "reconstructedCompleteEndpointGroups": 115,
+  "historicalEligibilityCertified": false,
+  "rawShareLedgerAdmitted": false,
+  "sourceRevisionSafe": false,
+  "formationWeightDenominator": 137,
+  "intervalWeightDenominator": 136,
+  "original": [
+    {
+      "scope": "all",
+      "arm": "benchmark",
+      "selected_count": 4013.8467153284673,
+      "formation_st_weight": 0.027325344789311045,
+      "entry_missing_weight": 0.0017768344991585167,
+      "exit_missing_weight": 0.01181999878319662
+    },
+    {
+      "scope": "all",
+      "arm": "exclude_high_turnover",
+      "selected_count": 3210.6496350364964,
+      "formation_st_weight": 0.03137380626162575,
+      "entry_missing_weight": 0.0017391769237554949,
+      "exit_missing_weight": 0.011535109800870033
+    },
+    {
+      "scope": "all",
+      "arm": "low_turnover",
+      "selected_count": 803.1970802919708,
+      "formation_st_weight": 0.0448966511099599,
+      "entry_missing_weight": 0.0018181915567675392,
+      "exit_missing_weight": 0.01140640263605112
+    },
+    {
+      "scope": "smallest_20pct",
+      "arm": "benchmark",
+      "selected_count": 799.5766423357665,
+      "formation_st_weight": 0.08538773521536294,
+      "entry_missing_weight": 0.0026216395261934753,
+      "exit_missing_weight": 0.014892523227460748
+    },
+    {
+      "scope": "smallest_20pct",
+      "arm": "exclude_high_turnover",
+      "selected_count": 639.2992700729927,
+      "formation_st_weight": 0.09876148563774555,
+      "entry_missing_weight": 0.0027396329032345103,
+      "exit_missing_weight": 0.014731416512543737
+    },
+    {
+      "scope": "smallest_20pct",
+      "arm": "low_turnover",
+      "selected_count": 160.27737226277372,
+      "formation_st_weight": 0.16583826236839802,
+      "entry_missing_weight": 0.0026385428211696716,
+      "exit_missing_weight": 0.015801581332835584
+    }
+  ],
+  "reconstructed": [
+    {
+      "scope": "all",
+      "arm": "benchmark",
+      "selected_count": 3897.2627737226276,
+      "formation_st_weight": 0.0,
+      "entry_missing_weight": 0.001552613034186286,
+      "exit_missing_weight": 0.011207597754840926
+    },
+    {
+      "scope": "all",
+      "arm": "exclude_high_turnover",
+      "selected_count": 3117.4306569343066,
+      "formation_st_weight": 0.0,
+      "entry_missing_weight": 0.0014784976176475705,
+      "exit_missing_weight": 0.01088528937461654
+    },
+    {
+      "scope": "all",
+      "arm": "low_turnover",
+      "selected_count": 779.8321167883212,
+      "formation_st_weight": 0.0,
+      "entry_missing_weight": 0.0014978350142949312,
+      "exit_missing_weight": 0.010509531639670985
+    },
+    {
+      "scope": "smallest_20pct",
+      "arm": "benchmark",
+      "selected_count": 726.5766423357665,
+      "formation_st_weight": 0.0,
+      "entry_missing_weight": 0.001968752374143818,
+      "exit_missing_weight": 0.01271494863432992
+    },
+    {
+      "scope": "smallest_20pct",
+      "arm": "exclude_high_turnover",
+      "selected_count": 580.8905109489051,
+      "formation_st_weight": 0.0,
+      "entry_missing_weight": 0.0020357456681289253,
+      "exit_missing_weight": 0.012403518248250991
+    },
+    {
+      "scope": "smallest_20pct",
+      "arm": "low_turnover",
+      "selected_count": 145.68613138686132,
+      "formation_st_weight": 0.0,
+      "entry_missing_weight": 0.0013237512717575485,
+      "exit_missing_weight": 0.011562500870785643
+    }
+  ],
+  "financial": [
+    {
+      "scope": "all",
+      "arm": "benchmark",
+      "disclosure_only_weight": 0.9904324504554536,
+      "observed_vintage_weight": 0.0
+    },
+    {
+      "scope": "all",
+      "arm": "exclude_high_turnover",
+      "disclosure_only_weight": 0.9902989860217661,
+      "observed_vintage_weight": 0.0
+    },
+    {
+      "scope": "all",
+      "arm": "low_turnover",
+      "disclosure_only_weight": 0.9898561615070797,
+      "observed_vintage_weight": 0.0
+    },
+    {
+      "scope": "smallest_20pct",
+      "arm": "benchmark",
+      "disclosure_only_weight": 0.9889281467732641,
+      "observed_vintage_weight": 0.0
+    },
+    {
+      "scope": "smallest_20pct",
+      "arm": "exclude_high_turnover",
+      "disclosure_only_weight": 0.9885644534625984,
+      "observed_vintage_weight": 0.0
+    },
+    {
+      "scope": "smallest_20pct",
+      "arm": "low_turnover",
+      "disclosure_only_weight": 0.9858878358222697,
+      "observed_vintage_weight": 0.0
+    }
+  ],
+  "financialLookbackCalendarDays": 550,
+  "financialBundleAvailableDate": "2026-08-14",
+  "lastFormationDate": "2026-07-31",
+  "independentReview": {
+    "schema": "smallcap.admission-independent-review.v1",
+    "source_quote_formation_groups_checked": 822,
+    "max_st_weight_error": 3.885780586188048e-16,
+    "max_formation_missing_weight_error": 0.0,
+    "reconstructed_target_groups_checked": 822,
+    "no_observed_st_in_reconstructed_targets": true,
+    "missing_future_prices_retained": true,
+    "historical_eligibility_certified": false
+  },
+  "artifactHashes": {
+    "admission-v2/summary.csv": "caf5290ed74ec0a23acd3d07559620c02026cde16d3a901bba657507505894c0",
+    "reconstructed-admission-v1/summary.csv": "39894352a5266603992a89648d68c473499e61c9ec989fea37f936ef50dd0bb8",
+    "financial-v2/summary.csv": "69b39e2a4a0723d460b0c929019d1dd5fabd43755d42c86052d4014886595cac",
+    "independent-review.json": "5bb7269f3699d72d40ddd8d42646cf66d7ef2b459bf3020154e16a5c3bf0b7e4"
+  },
+  "limitations": [
+    "Reconstructed status is not a revision-safe historical membership record.",
+    "Endpoint completeness is not intraperiod valuation, corporate-action or execution admission.",
+    "Disclosure-only financial coverage is an upper bound; observed local vintage coverage is zero for this sample.",
+    "No executable return, alpha, cost or capacity estimate is produced.",
+    "Initial counterfactual and financial target receipts have post-read hashes only; before/after guards were added after review, without upgrading original-run provenance."
+  ]
+}

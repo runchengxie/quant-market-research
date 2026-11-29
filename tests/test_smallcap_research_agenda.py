@@ -52,7 +52,7 @@ def test_cycles_and_unsupported_completion_fail():
 
 def test_waiting_gate_and_localization_cannot_disappear():
     data = agenda()
-    data['tasks'][2]['gap'] = None
+    next(t for t in data['tasks'] if t['status']=='waiting')['gap'] = None
     with pytest.raises(ValueError, match='gap'):
         validate_agenda(data)
     data = agenda()

@@ -62,7 +62,7 @@
       "id": "SC-003",
       "priority": "P0",
       "workstream": "data",
-      "status": "waiting",
+      "status": "partial",
       "title": {
         "en": "Certify historical membership",
         "zh": "认证历史入选资格"
@@ -79,10 +79,12 @@
         "en": "Audit the historical membership release and keep unresolved classifications.",
         "zh": "审查历史名单资产，保留未解决的资格分类。"
       },
-      "evidence": [],
+      "evidence": [
+        "https://github.com/runchengxie/quant-market-research/blob/main/docs/research/experiments/smallcap-input-admission-20261129.md"
+      ],
       "gap": {
-        "en": "Archived scores alone do not certify historical eligibility.",
-        "zh": "仅凭归档评分不能认证历史入选资格。"
+        "en": "Input diagnostics are complete; historical knowledge, full account valuation and executable performance remain unverified.",
+        "zh": "输入诊断已完成；历史已知性、完整账户估值与可成交绩效仍未验证。"
       }
     },
     {
@@ -107,15 +109,19 @@
         "zh": "优先核对2008至2016年未解决跳变，保留无法匹配的事件。"
       },
       "evidence": [
-        "https://github.com/runchengxie/quant-market-research/blob/main/docs/research/factors/smallcap-style-attribution.md"
+        "https://github.com/runchengxie/quant-market-research/blob/main/docs/research/factors/smallcap-style-attribution.md",
+        "https://github.com/runchengxie/quant-market-research/blob/main/docs/research/experiments/smallcap-input-admission-20261129.md"
       ],
-      "gap": null
+      "gap": {
+        "en": "Input diagnostics are complete; historical knowledge, full account valuation and executable performance remain unverified.",
+        "zh": "输入诊断已完成；历史已知性、完整账户估值与可成交绩效仍未验证。"
+      }
     },
     {
       "id": "SC-005",
       "priority": "P0",
       "workstream": "data",
-      "status": "waiting",
+      "status": "partial",
       "title": {
         "en": "Fix missing-price and delisting treatment",
         "zh": "固定缺价与退市处理"
@@ -133,10 +139,12 @@
         "en": "Bind interval valuation and settlement policies to an auditable source release.",
         "zh": "将区间估值、结算政策绑定到可审计来源版本。"
       },
-      "evidence": [],
+      "evidence": [
+        "https://github.com/runchengxie/quant-market-research/blob/main/docs/research/experiments/smallcap-input-admission-20261129.md"
+      ],
       "gap": {
-        "en": "Complete historical terminal valuations and interval coverage are not yet certified.",
-        "zh": "完整历史终值与区间覆盖尚未认证。"
+        "en": "Input diagnostics are complete; historical knowledge, full account valuation and executable performance remain unverified.",
+        "zh": "输入诊断已完成；历史已知性、完整账户估值与可成交绩效仍未验证。"
       }
     },
     {
@@ -214,9 +222,13 @@
         "zh": "复用已有账本试点，按时点及历史输入门槛扩展。"
       },
       "evidence": [
-        "https://github.com/runchengxie/quant-market-research/blob/main/docs/research/factors/smallcap-style-attribution.md"
+        "https://github.com/runchengxie/quant-market-research/blob/main/docs/research/factors/smallcap-style-attribution.md",
+        "https://github.com/runchengxie/quant-market-research/blob/main/docs/research/experiments/smallcap-input-admission-20261129.md"
       ],
-      "gap": null
+      "gap": {
+        "en": "Input diagnostics are complete; historical knowledge, full account valuation and executable performance remain unverified.",
+        "zh": "输入诊断已完成；历史已知性、完整账户估值与可成交绩效仍未验证。"
+      }
     },
     {
       "id": "SC-009",
@@ -270,9 +282,13 @@
         "zh": "区分归档代理与可重新生成的规模、贝塔、波动、流动性描述符。"
       },
       "evidence": [
-        "https://github.com/runchengxie/quant-market-research/blob/main/docs/research/factors/smallcap-style-attribution.md"
+        "https://github.com/runchengxie/quant-market-research/blob/main/docs/research/factors/smallcap-style-attribution.md",
+        "https://github.com/runchengxie/quant-market-research/blob/main/docs/research/experiments/smallcap-input-admission-20261129.md"
       ],
-      "gap": null
+      "gap": {
+        "en": "Input diagnostics are complete; historical knowledge, full account valuation and executable performance remain unverified.",
+        "zh": "输入诊断已完成；历史已知性、完整账户估值与可成交绩效仍未验证。"
+      }
     },
     {
       "id": "SC-011",
@@ -407,9 +423,13 @@
       },
       "evidence": [
         "https://github.com/runchengxie/quant-market-research/blob/main/docs/research/factors/low-turnover.md",
-        "https://github.com/runchengxie/quant-market-research/blob/main/docs/research/experiments/smallcap-target-support-20261128.md"
+        "https://github.com/runchengxie/quant-market-research/blob/main/docs/research/experiments/smallcap-target-support-20261128.md",
+        "https://github.com/runchengxie/quant-market-research/blob/main/docs/research/experiments/smallcap-input-admission-20261129.md"
       ],
-      "gap": null
+      "gap": {
+        "en": "Input diagnostics are complete; historical knowledge, full account valuation and executable performance remain unverified.",
+        "zh": "输入诊断已完成；历史已知性、完整账户估值与可成交绩效仍未验证。"
+      }
     },
     {
       "id": "SC-016",
@@ -463,9 +483,13 @@
         "zh": "净账户获准后扩展现有仅暴露的K对照。"
       },
       "evidence": [
-        "https://github.com/runchengxie/quant-market-research/blob/main/docs/research/factors/smallcap-style-attribution.md"
+        "https://github.com/runchengxie/quant-market-research/blob/main/docs/research/factors/smallcap-style-attribution.md",
+        "https://github.com/runchengxie/quant-market-research/blob/main/docs/research/experiments/smallcap-input-admission-20261129.md"
       ],
-      "gap": null
+      "gap": {
+        "en": "Input diagnostics are complete; historical knowledge, full account valuation and executable performance remain unverified.",
+        "zh": "输入诊断已完成；历史已知性、完整账户估值与可成交绩效仍未验证。"
+      }
     },
     {
       "id": "SC-018",
@@ -516,9 +540,13 @@
         "zh": "扩展两日期适用性检查，不宣称普遍覆盖。"
       },
       "evidence": [
-        "https://github.com/runchengxie/quant-market-research/blob/main/docs/research/factors/smallcap-style-attribution.md"
+        "https://github.com/runchengxie/quant-market-research/blob/main/docs/research/factors/smallcap-style-attribution.md",
+        "https://github.com/runchengxie/quant-market-research/blob/main/docs/research/experiments/smallcap-input-admission-20261129.md"
       ],
-      "gap": null
+      "gap": {
+        "en": "Input diagnostics are complete; historical knowledge, full account valuation and executable performance remain unverified.",
+        "zh": "输入诊断已完成；历史已知性、完整账户估值与可成交绩效仍未验证。"
+      }
     },
     {
       "id": "SC-020",
@@ -637,7 +665,7 @@
       "id": "SC-024",
       "priority": "P2",
       "workstream": "factors",
-      "status": "waiting",
+      "status": "partial",
       "title": {
         "en": "Audit historical financial coverage",
         "zh": "审计历史财务覆盖"
@@ -654,10 +682,12 @@
         "en": "Measure coverage by date and size; retain the restricted post-2020 quality sample separately.",
         "zh": "按日期和规模测量覆盖，将2020年后受限质量样本分开保留。"
       },
-      "evidence": [],
+      "evidence": [
+        "https://github.com/runchengxie/quant-market-research/blob/main/docs/research/experiments/smallcap-input-admission-20261129.md"
+      ],
       "gap": {
-        "en": "Existing quality diagnostics mainly cover post-2020 top-800 stocks.",
-        "zh": "现有质量诊断主要覆盖2020年以后前800只股票。"
+        "en": "Input diagnostics are complete; historical knowledge, full account valuation and executable performance remain unverified.",
+        "zh": "输入诊断已完成；历史已知性、完整账户估值与可成交绩效仍未验证。"
       }
     },
     {
