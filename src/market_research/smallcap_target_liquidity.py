@@ -58,6 +58,10 @@ def compare_targets(panel, *, counts=(10,30,50,100,150,300,400),gammas=(0,.5,1),
 
 def lagged_adv(con):
     """Registered requests/calendar/quotes; amount in thousand CNY. Missing stays unknown."""
+    if con.execute('SELECT count(*) FROM (SELECT date,symbol FROM requests GROUP BY ALL HAVING count(*)>1)').fetchone()[0]:
+        raise ValueError('duplicate request keys')
+    if con.execute('SELECT count(*) FROM requests r ANTI JOIN calendar c ON r.date=c.date').fetchone()[0]:
+        raise ValueError('request date outside calendar')
     if con.execute('SELECT count(*) FROM (SELECT date,symbol FROM quotes GROUP BY ALL HAVING count(*)>1)').fetchone()[0]:
         raise ValueError('duplicate quote keys')
     if con.execute('SELECT count(*)-count(DISTINCT date) FROM calendar').fetchone()[0]:

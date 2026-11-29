@@ -32,7 +32,7 @@
 | [SC-020](#sc-020) | P1 | 等待证据 | 估计匹配成本情景与校准 | SC-008, SC-019 |
 | [SC-021](#sc-021) | P1 | 部分完成 | 预定义压力事件与对照 | SC-001 |
 | [SC-022](#sc-022) | P1 | 等待证据 | 重放固定持仓的压力退出 | SC-003, SC-005, SC-008, SC-019, SC-021 |
-| [SC-023](#sc-023) | P2 | 等待证据 | 绘制资金、参与率与退出容量 | SC-020, SC-022 |
+| [SC-023](#sc-023) | P2 | 部分完成 | 绘制资金、参与率与退出容量 | SC-020, SC-022 |
 | [SC-024](#sc-024) | P2 | 部分完成 | 审计历史财务覆盖 | SC-003 |
 | [SC-025](#sc-025) | P2 | 等待证据 | 运行市场特征剔除实验 | SC-009, SC-010, SC-016 |
 | [SC-026](#sc-026) | P2 | 等待证据 | 增量检验质量与估值 | SC-024, SC-025 |
@@ -159,7 +159,7 @@ P1 · 部分完成 · quant-market-research
 
 未满足门槛：输入诊断已完成；历史已知性、完整账户估值与可成交绩效仍未验证。
 
-已有证据：[source 1](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/factors/smallcap-style-attribution.md) · [source 2](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/experiments/smallcap-input-admission-20261129.md)
+已有证据：[source 1](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/factors/smallcap-style-attribution.md) · [source 2](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/experiments/smallcap-input-admission-20261129.md) · [source 3](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/experiments/smallcap-target-liquidity-20261129.md)
 
 <a id="sc-011"></a>
 ## SC-011 · 恢复历史行业版本
@@ -216,7 +216,7 @@ P1 · 部分完成 · quant-market-research
 
 未满足门槛：输入诊断已完成；历史已知性、完整账户估值与可成交绩效仍未验证。
 
-已有证据：[source 1](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/factors/low-turnover.md) · [source 2](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/experiments/smallcap-target-support-20261128.md) · [source 3](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/experiments/smallcap-input-admission-20261129.md)
+已有证据：[source 1](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/factors/low-turnover.md) · [source 2](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/experiments/smallcap-target-support-20261128.md) · [source 3](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/experiments/smallcap-input-admission-20261129.md) · [source 4](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/experiments/smallcap-target-liquidity-20261129.md)
 
 <a id="sc-016"></a>
 ## SC-016 · 检验头部校准与单调性
@@ -240,7 +240,7 @@ P2 · 部分完成 · quant-market-research
 
 未满足门槛：输入诊断已完成；历史已知性、完整账户估值与可成交绩效仍未验证。
 
-已有证据：[source 1](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/factors/smallcap-style-attribution.md) · [source 2](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/experiments/smallcap-input-admission-20261129.md)
+已有证据：[source 1](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/factors/smallcap-style-attribution.md) · [source 2](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/experiments/smallcap-input-admission-20261129.md) · [source 3](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/experiments/smallcap-target-liquidity-20261129.md)
 
 <a id="sc-018"></a>
 ## SC-018 · 区分持有缓冲与信号平滑
@@ -251,7 +251,7 @@ P2 · 部分完成 · quant-market-research
 
 下一步：以历史缓冲记录作开发证据，再构造配对账本案例。
 
-已有证据：[source 1](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/factors/low-turnover.md)
+已有证据：[source 1](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/factors/low-turnover.md) · [source 2](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/experiments/smallcap-target-liquidity-20261129.md)
 
 <a id="sc-019"></a>
 ## SC-019 · 审计执行时钟与订单证据
@@ -302,13 +302,15 @@ P1 · 等待证据 · quant-market-research
 <a id="sc-023"></a>
 ## SC-023 · 绘制资金、参与率与退出容量
 
-P2 · 等待证据 · quant-market-research
+P2 · 部分完成 · quant-market-research
 
 验收：按资金、参与率、期限报告净收益、成本、未成交库存和退出时间，不把ADV当容量。
 
-下一步：整个网格使用相同成本和压力退出来源版本。
+下一步：将全部目标成员和未知ADV权重带入配对账户及压力退出实验，不把预算比率解释成容量。
 
-未满足门槛：容量结论依赖获准的执行与压力证据。
+未满足门槛：已测量已知持仓相对滞后成交额预算的需求；配对成本、压力退出、未知ADV处理和可执行容量仍未获准。
+
+已有证据：[source 1](https://github.com/runchengxie/quant-market-research/blob/main/docs/research/experiments/smallcap-target-liquidity-20261129.md)
 
 <a id="sc-024"></a>
 ## SC-024 · 审计历史财务覆盖

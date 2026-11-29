@@ -283,7 +283,8 @@
       },
       "evidence": [
         "https://github.com/runchengxie/quant-market-research/blob/main/docs/research/factors/smallcap-style-attribution.md",
-        "https://github.com/runchengxie/quant-market-research/blob/main/docs/research/experiments/smallcap-input-admission-20261129.md"
+        "https://github.com/runchengxie/quant-market-research/blob/main/docs/research/experiments/smallcap-input-admission-20261129.md",
+        "https://github.com/runchengxie/quant-market-research/blob/main/docs/research/experiments/smallcap-target-liquidity-20261129.md"
       ],
       "gap": {
         "en": "Input diagnostics are complete; historical knowledge, full account valuation and executable performance remain unverified.",
@@ -424,7 +425,8 @@
       "evidence": [
         "https://github.com/runchengxie/quant-market-research/blob/main/docs/research/factors/low-turnover.md",
         "https://github.com/runchengxie/quant-market-research/blob/main/docs/research/experiments/smallcap-target-support-20261128.md",
-        "https://github.com/runchengxie/quant-market-research/blob/main/docs/research/experiments/smallcap-input-admission-20261129.md"
+        "https://github.com/runchengxie/quant-market-research/blob/main/docs/research/experiments/smallcap-input-admission-20261129.md",
+        "https://github.com/runchengxie/quant-market-research/blob/main/docs/research/experiments/smallcap-target-liquidity-20261129.md"
       ],
       "gap": {
         "en": "Input diagnostics are complete; historical knowledge, full account valuation and executable performance remain unverified.",
@@ -484,7 +486,8 @@
       },
       "evidence": [
         "https://github.com/runchengxie/quant-market-research/blob/main/docs/research/factors/smallcap-style-attribution.md",
-        "https://github.com/runchengxie/quant-market-research/blob/main/docs/research/experiments/smallcap-input-admission-20261129.md"
+        "https://github.com/runchengxie/quant-market-research/blob/main/docs/research/experiments/smallcap-input-admission-20261129.md",
+        "https://github.com/runchengxie/quant-market-research/blob/main/docs/research/experiments/smallcap-target-liquidity-20261129.md"
       ],
       "gap": {
         "en": "Input diagnostics are complete; historical knowledge, full account valuation and executable performance remain unverified.",
@@ -514,7 +517,8 @@
         "zh": "以历史缓冲记录作开发证据，再构造配对账本案例。"
       },
       "evidence": [
-        "https://github.com/runchengxie/quant-market-research/blob/main/docs/research/factors/low-turnover.md"
+        "https://github.com/runchengxie/quant-market-research/blob/main/docs/research/factors/low-turnover.md",
+        "https://github.com/runchengxie/quant-market-research/blob/main/docs/research/experiments/smallcap-target-liquidity-20261129.md"
       ],
       "gap": null
     },
@@ -637,7 +641,7 @@
       "id": "SC-023",
       "priority": "P2",
       "workstream": "execution",
-      "status": "waiting",
+      "status": "partial",
       "title": {
         "en": "Map capital, participation and exit capacity",
         "zh": "绘制资金、参与率与退出容量"
@@ -652,13 +656,15 @@
         "zh": "按资金、参与率、期限报告净收益、成本、未成交库存和退出时间，不把ADV当容量。"
       },
       "nextAction": {
-        "en": "Use the same cost and stress-exit source revisions across the grid.",
-        "zh": "整个网格使用相同成本和压力退出来源版本。"
+        "en": "Carry all target members and unknown-ADV weights into the matched account and stress-exit experiment; do not interpret budget ratios as capacity.",
+        "zh": "将全部目标成员和未知ADV权重带入配对账户及压力退出实验，不把预算比率解释成容量。"
       },
-      "evidence": [],
+      "evidence": [
+        "https://github.com/runchengxie/quant-market-research/blob/main/docs/research/experiments/smallcap-target-liquidity-20261129.md"
+      ],
       "gap": {
-        "en": "Capacity depends on admitted execution and stress evidence.",
-        "zh": "容量结论依赖获准的执行与压力证据。"
+        "en": "Known-position lagged-volume funding proxies are measured. Matched costs, stress exits, unknown-ADV resolution and executable capacity remain unadmitted.",
+        "zh": "已测量已知持仓相对滞后成交额预算的需求；配对成本、压力退出、未知ADV处理和可执行容量仍未获准。"
       }
     },
     {

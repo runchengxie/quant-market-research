@@ -42,3 +42,18 @@ def test_adv_excludes_formation_and_preserves_missing_official_session():
     assert r.loc['A','adv20_cny']==1000
     assert np.isnan(r.loc['B','adv20_cny'])
     c.close()
+
+
+def test_adv_rejects_unmatched_request_dates_and_duplicate_requests():
+    import duckdb
+    c=duckdb.connect()
+    c.register('calendar',pd.DataFrame({'date':pd.to_datetime(['2020-01-01']),'session':[0]}))
+    c.register('quotes',pd.DataFrame({'date':pd.to_datetime(['2020-01-01']),'symbol':['A'],'amount':[1.]}))
+    c.register('requests',pd.DataFrame({'date':pd.to_datetime(['2020-01-02']),'symbol':['A']}))
+    with pytest.raises(ValueError,match='calendar'):
+        lagged_adv(c)
+    c.unregister('requests')
+    c.register('requests',pd.DataFrame({'date':pd.to_datetime(['2020-01-01']*2),'symbol':['A']*2}))
+    with pytest.raises(ValueError,match='request'):
+        lagged_adv(c)
+    c.close()
