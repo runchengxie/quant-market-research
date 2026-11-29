@@ -70,7 +70,7 @@ receipt={'schema':'smallcap.target-liquidity.v1','formations':int(metrics.date.n
     'scope':'original smallest20pct then formation-only observed eligibility and common raw/residual finite support',
     'historical_eligibility_certified':False,'returns_computed':False,'execution_simulated':False,
     'amount_input_unit':'thousand_cny','adv_sessions':20,'formation_session_excluded':True,
-    'ratio_definition':'max known target position / participation * laggedADV; parentheses denominator participation times ADV',
+    'ratio_definition':'max_i [capital * weight_i / (participation * adv20_cny_i)] over known positive ADV only; not capacity',
     'input_inventory_sha256':hashlib.sha256(json.dumps(before,sort_keys=True).encode()).hexdigest(),
     'runner_sha256':sha(Path(__file__)),'implementation_sha256':sha(repo/'src/market_research/smallcap_target_liquidity.py'),
     'outputs':{f.name:sha(f) for f in a.output.iterdir() if f.is_file()}}
