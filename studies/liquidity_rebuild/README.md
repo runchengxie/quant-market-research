@@ -4,6 +4,8 @@ The [review notebook](review.ipynb) inspects the reviewed four-market aggregate 
 
 Read the [methods and audit findings](../../docs/research/experiments/liquidity-rebuild-20261016.md) before using the comparisons. The public page is `/research/liquidity/`.
 
+The [US/A-share common size–activity grid](common-support-grid.md) identifies groups with continuous observed support over 2020–2024, separately from the four-market comparison.
+
 ## Reproduction
 
 Use Python with DuckDB, pandas, PyArrow, NumPy, nbformat, nbclient, ipykernel and Matplotlib. Configure a private JSON input specification; never commit vendor paths or security rows. Its `sources` object maps `us`, `a_clean`, `hk_daily`, `hk_value`, `hk_master`, `jp_daily`, `jp_master`, `jp_shares` and `fx` to local file/glob paths. Set `cutoff` to an ISO date. FX input is the ECB historical ZIP.

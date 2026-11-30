@@ -1,0 +1,352 @@
+{
+  "period": {
+    "requested_start": "2020-01-01",
+    "requested_end": "2024-12-31",
+    "common_start": "2020-01-02",
+    "common_end": "2024-12-31"
+  },
+  "common_date_count": 1170,
+  "cells": [
+    {
+      "market": "A-share",
+      "cap_bucket": 0,
+      "adv_bucket": 0,
+      "min_daily_count": 0,
+      "median_daily_count": 0.0,
+      "p25_daily_count": 0.0,
+      "p75_daily_count": 0.0,
+      "empty_days": 1038,
+      "present_days": 132,
+      "security_days": 185,
+      "unique_identifiers": 23,
+      "zero_adv_security_days": 0
+    },
+    {
+      "market": "A-share",
+      "cap_bucket": 0,
+      "adv_bucket": 1,
+      "min_daily_count": 0,
+      "median_daily_count": 0.0,
+      "p25_daily_count": 0.0,
+      "p75_daily_count": 0.0,
+      "empty_days": 973,
+      "present_days": 197,
+      "security_days": 353,
+      "unique_identifiers": 27,
+      "zero_adv_security_days": 0
+    },
+    {
+      "market": "A-share",
+      "cap_bucket": 0,
+      "adv_bucket": 2,
+      "min_daily_count": 0,
+      "median_daily_count": 0.0,
+      "p25_daily_count": 0.0,
+      "p75_daily_count": 0.0,
+      "empty_days": 1163,
+      "present_days": 7,
+      "security_days": 7,
+      "unique_identifiers": 1,
+      "zero_adv_security_days": 0
+    },
+    {
+      "market": "A-share",
+      "cap_bucket": 1,
+      "adv_bucket": 0,
+      "min_daily_count": 0,
+      "median_daily_count": 8.0,
+      "p25_daily_count": 2.0,
+      "p75_daily_count": 19.0,
+      "empty_days": 197,
+      "present_days": 973,
+      "security_days": 17398,
+      "unique_identifiers": 491,
+      "zero_adv_security_days": 0
+    },
+    {
+      "market": "A-share",
+      "cap_bucket": 1,
+      "adv_bucket": 1,
+      "min_daily_count": 703,
+      "median_daily_count": 1502.0,
+      "p25_daily_count": 1331.0,
+      "p75_daily_count": 1787.0,
+      "empty_days": 0,
+      "present_days": 1170,
+      "security_days": 1818125,
+      "unique_identifiers": 3958,
+      "zero_adv_security_days": 0
+    },
+    {
+      "market": "A-share",
+      "cap_bucket": 1,
+      "adv_bucket": 2,
+      "min_daily_count": 542,
+      "median_daily_count": 925.0,
+      "p25_daily_count": 792.0,
+      "p75_daily_count": 1063.0,
+      "empty_days": 0,
+      "present_days": 1170,
+      "security_days": 1133918,
+      "unique_identifiers": 3956,
+      "zero_adv_security_days": 0
+    },
+    {
+      "market": "A-share",
+      "cap_bucket": 2,
+      "adv_bucket": 0,
+      "min_daily_count": 0,
+      "median_daily_count": 0.0,
+      "p25_daily_count": 0.0,
+      "p75_daily_count": 0.0,
+      "empty_days": 1008,
+      "present_days": 162,
+      "security_days": 215,
+      "unique_identifiers": 18,
+      "zero_adv_security_days": 0
+    },
+    {
+      "market": "A-share",
+      "cap_bucket": 2,
+      "adv_bucket": 1,
+      "min_daily_count": 41,
+      "median_daily_count": 299.0,
+      "p25_daily_count": 242.25,
+      "p75_daily_count": 369.0,
+      "empty_days": 0,
+      "present_days": 1170,
+      "security_days": 356512,
+      "unique_identifiers": 2072,
+      "zero_adv_security_days": 0
+    },
+    {
+      "market": "A-share",
+      "cap_bucket": 2,
+      "adv_bucket": 2,
+      "min_daily_count": 1027,
+      "median_daily_count": 1572.0,
+      "p25_daily_count": 1432.0,
+      "p75_daily_count": 1751.75,
+      "empty_days": 0,
+      "present_days": 1170,
+      "security_days": 1837510,
+      "unique_identifiers": 3598,
+      "zero_adv_security_days": 0
+    },
+    {
+      "market": "US",
+      "cap_bucket": 0,
+      "adv_bucket": 0,
+      "min_daily_count": 217,
+      "median_daily_count": 824.5,
+      "p25_daily_count": 459.0,
+      "p75_daily_count": 975.75,
+      "empty_days": 0,
+      "present_days": 1170,
+      "security_days": 840003,
+      "unique_identifiers": 2024,
+      "zero_adv_security_days": 16602
+    },
+    {
+      "market": "US",
+      "cap_bucket": 0,
+      "adv_bucket": 1,
+      "min_daily_count": 54,
+      "median_daily_count": 92.0,
+      "p25_daily_count": 77.0,
+      "p75_daily_count": 108.0,
+      "empty_days": 0,
+      "present_days": 1170,
+      "security_days": 111340,
+      "unique_identifiers": 1359,
+      "zero_adv_security_days": 0
+    },
+    {
+      "market": "US",
+      "cap_bucket": 0,
+      "adv_bucket": 2,
+      "min_daily_count": 6,
+      "median_daily_count": 20.0,
+      "p25_daily_count": 14.0,
+      "p75_daily_count": 26.0,
+      "empty_days": 0,
+      "present_days": 1170,
+      "security_days": 24074,
+      "unique_identifiers": 518,
+      "zero_adv_security_days": 0
+    },
+    {
+      "market": "US",
+      "cap_bucket": 1,
+      "adv_bucket": 0,
+      "min_daily_count": 232,
+      "median_daily_count": 577.0,
+      "p25_daily_count": 423.5,
+      "p75_daily_count": 679.0,
+      "empty_days": 0,
+      "present_days": 1170,
+      "security_days": 654543,
+      "unique_identifiers": 2152,
+      "zero_adv_security_days": 10508
+    },
+    {
+      "market": "US",
+      "cap_bucket": 1,
+      "adv_bucket": 1,
+      "min_daily_count": 645,
+      "median_daily_count": 770.0,
+      "p25_daily_count": 737.0,
+      "p75_daily_count": 815.0,
+      "empty_days": 0,
+      "present_days": 1170,
+      "security_days": 909279,
+      "unique_identifiers": 2839,
+      "zero_adv_security_days": 0
+    },
+    {
+      "market": "US",
+      "cap_bucket": 1,
+      "adv_bucket": 2,
+      "min_daily_count": 79,
+      "median_daily_count": 137.0,
+      "p25_daily_count": 120.25,
+      "p75_daily_count": 160.0,
+      "empty_days": 0,
+      "present_days": 1170,
+      "security_days": 169029,
+      "unique_identifiers": 1783,
+      "zero_adv_security_days": 0
+    },
+    {
+      "market": "US",
+      "cap_bucket": 2,
+      "adv_bucket": 0,
+      "min_daily_count": 10,
+      "median_daily_count": 62.0,
+      "p25_daily_count": 30.0,
+      "p75_daily_count": 71.0,
+      "empty_days": 0,
+      "present_days": 1170,
+      "security_days": 61689,
+      "unique_identifiers": 295,
+      "zero_adv_security_days": 3871
+    },
+    {
+      "market": "US",
+      "cap_bucket": 2,
+      "adv_bucket": 1,
+      "min_daily_count": 53,
+      "median_daily_count": 330.0,
+      "p25_daily_count": 284.0,
+      "p75_daily_count": 375.0,
+      "empty_days": 0,
+      "present_days": 1170,
+      "security_days": 382572,
+      "unique_identifiers": 1683,
+      "zero_adv_security_days": 0
+    },
+    {
+      "market": "US",
+      "cap_bucket": 2,
+      "adv_bucket": 2,
+      "min_daily_count": 1449,
+      "median_daily_count": 1847.0,
+      "p25_daily_count": 1766.0,
+      "p75_daily_count": 1905.75,
+      "empty_days": 0,
+      "present_days": 1170,
+      "security_days": 2128163,
+      "unique_identifiers": 3049,
+      "zero_adv_security_days": 0
+    }
+  ],
+  "support": [
+    {
+      "cap_bucket": 0,
+      "adv_bucket": 0,
+      "both_observed": true,
+      "both_persistently_nonempty": false
+    },
+    {
+      "cap_bucket": 0,
+      "adv_bucket": 1,
+      "both_observed": true,
+      "both_persistently_nonempty": false
+    },
+    {
+      "cap_bucket": 0,
+      "adv_bucket": 2,
+      "both_observed": true,
+      "both_persistently_nonempty": false
+    },
+    {
+      "cap_bucket": 1,
+      "adv_bucket": 0,
+      "both_observed": true,
+      "both_persistently_nonempty": false
+    },
+    {
+      "cap_bucket": 1,
+      "adv_bucket": 1,
+      "both_observed": true,
+      "both_persistently_nonempty": true
+    },
+    {
+      "cap_bucket": 1,
+      "adv_bucket": 2,
+      "both_observed": true,
+      "both_persistently_nonempty": true
+    },
+    {
+      "cap_bucket": 2,
+      "adv_bucket": 0,
+      "both_observed": true,
+      "both_persistently_nonempty": false
+    },
+    {
+      "cap_bucket": 2,
+      "adv_bucket": 1,
+      "both_observed": true,
+      "both_persistently_nonempty": true
+    },
+    {
+      "cap_bucket": 2,
+      "adv_bucket": 2,
+      "both_observed": true,
+      "both_persistently_nonempty": true
+    }
+  ],
+  "semantics": {
+    "evidence": "retrospective observed feature support only",
+    "cap_edges_usd": [
+      100000000,
+      1000000000
+    ],
+    "adv_edges_usd_per_session": [
+      1000000,
+      10000000
+    ],
+    "intervals": "left closed, right open; positive capitalization; observed zero ADV included",
+    "calendar": "two-market intersection of eligible local date labels; not simultaneous global information",
+    "capitalization": "prior contiguous observed market-session reported or proxy total capitalization, converted to USD",
+    "adv": "mean over the strictly preceding 20 source-market sessions; US closing-price times volume proxy differs from A-share reported traded value",
+    "fx": "strictly earlier reference FX date, at most 7 calendar days; not an execution FX quote",
+    "empty_days": "zero eligible identifiers in this cell on the common calendar; missing data is not imputed as zero ADV",
+    "unique_identifiers": "distinct source security identifiers, not companies or concurrent holdings",
+    "both_observed": "each market has observations somewhere in the period",
+    "both_persistently_nonempty": "each market has at least one observed eligible identifier in every common date; no same-name continuity claim",
+    "scope": "US positive-price source and SH-SZ A-share source have different eligibility, proxy measurement, missingness and historical membership limits",
+    "excluded_claims": [
+      "returns",
+      "profitability",
+      "causal market differences",
+      "portfolio capacity",
+      "own-order impact",
+      "same-instant comparison",
+      "PIT certification",
+      "complete historical universe"
+    ]
+  },
+  "source_code_revision": "6f8a662ecf2fedcd7d1f3ec7f0d87393ff85cb99",
+  "aggregate_content_sha256": "febb96cad423f46c9187aef4a7deb966c9c9176a5cec74cebee3857e6b075ef5"
+}
