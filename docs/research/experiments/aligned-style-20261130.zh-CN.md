@@ -51,7 +51,7 @@
 
 ## 复现与下一验收条件
 
-提取表SHA-256：`29698d88464da2c91e347ce4078b844192e1d1aebcd965e57e50f6badbcadade`；控制面板：`8dc7c10c3483163703dd1c0bf5cf03b82249d2ce471f676095ca7f2101efa3e5`。固定拟合修订：`69229611411ba335020c776667834b08eede1f96`；Platform：`ec107fffe253d27b0ace3f9442d60c6a48a0e1ba`。公开汇总SHA-256：`2892019f02b424f1900597ebdf432d01b8a938dbe83fb536424de51c2c6b9bef`。
+提取表SHA-256：`29698d88464da2c91e347ce4078b844192e1d1aebcd965e57e50f6badbcadade`；控制面板：`8dc7c10c3483163703dd1c0bf5cf03b82249d2ce471f676095ca7f2101efa3e5`。固定拟合修订：`69229611411ba335020c776667834b08eede1f96`；Platform：`ec107fffe253d27b0ace3f9442d60c6a48a0e1ba`。公开汇总SHA-256：`96d26ad41038efb8d3fd51d3fdf02191678071bdf5a1d0a9828f1b03d6d8e607`。
 
 运行`PYTHONPATH=src:<公开Platform源码> python scripts/run_aligned_style.py --extraction <留存提取表> --controls <留存控制表> --output <新仓库外目录>`。运行器读前、读后核验两份输入哈希。首次拟合只运行一次并留存；初次JSON汇总因不支持日期的空值而失败，修正后直接从CSV重建，没有重复拟合。随后仅重做联结核验，恢复截尾数并补充拟合日覆盖。各阶段收据、源码快照和依赖锁身份保留在Git之外。测试覆盖结果不影响分组／标准化、缺失控制、精确联结、有限值、固定抽样区间、提供方贡献勾稽和奇异设计拒绝。
 

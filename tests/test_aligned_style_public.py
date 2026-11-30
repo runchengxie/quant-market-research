@@ -12,7 +12,7 @@ ROOT = Path(__file__).resolve().parents[1]
 def test_reviewed_aggregate_identity_and_return_accounting():
     path = ROOT / "web/src/data/aligned-style-reviewed.json"
     assert hashlib.sha256(path.read_bytes()).hexdigest() == (
-        "2892019f02b424f1900597ebdf432d01b8a938dbe83fb536424de51c2c6b9bef")
+        "96d26ad41038efb8d3fd51d3fdf02191678071bdf5a1d0a9828f1b03d6d8e607")
     data = json.loads(path.read_text())
     assert data["return_unit"] == "decimal"
     assert data["diagnostics"]["status_counts"] == {"ok": 266, "insufficient": 2}

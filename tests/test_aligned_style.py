@@ -71,6 +71,8 @@ def test_provider_nested_fit_conserves_and_flags_singular_design():
     public = project(coverage, monthly, pd.concat([unsupported, diagnostics]), {})
     json.dumps(public, allow_nan=False)
     assert public["diagnostics"]["unsupported"][0]["n"] == 0
+    assert public["diagnostics"]["fits"] == 2
+    assert public["diagnostics"]["diagnostic_records"] == 3
     data[ARCHIVED[1]] = data[ARCHIVED[0]]
     _, monthly, diagnostics = diagnose(data)
     assert monthly.empty

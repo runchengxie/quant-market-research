@@ -807,7 +807,8 @@
     }
   ],
   "diagnostics": {
-    "fits": 268,
+    "fits": 266,
+    "diagnostic_records": 268,
     "status_counts": {
       "ok": 266,
       "insufficient": 2

@@ -51,7 +51,7 @@ All 266 fitted designs are full rank (7/8 columns); maximum condition number is 
 
 ## Reproduction and next acceptance
 
-Input extraction SHA-256: `29698d88464da2c91e347ce4078b844192e1d1aebcd965e57e50f6badbcadade`; control panel: `8dc7c10c3483163703dd1c0bf5cf03b82249d2ce471f676095ca7f2101efa3e5`. Frozen fitting revision: `69229611411ba335020c776667834b08eede1f96`; Platform source: `ec107fffe253d27b0ace3f9442d60c6a48a0e1ba`. Public aggregate SHA-256: `2892019f02b424f1900597ebdf432d01b8a938dbe83fb536424de51c2c6b9bef`.
+Input extraction SHA-256: `29698d88464da2c91e347ce4078b844192e1d1aebcd965e57e50f6badbcadade`; control panel: `8dc7c10c3483163703dd1c0bf5cf03b82249d2ce471f676095ca7f2101efa3e5`. Frozen fitting revision: `69229611411ba335020c776667834b08eede1f96`; Platform source: `ec107fffe253d27b0ace3f9442d60c6a48a0e1ba`. Public aggregate SHA-256: `96d26ad41038efb8d3fd51d3fdf02191678071bdf5a1d0a9828f1b03d6d8e607`.
 
 Run `PYTHONPATH=src:<public-platform-source> python scripts/run_aligned_style.py --extraction <retained-extraction> --controls <retained-controls> --output <new-external-directory>`. The runner verifies both hashes before and after reading. The initial fit was retained once; its first JSON projection failed on an unsupported-date NaN. The corrected projection uses the retained CSVs without refitting; a later alignment-only pass recovered exact censor counts and added fitted-date coverage. Receipts preserve each stage, source snapshots and dependency-lock identity outside Git. Tests cover outcome-independent standardization/groups, unknown controls, exact join identity, finite inputs, deterministic intervals, provider conservation and singular rejection.
 
