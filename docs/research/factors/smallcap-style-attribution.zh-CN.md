@@ -97,4 +97,4 @@
 
 相关资料：[因子字典](barra-factor-dictionary.zh-CN.md)、[低换手](low-turnover.zh-CN.md)、[后续实验](https://github.com/runchengxie/quant-market-research/blob/main/docs/next-explorations.md)。[MSCI CNE5说明](https://www.msci.com/documents/10199/2935796a-0a80-4050-934a-12966d1e2518)包括因子协方差和特质风险；因子同名并不构成商业模型复刻。
 
-[新的市值与换手诊断](../experiments/size-turnover-20261130.zh-CN.md)已按实际市值和严格滞后换手重算。最小组交叉效应的区间跨过零，报告同时披露条件毛收益与缺失覆盖。
+[新的市值与换手诊断](https://github.com/runchengxie/quant-market-research/blob/cc7805c378c100218bfe3eaa0002fb2dfa56c11b/docs/research/experiments/size-turnover-20261130.zh-CN.md)已按实际市值和严格滞后换手重算。最小组交叉效应的区间跨过零，报告同时披露条件毛收益与缺失覆盖。

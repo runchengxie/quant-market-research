@@ -122,3 +122,17 @@ def test_censored_final_formation_is_not_zero_endpoint_coverage():
     out = summarize(p, draws=20)
     assert all(r["minimum_coverage"] == 1 for r in out["cells"])
     assert all(r["periods"] == 23 for r in out["cells"])
+
+
+def test_absent_quote_leaf_retains_unknown_labels_and_support():
+    from market_research.size_turnover import extract_security
+
+    raw = pd.DataFrame(
+        columns=["date", "cap", "turnover", "adj_open", "adj_close", "is_st", "is_suspended"]
+    )
+    dates = pd.date_range("2020-01-01", periods=90, freq="B")
+    requests = pd.DataFrame({"date": [dates[65]], "exit_date": [dates[85]]})
+    out = extract_security(raw, dates, requests)
+    assert len(out) == 1
+    assert pd.isna(out.cap.iloc[0]) and pd.isna(out.forward_return.iloc[0])
+    assert pd.isna(out.turnover_60d.iloc[0]) and not out.eligible.iloc[0]

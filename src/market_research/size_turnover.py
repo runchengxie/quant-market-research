@@ -12,7 +12,8 @@ def prior_turnover(values: pd.Series, window: int) -> pd.Series:
     """Caller supplies an exchange-calendar-aligned series; never compress gaps."""
     if window < 1:
         raise ValueError("positive window required")
-    valid = values.where(np.isfinite(values) & values.ge(0))
+    numeric = pd.to_numeric(values, errors="raise")
+    valid = numeric.where(np.isfinite(numeric) & numeric.ge(0))
     return valid.shift(1).rolling(window, min_periods=window).mean()
 
 
