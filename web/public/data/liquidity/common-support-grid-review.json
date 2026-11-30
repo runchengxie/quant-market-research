@@ -1,0 +1,18 @@
+{
+  "schema_version": "liquidity.common_support_publication_review.v1",
+  "reviewed_on": "2026-12-01",
+  "artifact": "common-support-grid.json",
+  "artifact_sha256": "dd70de565516cff373514f5cb8d17ebbf0cdc070352716f3c685a2f4796a9290",
+  "calculation_revision": "6f8a662ecf2fedcd7d1f3ec7f0d87393ff85cb99",
+  "aggregate_content_sha256": "febb96cad423f46c9187aef4a7deb966c9c9176a5cec74cebee3857e6b075ef5",
+  "common_dates": 1170,
+  "market_cells": 18,
+  "paired_cells": 9,
+  "independent_aggregate_checks": 21240,
+  "matching_locked_dependency_reproduction": true,
+  "allowlist_reviewed": true,
+  "security_level_rows": false,
+  "private_locators": false,
+  "returns_computed": false,
+  "scope": "Observed retrospective local-date sample counts; no PIT, returns, impact or capital-capacity certification."
+}
