@@ -162,14 +162,20 @@ def project(coverage, monthly, diagnostics, identity):
             contrasts.append(dict(model=model, left=left, right=right, metrics={
                 m: mean_interval((pivot[m][left] - pivot[m][right]).dropna()) for m in metrics}))
     coverage_summary = []
+    fitted_dates = set(monthly.date)
     for arm, group in coverage.groupby("arm"):
+        fitted = group.loc[group.date.isin(fitted_dates)]
         coverage_summary.append(dict(arm=arm, formations=len(group), members=int(group.members.sum()),
             descriptors=int(group.descriptors.sum()), observed=int(group.observed.sum()),
             joint=int(group.joint.sum()),
             mean_joint_weight=float((group.joint / group.members).mean()),
             min_joint_weight=float((group.joint / group.members).min()),
+            fitted_formations=len(fitted),
+            fitted_mean_joint_weight=float((fitted.joint / fitted.members).mean()),
+            fitted_min_joint_weight=float((fitted.joint / fitted.members).min()),
             fully_supported_formations=int(group.full_member_attribution_supported.sum())))
     return dict(schema="aligned-style-reviewed.v1", stage="retrospective_archived_proxy_association",
+        return_unit="decimal", contribution_unit="decimal_return", exposure_unit="formation_cross_section_sd",
         pit_certified=False, executable_returns=False, value_included=False, industry_included=False,
         identity=identity, formation_start=coverage.date.min(), formation_end=coverage.date.max(),
         coverage=coverage_summary, summaries=summaries, contrasts=contrasts,

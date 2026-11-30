@@ -31,11 +31,12 @@ def main():
     if args.output.exists() or args.output.resolve().is_relative_to(repo):
         raise ValueError("new external output directory required")
     data, identity = prepare(pd.read_parquet(args.extraction), pd.read_parquet(args.controls))
+    args.output.mkdir(parents=True)
+    (args.output / "alignment.json").write_text(json.dumps(identity, indent=2) + "\n")
     coverage, monthly, diagnostics = diagnose(data)
     for p, digest in expected.items():
         if sha(p) != digest:
             raise ValueError("retained input changed during read")
-    args.output.mkdir(parents=True)
     coverage.to_csv(args.output / "coverage.csv", index=False)
     monthly.to_csv(args.output / "monthly.csv", index=False)
     diagnostics.to_csv(args.output / "diagnostics.csv", index=False)
