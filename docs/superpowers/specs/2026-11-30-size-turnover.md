@@ -1,0 +1,9 @@
+# Size and turnover interaction diagnostic
+
+The user authorized completing the proposed low-turnover/small-stock study and publishing reviewed charts. Reuse the archived formation membership and frozen reconstructed quote bundle. Compute actual formation capitalization quintiles before turnover support or future returns. Primary signal is strictly prior-calendar-session 60-day mean share turnover; prior-1 and 20-day versions are declared sensitivities on common 60-session finite support. Calendar gaps remain missing. Verify retained raw 60-day descriptors on paired observations without claiming exact historical replay.
+
+Returns are next-session adjusted open to the next archived formation adjusted close; last formation censored. Rank within size groups before observing endpoint availability. Preserve missing members and publish available-weight coverage; observed-subset means are conditional diagnostics, never full portfolio returns. Show low/high legs and low-minus-high, then smallest-minus-largest spreads on common dates. Use paired circular 12-month block intervals, seed fixed, 2000 draws; repeated historical selection and alternative specifications remain disclosed. No causal inference or new holdout claim.
+
+Publish only reviewed aggregates and input hashes. No securities, raw prices, private paths, calibrated costs, repaired 120-session replay, certified PIT or executable-account claims. Broad archived membership is conditional and reconstructed. Three-arm target/observed-return diagnostics are permitted with explicit missingness; a raw-share cost ledger remains gated on complete inputs.
+
+Alternatives considered: reuse early sort tables (insufficient source/rank contract); build a full execution backtest first (unavailable admitted ledger); selected transparent recomputation with coverage and independent checks. Cost is that gross conditional returns cannot establish net investability.
