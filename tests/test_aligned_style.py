@@ -2,7 +2,7 @@ import numpy as np
 import pandas as pd
 import pytest
 
-from market_research.aligned_style import ARCHIVED, EXTENDED, diagnose, mean_interval, prepare
+from market_research.aligned_style import ARCHIVED, EXTENDED, diagnose, mean_interval, prepare, project
 
 
 def inputs():
@@ -66,6 +66,11 @@ def test_provider_nested_fit_conserves_and_flags_singular_design():
     assert diagnostics.status.eq("ok").all()
     assert np.allclose(monthly.active_return, monthly.reconciled, atol=1e-14)
     assert coverage.joint.sum() > 0
+    import json
+    unsupported = pd.DataFrame([dict(date="2019-12-31", model="both", status="insufficient", n=0)])
+    public = project(coverage, monthly, pd.concat([unsupported, diagnostics]), {})
+    json.dumps(public, allow_nan=False)
+    assert public["diagnostics"]["unsupported"][0]["n"] == 0
     data[ARCHIVED[1]] = data[ARCHIVED[0]]
     _, monthly, diagnostics = diagnose(data)
     assert monthly.empty

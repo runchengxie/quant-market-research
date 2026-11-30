@@ -176,7 +176,10 @@ def project(coverage, monthly, diagnostics, identity):
         diagnostics=dict(fits=len(diagnostics), status_counts=diagnostics.status.value_counts().to_dict(),
             min_n=int(diagnostics.n.min()), min_rank=int(diagnostics['rank'].min()),
             maximum_condition=float(diagnostics.condition.max()),
-            mean_r2=diagnostics.groupby("model").r2.mean().to_dict(),
+            mean_r2=diagnostics.loc[diagnostics.status.eq("ok")].groupby("model").r2.mean().to_dict(),
+            unsupported=diagnostics.loc[~diagnostics.status.eq("ok"),
+                ["date", "model", "status", "n"]].to_dict("records"),
+            fitted_formation_start=monthly.date.min(), fitted_formation_end=monthly.date.max(),
             max_reconciliation_error=float((monthly.active_return - monthly.reconciled).abs().max())),
         bootstrap=dict(block=12, draws=2000, seed=20261130,
                        selection_adjusted=False, untouched_out_of_sample=False))
