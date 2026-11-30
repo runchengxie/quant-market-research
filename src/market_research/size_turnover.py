@@ -83,6 +83,8 @@ def summarize(panel: pd.DataFrame, draws=2000, seed=20261130):
     for window in WINDOWS:
         data = assign_groups(panel, window)
         data = data.loc[data.turnover_bucket.notna()].copy()
+        if "exit_date" in data:
+            data = data.loc[data.exit_date.notna()].copy()
         grouped = data.groupby(["date", "size_bucket", "turnover_bucket"], sort=True)
         frame = grouped.agg(
             members=("symbol", "size"),
@@ -120,6 +122,8 @@ def summarize(panel: pd.DataFrame, draws=2000, seed=20261130):
                 window=window,
                 **_interval(diff, draws, seed),
                 supported_dates=int(frame.date.nunique()),
+                formation_start=None if matched.empty else str(matched.index.min()),
+                formation_end=None if matched.empty else str(matched.index.max()),
             )
         )
         for size in range(1, 6):

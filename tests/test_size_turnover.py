@@ -112,3 +112,13 @@ def test_eligibility_filter_does_not_redefine_size_buckets():
     out = assign_groups(p, "60d")
     assert not out.symbol.eq("0-00").any()
     assert out.query("symbol=='0-01'").size_bucket.eq(1).all()
+
+
+def test_censored_final_formation_is_not_zero_endpoint_coverage():
+    p = panel()
+    dates = sorted(p.date.unique())
+    p["exit_date"] = p.date.map(dict(zip(dates[:-1], dates[1:])))
+    p.loc[p.exit_date.isna(), "forward_return"] = np.nan
+    out = summarize(p, draws=20)
+    assert all(r["minimum_coverage"] == 1 for r in out["cells"])
+    assert all(r["periods"] == 23 for r in out["cells"])
