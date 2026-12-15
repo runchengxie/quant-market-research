@@ -65,3 +65,16 @@ test('plain report labels all bars and explains evidence coverage in Chinese', a
  const prose = await page.locator('main').innerText();
  expect(prose).not.toMatch(/不是.{0,60}而是|不在于|你以为|说白了|值得注意的是|先说结论|赋能|抓手|底层逻辑|[：；—“”]/);
 });
+
+test('question index and direct routes stay aligned in both languages', async ({page})=>{
+  await page.goto('research/?lang=en-US');
+  await expect(page.locator('.area-question')).toHaveCount(5);
+  await page.locator('.study-index summary').click();
+  const links = page.locator('.study-index a');
+  await expect(links).toHaveCount(12);
+  const hrefs = (nodes: Element[]) => nodes.map(n=>n.getAttribute('href'));
+  expect(await links.evaluateAll(hrefs)).toEqual(await page.locator('.library-open').evaluateAll(hrefs));
+  await page.getByRole('button',{name:'Switch to Chinese'}).click();
+  await expect(page.locator('.area-question').last()).toContainText('市场能接下多少');
+  await expect(page.locator('.study-index summary')).toHaveText('按专题直达');
+});

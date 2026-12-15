@@ -8,6 +8,7 @@ export const libraryGroups = [
   { id:'execution', title:['Trading and liquidity','交易与流动性'] as Copy, description:['Costs, liquidity and the gap between a simulation and real fills.','了解成本、流动性，以及模拟结果与实际成交的距离。'] as Copy, topics:['liquidity'] },
 ];
 export const libraryCopy = {
+  shortcuts:['Jump to a study','按专题直达'],
   areas:['Research areas','研究方向'],
   topicCount:['12 topics across 5 research areas','12 个专题 · 5 个研究方向'],
   intro:['Choose a question, read the finding and its limits, then explore the evidence. Each topic keeps its own sample dates.','从感兴趣的问题出发，先看发现与限制，再进入证据。各专题分别标注样本日期。'],
@@ -26,4 +27,12 @@ export const librarySummaries: Record<string, Copy> = {
   'overseas-leadlag':['Separate overseas-market forecasting information from the return of a T+1 ETF trading scenario.','区分海外盘面的预测信息与 T+1 ETF 交易情景的收益。'],
   rotation:['Published experiments have not established a stable trading advantage from theme-to-ETF signals.','已公开实验尚未证实主题信号转为 ETF 组合后有稳定交易优势。'],
   liquidity:['Compare trading activity and cost scenarios before judging strategy capacity. Real fills and price impact still need calibration.','先看交易活跃度与成本情景，再判断策略容量。真实成交与价格冲击仍待校准。'],
+};
+
+export const areaQuestions: Record<string, Copy> = {
+  assets: ['How long might a recovery take?', '买入后，可能要等多久才能回本？'],
+  characteristics: ['What else differs between low and high turnover stocks?', '换手率不同的股票，还差在哪？'],
+  portfolios: ['Can we reproduce the index return?', '按指数规则买入，能拿到同样的收益吗？'],
+  styles: ['Does a signal survive the wait to trade?', '等到能下单时，信号还有效吗？'],
+  execution: ['How much could we actually sell?', '真要卖出时，市场能接下多少？'],
 };
