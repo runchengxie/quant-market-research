@@ -1,6 +1,6 @@
 ---
 import { readingSummaries, readingCopy as c } from '../content/research-reading.server';
-import { libraryGroups, libraryCopy as l, librarySummaries } from '../content/research-library';
+import { areaQuestions, libraryGroups, libraryCopy as l, librarySummaries } from '../content/research-library';
 import { publicPages } from '../content/public-registry';
 import { englishCopy } from '../content/locale-copy';
 import T from './LocaleText.astro';
@@ -8,8 +8,21 @@ import { withBase } from '../lib/routes';
 const base=import.meta.env.BASE_URL;
 ---
 <nav class="library-nav" aria-label="Research areas" data-locale-aria data-aria-en="Research areas" data-aria-zh="研究方向">
-  {libraryGroups.map((group,index)=><a href={'#area-'+group.id}><span class="library-nav-number">0{index+1}</span><T as="span" text={group.title}/><span class="library-nav-count">{group.topics.length}</span></a>)}
+  {libraryGroups.map((group,index)=><a href={'#area-'+group.id}>
+    <span class="library-nav-number">0{index+1}</span>
+    <T class="area-name" as="span" text={group.title}/>
+    <T class="area-question" as="strong" text={areaQuestions[group.id]}/>
+    <span class="area-mark" aria-hidden="true">{group.topics.map(()=><i/>)}<span>↓</span></span>
+  </a>)}
 </nav>
+<details class="study-index">
+  <summary><T as="span" text={l.shortcuts}/></summary>
+  {libraryGroups.map(group=><div>
+    <T as="strong" text={group.title}/>
+    {group.topics.map(id=>readingSummaries.find(r=>r.id===id)!).map(r=>
+      <a href={withBase(r.route,base)}><T as="span" text={r.title}/> ↗</a>)}
+  </div>)}
+</details>
 <div class="research-library">
 {libraryGroups.map((group,index)=><section class="library-group" id={'area-'+group.id} aria-labelledby={'heading-'+group.id}>
   <div class="library-group-heading"><span class="library-group-number">0{index+1}</span><div><h2 id={'heading-'+group.id}><T as="span" text={group.title}/></h2><T text={group.description}/></div></div>

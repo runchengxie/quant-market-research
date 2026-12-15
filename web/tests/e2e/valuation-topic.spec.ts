@@ -46,7 +46,9 @@ test('desktop topic separates rank overlap, legacy returns and conditional evide
 
 test('existing topic URL, research discovery and method URLs remain usable', async ({ page }) => {
   await page.goto('research/?lang=en-US');
-  const topic = page.locator('a[href*="/research/valuation-groups/"]').first();
+  const topic = page.locator('[data-research-id="valuation-groups"] h3 a');
+  await expect(topic).toHaveAttribute('href', /\/research\/valuation-groups\//);
+  await expect(page.locator('.study-index')).not.toHaveAttribute('open');
   await expect(topic).toBeVisible();
   await topic.click();
   await expect(page.getByTestId('valuation-topic')).toBeVisible();
