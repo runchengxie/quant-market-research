@@ -6,18 +6,18 @@ Reproducible public market research methods, reviewed derived results, and a res
 
 Private strategies and models are maintained by `quant-research`. Market data is owned by `quant-market-data-platform`. Shared backtesting and execution simulation come from `quant-platform`.
 
-This repository owns independent public market research projects, their reproducible methods, and project-specific evidence. The [Quant Factor Observatory](https://runchengxie.github.io/quant-factor-observatory/) owns factor catalog organization, standardized factor studies, publication status, and reviewed projections under its publication contract. When a topic appears in both places, each site links to the authoritative source recorded in the study or publication manifest instead of copying the full material.
+This repository owns independent public market research projects, their reproducible methods, and project-specific evidence. The [Quant Factor Observatory](https://runchengxie.com/quant-factor-observatory/) owns factor catalog organization, standardized factor studies, publication status, and reviewed projections under its publication contract. When a topic appears in both places, each site links to the authoritative source recorded in the study or publication manifest instead of copying the full material.
 
 ## Browse the research
 
 - [Research index](docs/index.md)
-- [Research website](https://runchengxie.github.io/quant-market-research/)
-- [Methods and research documentation](https://runchengxie.github.io/quant-market-research/docs/)
+- [Research website](https://runchengxie.com/quant-market-research/)
+- [Methods and research documentation](https://runchengxie.com/quant-market-research/docs/)
 - [Low-turnover research](docs/research/factors/low-turnover.md)
 - [Microcap research](docs/research/factors/microcap.md)
 - [BMLL US liquidity pilot](docs/research/bmll/README.md): reproducible queries and limitations; provider-derived results remain private.
 
-Ongoing in-depth small- and micro-cap investigations, literature cross-checks, and cross-market research are maintained in [A Study in Small Caps](https://runchengxie.github.io/a-study-in-small-caps/). Existing figures and records here remain dated historical sources; this handoff does not rerun them.
+Ongoing in-depth small- and micro-cap investigations, literature cross-checks, and cross-market research are maintained in [A Study in Small Caps](https://runchengxie.com/a-study-in-small-caps/). Existing figures and records here remain dated historical sources; this handoff does not rerun them.
 
 ## Local development
 
@@ -49,6 +49,6 @@ web/                  Astro website with its own source, tests, and dependencies
 docs/                 runbooks, data documentation, and research methods
 ```
 
-Trading costs and capacity: [study protocol](studies/ashare_execution_costs/README.md) · [public topic](https://runchengxie.github.io/quant-market-research/research/execution-costs/). Ten selected L2 dates and eighteen constrained strategy sensitivities are complete; actual execution calibration remains pending.
+Trading costs and capacity: [study protocol](studies/ashare_execution_costs/README.md) · [public topic](https://runchengxie.com/quant-market-research/research/execution-costs/). Ten selected L2 dates and eighteen constrained strategy sensitivities are complete; actual execution calibration remains pending.
 
 - [Commodity futures and equities](studies/china_commodity_equity/README.md): rolling allocation risks, cost budgets, sector ETF checks and macro-vintage limits.

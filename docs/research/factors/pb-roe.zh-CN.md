@@ -2,7 +2,7 @@
 
 [English page](pb-roe.md)
 
-> 因子研究的统一入口已迁至 [Quant Factor Observatory 的 PB/ROE 专题](https://runchengxie.github.io/quant-factor-observatory/studies/pb-roe)。本文保留当时公开数值的逐项核对、方法说明和市场研究上下文。
+> 因子研究的统一入口已迁至 [Quant Factor Observatory 的 PB/ROE 专题](https://runchengxie.com/quant-factor-observatory/studies/pb-roe)。本文保留当时公开数值的逐项核对、方法说明和市场研究上下文。
 
 > 研究状态为历史实验的公开汇总，数据截至 2026-08-31。下列数字已与源项目的结果 CSV、运行清单和审计记录核对。本站没有独立重跑完整历史，也不提供可交易策略结论。
 

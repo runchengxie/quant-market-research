@@ -2,7 +2,7 @@
 
 [English](liquidity-rebuild-20261016.md)
 
-四市场现已补出 **2025-09-30 共同日期快照**，历史区间也有了实际证券日分组结果。[统一研究页面](https://runchengxie.github.io/quant-market-research/research/liquidity/)以这次重建作为当前描述性证据，保留旧快照供追溯。这些结果描述历史成交活跃程度，尚不能证明实盘组合容量或历史时点可得性。
+四市场现已补出 **2025-09-30 共同日期快照**，历史区间也有了实际证券日分组结果。[统一研究页面](https://runchengxie.com/quant-market-research/research/liquidity/)以这次重建作为当前描述性证据，保留旧快照供追溯。这些结果描述历史成交活跃程度，尚不能证明实盘组合容量或历史时点可得性。
 
 ## 已补齐的结果
 

@@ -79,7 +79,7 @@ The semiconductor global model is positive in this retrospective sample, but the
 
 All 224 cost scenarios are available in the reviewed snapshot. They cover 0/5/10/20/40 bp round-trip assumptions, both input-delay cases, four exposure rules, and CNY 10,000/100,000/1,000,000 reference budgets with a 3 bp commission assumption subject to a CNY 5 minimum plus 1/5/10 bp one-way slippage. These are sensitivity inputs rather than actual broker quotes. The fixed reference budget is used for fees and prior-turnover admission while returns compound: it does **not** measure the capacity of a growing account. Lot rounding, order-book impact, distributions in a cash ledger, futures rolls and historical fee schedules are not replayed.
 
-![ETF cost sensitivity for the scheduled-input models](https://runchengxie.github.io/quant-market-research/charts/overseas-leadlag-cost.svg)
+![ETF cost sensitivity for the scheduled-input models](https://runchengxie.com/quant-market-research/charts/overseas-leadlag-cost.svg)
 
 ## Reproduction and publication boundary
 

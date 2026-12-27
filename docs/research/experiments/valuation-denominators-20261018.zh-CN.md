@@ -64,11 +64,11 @@
 
 完整性校验证明留存文件与哈希一致，不能证明过去每份财报在原公告时刻的版本，也不能证明供应商修订记录完整或经济口径正确。当前 TTM 的历史组成项可能已被后来修订。这是周末看到的财务快照与上一交易日价格的组合，不是周五收盘时的历史信号。
 
-复现脚本为 `scripts/analyze_valuation_definitions.py` `--vintage` 指向 owner 封存快照，`--daily-basic` 指向一个已留存的每日指标分区，`--output` 必须是仓库外的新目录。公开的[派生 JSON](https://runchengxie.github.io/quant-market-research/data/valuation_denominators_reviewed.json) 保存输入哈希、计算日期、报告期及来源披露／观测日期，不包含供应商原始财务金额或价格日线。脚本固定本例六家公司，缺失扣除项仍不可用。换一个数据版本重跑就是新观察，不能当作同一快照。
+复现脚本为 `scripts/analyze_valuation_definitions.py` `--vintage` 指向 owner 封存快照，`--daily-basic` 指向一个已留存的每日指标分区，`--output` 必须是仓库外的新目录。公开的[派生 JSON](https://runchengxie.com/quant-market-research/data/valuation_denominators_reviewed.json) 保存输入哈希、计算日期、报告期及来源披露／观测日期，不包含供应商原始财务金额或价格日线。脚本固定本例六家公司，缺失扣除项仍不可用。换一个数据版本重跑就是新观察，不能当作同一快照。
 
 ## 哪些已经展示，哪些还没完成
 
-[factor-observatory 的 PB/ROE 专题](https://runchengxie.github.io/quant-factor-observatory/studies/pb-roe) 已展示在 PB 上加入盈利能力的历史比较。[market-research 对应说明](../factors/pb-roe.zh-CN.md) 保留数值、研究背景及限制。它没有比较本文全部五种分母。本次口径表与当前计算样本发布在 market-research。将来完成标准化因子研究后，再按已有发布契约进入 observatory。
+[factor-observatory 的 PB/ROE 专题](https://runchengxie.com/quant-factor-observatory/studies/pb-roe) 已展示在 PB 上加入盈利能力的历史比较。[market-research 对应说明](../factors/pb-roe.zh-CN.md) 保留数值、研究背景及限制。它没有比较本文全部五种分母。本次口径表与当前计算样本发布在 market-research。将来完成标准化因子研究后，再按已有发布契约进入 observatory。
 
 后续须先冻结历史观测账本和全市场资格规则，分别报告共同样本、各指标可计算样本及按行业／年份的缺失率。金融与非金融应分开比较，并控制规模、行业和盈利能力，保留后来退市的公司。固定形成、执行、基准、修订和成本口径后，才能做配对收益检验。本次没有发布全市场最低估值名单，也没有验证哪种估值更赚钱。
 

@@ -2,7 +2,7 @@
 
 [中文](liquidity-rebuild-20261016.zh-CN.md)
 
-Four markets now have a reproducible common-date snapshot for **2025-09-30**, plus actual historical security-day summaries. This replaces the inherited snapshot as the current descriptive evidence on the [unified research page](https://runchengxie.github.io/quant-market-research/research/liquidity/). It does not establish executable portfolio capacity or historical point-in-time availability.
+Four markets now have a reproducible common-date snapshot for **2025-09-30**, plus actual historical security-day summaries. This replaces the inherited snapshot as the current descriptive evidence on the [unified research page](https://runchengxie.com/quant-market-research/research/liquidity/). It does not establish executable portfolio capacity or historical point-in-time availability.
 
 ## What changed
 
