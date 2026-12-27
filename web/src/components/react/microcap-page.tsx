@@ -340,7 +340,7 @@ function MicrocapMethodSection() {
       <div className="research-grid">
         <ResearchCard
           title={t("第一步 准备数据", "Step 1: Prepare the data")}
-          text={t("使用 Tushare（行情数据接口）的 A 股日线、估值和复权价格。另取停牌记录与 ST（特别处理股票）记录，用来核对没有报价的日期。行情数据目前覆盖到 2026 年 9 月 17 日。", "Use Tushare A-share daily prices, valuation data, and adjusted prices. Suspension and special-treatment records are also used to investigate dates without quotes. Market data currently runs through 2026-09-17.")}
+          text={t("使用 A 股日线、估值和复权价格。另取停牌记录与 ST（特别处理股票）记录，用来核对没有报价的日期。行情数据目前覆盖到 2026 年 9 月 17 日。", "Use A-share daily prices, valuation data, and adjusted prices. Suspension and special-treatment records are also used to investigate dates without quotes. Market data currently runs through 2026-09-17.")}
         />
         <ResearchCard
           title={t("第二步 选出股票", "Step 2: Select stocks")}
@@ -387,7 +387,7 @@ function MicrocapMethodSection() {
       <Panel title={t("页面里的几个英文词", "Terms used on this page")} tag={t("首次出现时说明", "Defined at first mention")}>
         <SimpleTable
           rows={[
-            { name: "Tushare", meaning: t("提供行情和其他金融数据的接口", "An interface providing market and other financial data.") },
+            { name: t("行情接口","Market data API"), meaning: t("提供行情和其他金融数据的接口", "An interface providing market and other financial data.") },
             { name: "`suspend_d`", meaning: t("每日停牌记录，保留项目内部键值", "Daily suspension records; the internal field name is retained.") },
             { name: "`stock_st`", meaning: t("ST 状态记录，保留项目内部键值", "Special-treatment status records; the internal field name is retained.") },
             { name: "ST", meaning: t("特别处理股票", "Special-treatment status for a listed stock.") },
@@ -526,7 +526,7 @@ export function MicrocapPageContent({ includeMethod = true }: { includeMethod?: 
       </div>
       <div className="panel">
         <div className="panel-title">
-          <h3>{t("规则重建净值（数据来源 Tushare）", "Rule-reconstructed NAV (source: Tushare)")}</h3>
+          <h3>{t("规则重建净值（日线数据）", "Rule-reconstructed NAV (daily prices)")}</h3>
           <span className="tag warm">{t("2015年以来 · 可悬停、缩放", "Since 2015 · hover and zoom")}</span>
         </div>
         <p className="panel-note">
@@ -534,7 +534,7 @@ export function MicrocapPageContent({ includeMethod = true }: { includeMethod?: 
         </p>
         <NavChart
           rows={reconstructedNav}
-          name={t("Tushare 规则重建净值", "Tushare rule-reconstructed NAV")}
+          name={t("日线规则重建净值", "Rule-reconstructed NAV")}
           color="#b96800"
         />
       </div>
