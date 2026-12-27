@@ -6,6 +6,7 @@ export type ReadingSummary = {
   sources: { path: string; sha256: string }[]; related: string[];
 };
 export const readingCopy = {
+  contents: ['List of figures', '图表目录'], print: ['Print / Save PDF', '打印或保存 PDF'],
   stage: ['Research stage', '研究阶段'],
   description: ['Historical description', '历史描述'], exploration: ['Historical exploration', '历史探索'],
   coverage: ['Sample dates', '样本日期'], scope: ['What is compared', '比较口径'],
