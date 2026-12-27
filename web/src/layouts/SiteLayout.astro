@@ -1,5 +1,7 @@
 ---
 import "../styles.css";
+import LocaleText from "../components/LocaleText.astro";
+import {withBase} from "../lib/routes";
 import '../styles/reading.css';
 import ResearchReadingTools from '../components/ResearchReadingTools.astro';
 import {summaryForRoute} from '../content/research-reading.server';
@@ -59,6 +61,11 @@ const readingSummary=summaryForRoute(Astro.url.pathname);
     <div class:list={["app", { "research-workbench": workbench }]}>
       <SiteHeader activeRoute={activeRoute} section={section} />
       <a class="skip-link" href="#main-content" data-locale-text data-en="Skip to content" data-zh="跳到正文">Skip to content</a>
+      {readingSummary && <div hidden class="edition-tools">
+        <details><summary><LocaleText as="span" text={readingCopy.contents}/></summary><ol></ol></details>
+        <a href={withBase(`/data-sources/#research-${readingSummary.id}`,import.meta.env.BASE_URL)}><LocaleText as="span" text={readingCopy.sources}/></a>
+        <button type="button" data-print-edition><LocaleText as="span" text={readingCopy.print}/></button>
+      </div>}
       <main id="main-content" class="site-main">{readingSummary && !workbench && readingSummary.id!=='low-turnover' && <a class="reading-shortcut" href="#research-summary" data-locale-text data-en={readingCopy.summaryLink[0]} data-zh={readingCopy.summaryLink[1]}>{readingCopy.summaryLink[0]}</a>}<slot />{readingSummary && <ResearchReadingTools summary={readingSummary}/>}</main>
       <SiteFooter />
     </div>
@@ -119,5 +126,38 @@ const readingSummary=summaryForRoute(Astro.url.pathname);
         });
       }
     })();
+  </script>
+  <script>
+    const tools = document.querySelector<HTMLElement>('.edition-tools');
+    if (tools) {
+      // Keep the factor workbench's annual chart above the fold.
+      document.querySelector('.research-workbench #research-summary')?.before(tools);
+      const list = tools.querySelector('ol')!;
+      const index = tools.querySelector('details')!;
+      const refresh = () => {
+        const rows = Array.from(document.querySelectorAll<HTMLElement>('main figure > figcaption:first-of-type'))
+          .filter(caption => caption.getClientRects().length && caption.innerText.trim());
+        list.replaceChildren(...rows.map(caption => {
+          const row = document.createElement('li');
+          const jump = document.createElement('button');
+          jump.type = 'button';
+          jump.textContent = caption.innerText.trim();
+          jump.onclick = () => {
+            index.open = false;
+            const figure = caption.closest('figure')!;
+            if (!figure.hasAttribute('tabindex')) figure.tabIndex = -1;
+            figure.focus({preventScroll:true});
+            figure.scrollIntoView({block:'start'});
+          };
+          row.append(jump);
+          return row;
+        }));
+        index.hidden = !rows.length;
+        return rows.length;
+      };
+      index.ontoggle = () => { if (index.open) refresh(); };
+      tools.querySelector<HTMLButtonElement>('[data-print-edition]')!.onclick = () => window.print();
+      tools.hidden = !refresh() && !tools.querySelector('a');
+    }
   </script>
 </html>
