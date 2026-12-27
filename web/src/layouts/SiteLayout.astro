@@ -130,6 +130,8 @@ const readingSummary=summaryForRoute(Astro.url.pathname);
   <script>
     const tools = document.querySelector<HTMLElement>('.edition-tools');
     if (tools) {
+      // Keep the factor workbench's annual chart above the fold.
+      document.querySelector('.research-workbench #research-summary')?.before(tools);
       const list = tools.querySelector('ol')!;
       const index = tools.querySelector('details')!;
       const refresh = () => {
