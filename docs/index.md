@@ -6,15 +6,25 @@ This site explains what public factor research has found so far, how the numbers
 
 English and Chinese pages have separate stable URLs. Use the language link at the top of a page to switch versions, or share that page's URL directly.
 
+## Research index
+
+What changes when the comparison group changes? The two turnover studies below use different samples and benchmarks. The second row cannot tell you how much of the first spread survives trading costs.
+
+| Question and source | Sample and finding | What remains open |
+| --- | --- | --- |
+| [Did low turnover predict higher returns?](research/factors/low-turnover.md) | Across 86 monthly selections from May 2019 to June 2026, the low group beat the high group by 1.38 percentage points per month. Regrouping after controls left about 1.20 points. | Positive earnings and available controls restrict the sample. A common after-cost test is still missing. |
+| [How much did style explain?](research/factors/smallcap-style-attribution.md) | Across 133 matched dates from June 2015 to June 2026, small low-turnover stocks beat the broad archive by 1.1277 points per month before costs. The fitted model left 0.1677 points unexplained. | The interval includes zero. The fit uses the same outcomes and lacks complete industry and value data. |
+| [Did adding ROE help?](research/factors/pb-roe.md) | In the historical comparison through August 2026, ranking the same candidates by PB alone produced higher returns than adding static ROE. | Does the result hold outside this candidate set? |
+| [How long did losses last?](research/factors/microcap.md) | Reconstructed portfolios of 50 to 800 small stocks sometimes took years to recover. Source coverage ends on 17 September 2026. | Some early prices and delisting exits still need review. |
+| [Could the orders fill?](research/experiments/microcap-execution-diagnostic-20260928.md) | A separate short simulation capped participation at 5% of daily traded value and charged 5 basis points per trade. Unfilled purchases left cash. | The simulation uses adjusted closing prices. It cannot establish realized trading costs. |
+
+On 26 December 2026 we checked these summaries against the linked records. To check the public projections locally after setup, run `uv run --locked --extra dev --extra duckdb pytest -q tests/test_low_turnover_reader_projection.py tests/test_aligned_style.py tests/test_microcap_execution.py`. The tests use fixtures and public evidence. Rebuilding the histories requires the source assets described in each study.
+
 ## Factor research
 
 - [Microcap ST comparability audit](research/experiments/microcap-st-comparability-audit-20261018.md): eligibility, delisting, weights and costs differ across study versions.
 - [Valuation denominators](research/experiments/valuation-denominators-20261018.md): definitions and a six-name observed-snapshot illustration; no historical return claim.
 - [Research closeout status](research-closeout-status.md): what has been checked, what remains open, and what each status means.
-- [PB and ROE](research/factors/pb-roe.md): whether adding profitability information changed a historical valuation comparison.
-- [Low turnover](research/factors/low-turnover.md): what low trading activity may reflect, and whether its historical return gap survived further checks.
-- [Microcap](research/factors/microcap.md): how reconstructed small-stock portfolios behaved, including their large losses and long recoveries.
-- [Microcap execution diagnostic](research/experiments/microcap-execution-diagnostic-20260928.md): what happened when a short historical sample was run through a simulated trading process.
 - [Small-cap turnover history](research/factors/smallcap-turnover-history.md): how much the smallest stocks traded in an earlier data period.
 - [Market style factor dictionary](research/factors/barra-factor-dictionary.md): plain definitions of the public style-factor measures and their source limits.
 - [Market style source inventory](research/factors/barra-source-inventory.md): which supporting materials can be used in public research.
