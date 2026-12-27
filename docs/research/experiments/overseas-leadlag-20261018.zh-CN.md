@@ -79,7 +79,7 @@ TuShare 的 FXCM 外汇日线按 GMT 日期标记。本轮对美元兑离岸人�
 
 公开文件保留了 224 个成本情景，包括两种信息延迟、四种持仓规则、双边合计 0/5/10/20/40bp，以及 1 万／10 万／100 万元参考金额。在金额情景中，假设单边佣金 3bp、最低 5 元，再加单边 1/5/10bp 滑点。这些是研究假设，不是实测券商费率。参考金额固定用于费用与成交额准入，而收益会复利，因此不能将其解释为持续增长账户的实际容量。整手取整、盘口冲击、现金分红账本、期货换月及历史费率未完整回放。
 
-![默认时间假设下的 ETF 成本敏感性](https://runchengxie.github.io/quant-market-research/charts/overseas-leadlag-cost.svg)
+![默认时间假设下的 ETF 成本敏感性](https://runchengxie.com/quant-market-research/charts/overseas-leadlag-cost.svg)
 
 ## 复现与公开范围
 

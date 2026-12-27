@@ -6,19 +6,19 @@
 
 本项目属于 Quant Research 项目系列，与同系列的数据、研究框架和交付项目各自独立维护、按接口协作。私有策略和模型由 `quant-research` 管理，市场原始数据由 `quant-market-data-platform` 管理，通用回测能力由 `quant-platform` 提供。
 
-本仓库维护独立的公开市场研究项目、可复现方法和项目级证据。[Quant Factor Observatory](https://runchengxie.github.io/quant-factor-observatory/) 负责因子目录组织、标准化因子专题、发布状态和符合其发布契约的审核投影。同一主题同时出现在两站时，以专题或发布 manifest 标注的权威来源为准，通过链接导览，不复制整份材料。
+本仓库维护独立的公开市场研究项目、可复现方法和项目级证据。[Quant Factor Observatory](https://runchengxie.com/quant-factor-observatory/) 负责因子目录组织、标准化因子专题、发布状态和符合其发布契约的审核投影。同一主题同时出现在两站时，以专题或发布 manifest 标注的权威来源为准，通过链接导览，不复制整份材料。
 
 ## 浏览研究
 
 - [研究索引](docs/index.zh-CN.md)
-- [研究网页](https://runchengxie.github.io/quant-market-research/)
-- [研究方法与说明](https://runchengxie.github.io/quant-market-research/docs/)
+- [研究网页](https://runchengxie.com/quant-market-research/)
+- [研究方法与说明](https://runchengxie.com/quant-market-research/docs/)
 - [低换手研究](docs/research/factors/low-turnover.zh-CN.md)
 - [微盘股研究](docs/research/factors/microcap.zh-CN.md)
 - [BMLL 美股流动性试验](docs/research/bmll/README.zh-CN.md)，包含复现查询与解释限制，供应商派生结果保留在私有数据目录。
 - 网站由 `web/` 中的 Astro 应用构建，只有公开 Markdown allowlist 中的文档会被渲染。MkDocs 已不属于网站构建流程或运行依赖。
 
-小盘股与微盘股的持续深入研究、文献交叉核查和跨市场研究，现由 [A Study in Small Caps](https://runchengxie.github.io/a-study-in-small-caps/) 维护。本站现有图表与记录保留为注明日期的历史来源；本次衔接没有重新运行研究。
+小盘股与微盘股的持续深入研究、文献交叉核查和跨市场研究，现由 [A Study in Small Caps](https://runchengxie.com/a-study-in-small-caps/) 维护。本站现有图表与记录保留为注明日期的历史来源；本次衔接没有重新运行研究。
 
 ## 本地运行
 
@@ -47,6 +47,6 @@ uv run market-research --help
 - `web/`：独立的 Astro 网站应用，有自己的源码、脚本、测试和依赖。
 - `docs/`：运行手册、数据说明和研究方法文档。
 
-交易成本与策略容量：[专题协议](studies/ashare_execution_costs/README.zh-CN.md) · [公开专题](https://runchengxie.github.io/quant-market-research/research/execution-costs/)。已完成十个交易日的盘口扩展与18组受约束策略诊断，真实执行校准仍待完成。
+交易成本与策略容量：[专题协议](studies/ashare_execution_costs/README.zh-CN.md) · [公开专题](https://runchengxie.com/quant-market-research/research/execution-costs/)。已完成十个交易日的盘口扩展与18组受约束策略诊断，真实执行校准仍待完成。
 
 - [商品期货与股票收益](studies/china_commodity_equity/README.zh-CN.md)：滚动配置风险、成本空间、商品ETF核对与宏观历史版本限制。

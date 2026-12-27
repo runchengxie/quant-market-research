@@ -2,7 +2,7 @@
 
 [Chinese version](pb-roe.zh-CN.md)
 
-This page preserves the public summary of historical PB/ROE experiments and their method notes. The unified research entry now lives in the [PB/ROE study at Quant Factor Observatory](https://runchengxie.github.io/quant-factor-observatory/studies/pb-roe).
+This page preserves the public summary of historical PB/ROE experiments and their method notes. The unified research entry now lives in the [PB/ROE study at Quant Factor Observatory](https://runchengxie.com/quant-factor-observatory/studies/pb-roe).
 
 **Plain-language takeaway:** In this historical comparison using the same candidate stocks, adding static ROE produced lower returns and information ratios than ranking by PB alone. This finding applies to this sample and these rules; it does not show that ROE is generally ineffective. The “PB-only” group still required ROE data to be available.
 

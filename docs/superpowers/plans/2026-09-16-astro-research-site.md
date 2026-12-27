@@ -14,7 +14,7 @@
 
 - Python 研究代码、研究计算和数据刷新流程保持不变。
 - `web/public/data/` 中已审核的公开 JSON/CSV 路径和字段保持不变。
-- 静态站部署到 `https://runchengxie.github.io/quant-market-research/`，支持 GitHub Pages 子路径。
+- 静态站部署到 `https://runchengxie.com/quant-market-research/`，支持 GitHub Pages 子路径。
 - MkDocs 继续发布到 `/docs/`，只输出白名单中的公开说明页和必要资源。
 - 不发布 `outputs/`、原始数据、内部手册、本机路径或凭证。
 - 所有新路由须能直接访问、刷新和复制分享，旧 hash 入口须跳转到对应路由或区块。

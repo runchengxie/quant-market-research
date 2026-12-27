@@ -45,7 +45,7 @@ ADV20 is average traded value over the prior 20 sessions. Participation and slip
 
 Compare a benchmark with portfolios excluding the highest-turnover group or favoring low turnover under one ledger and cost model. The existing exclusion test found only a small difference, about 5.46% versus 5.33% annualized net returns. Preserve timestamped registration before future holding periods and retain every specification tried.
 
-The 120-session snapshot reports 7.60% net annualized return. A later same-input replay gives about 4.22% at a 90-observation minimum and 6.26% at 45. The original run remains unrecovered and the discrepancy is unresolved. Retain the plot as a historical record rather than selecting a best window from it. [Window review](https://runchengxie.github.io/quant-market-research/research/microcap/#microcap-window-evidence)
+The 120-session snapshot reports 7.60% net annualized return. A later same-input replay gives about 4.22% at a 90-observation minimum and 6.26% at 45. The original run remains unrecovered and the discrepancy is unresolved. Retain the plot as a historical record rather than selecting a best window from it. [Window review](https://runchengxie.com/quant-market-research/research/microcap/#microcap-window-evidence)
 
 The Chinese companion retains the complete early definitions, window tests, execution scenarios, conflicting archives and reproduction instructions.
 
