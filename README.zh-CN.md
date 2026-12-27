@@ -10,10 +10,11 @@
 
 ## 浏览研究
 
+- [研究索引](docs/index.zh-CN.md)
 - [研究网页](https://runchengxie.github.io/quant-market-research/)
 - [研究方法与说明](https://runchengxie.github.io/quant-market-research/docs/)
-- [低换手研究](docs/research/factors/low-turnover.md)
-- [微盘股研究](docs/research/factors/microcap.md)
+- [低换手研究](docs/research/factors/low-turnover.zh-CN.md)
+- [微盘股研究](docs/research/factors/microcap.zh-CN.md)
 - [BMLL 美股流动性试验](docs/research/bmll/README.zh-CN.md)，包含复现查询与解释限制，供应商派生结果保留在私有数据目录。
 - 网站由 `web/` 中的 Astro 应用构建，只有公开 Markdown allowlist 中的文档会被渲染。MkDocs 已不属于网站构建流程或运行依赖。
 

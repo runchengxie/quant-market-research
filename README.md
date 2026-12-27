@@ -10,6 +10,7 @@ This repository owns independent public market research projects, their reproduc
 
 ## Browse the research
 
+- [Research index](docs/index.md)
 - [Research website](https://runchengxie.github.io/quant-market-research/)
 - [Methods and research documentation](https://runchengxie.github.io/quant-market-research/docs/)
 - [Low-turnover research](docs/research/factors/low-turnover.md)

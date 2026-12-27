@@ -8,15 +8,25 @@
 
 每个专题会先说明目前能得出的结论，再列关键数字、证据限制和下一步。页面保留完整研究细节，遇到缩写和专业词时会先解释它们与结论的关系。
 
+## 研究索引
+
+换一组股票来比较，结果会变多少？下面两项低换手研究用了不同的样本和基准。第二行的结果不能用来估算第一行扣除交易成本后还剩多少。
+
+| 问题与来源 | 样本和发现 | 还要核对什么 |
+| --- | --- | --- |
+| [低换手股票后续收益更高吗？](research/factors/low-turnover.zh-CN.md) | 2019 年 5 月至 2026 年 6 月共选股 86 次。低换手组月均收益高出高换手组 1.38 个百分点。控制其他特征后重新分组，差距约为 1.20 个百分点。 | 样本要求盈利为正且控制变量可用。还缺同一口径的扣费检验。 |
+| [风格能解释多少收益差？](research/factors/smallcap-style-attribution.zh-CN.md) | 2015 年 6 月至 2026 年 6 月共匹配 133 期。小市值低换手组比存档大样本月均多赚 1.1277 个百分点，未扣成本。模型剩下 0.1677 个百分点未能解释。 | 残差区间包含零。模型用同一批收益拟合，行业和估值数据也不完整。 |
+| [加入 ROE 有帮助吗？](research/factors/pb-roe.zh-CN.md) | 截至 2026 年 8 月，在同一批候选股票里，只按市净率排序的历史收益更高。加入静态 ROE 后收益下降。 | 换一批候选股票，结果还成立吗？ |
+| [跌了多久才回本？](research/factors/microcap.zh-CN.md) | 按历史规则重建的组合持有 50 至 800 只小市值股票，有时要几年才能回到前高。数据覆盖至 2026 年 9 月 17 日。 | 部分早期价格和退市退出记录仍待核实。 |
+| [订单能成交吗？](research/experiments/microcap-execution-diagnostic-20260928.zh-CN.md) | 另一次短期模拟把成交额上限设为个股日成交额的 5%，每笔收取 5 个基点。没买成的部分保留现金。 | 模拟使用复权收盘价，无法据此确定实际交易成本。 |
+
+2026 年 12 月 26 日按各专题记录核对了摘要。配置好环境后，可运行 `uv run --locked --extra dev --extra duckdb pytest -q tests/test_low_turnover_reader_projection.py tests/test_aligned_style.py tests/test_microcap_execution.py`，用测试样例和公开材料核对结果。重算完整历史还需要各专题列出的源数据。
+
 ## 因子研究
 
 - [小微盘 ST 口径审计](research/experiments/microcap-st-comparability-audit-20261018.zh-CN.md)。逐版本核对历史资格、退市退出、权重及成本，不能把市值尾部剔除当作 ST 对照。
 - [低估值口径与当前样本](research/experiments/valuation-denominators-20261018.zh-CN.md)。五种分母、六家公司当前快照计算及尚未完成的历史检验。
 - [公开研究收口状态](research-closeout-status.zh-CN.md)。查看已完成的核对、仍待补充的数据或人工验证，以及各状态的含义。
-- [PB 与 ROE。怎样比较估值和盈利能力](research/factors/pb-roe.zh-CN.md)。在同一批候选股票中，加入盈利能力指标后，历史对照发生了什么变化。
-- [低换手。它可能反映哪些特征](research/factors/low-turnover.zh-CN.md)。低换手可能和什么特征同时出现，控制这些特征后收益差还剩多少。
-- [微盘股。收益证据与水下时间](research/factors/microcap.zh-CN.md)。按历史规则重建的小市值组合经历过多大跌幅、多久才回到前高。
-- [微盘组合公共执行模拟诊断](research/experiments/microcap-execution-diagnostic-20260928.zh-CN.md)。把短期样本放进模拟交易流程后，哪些订单成交、哪些限制了结果。
 - [2008–2014 年小市值成交活跃度补充](research/factors/smallcap-turnover-history.zh-CN.md)。早年小市值股票的成交额大致如何，数据能说明什么。
 - [市场风格因子字典](research/factors/barra-factor-dictionary.zh-CN.md)。公开研究中各类风格指标的含义，以及它们与商业模型的边界。
 - [市场风格分析资料清单](research/factors/barra-source-inventory.zh-CN.md)。哪些支撑材料可以公开用于研究。
