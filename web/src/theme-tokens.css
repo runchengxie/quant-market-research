@@ -24,7 +24,7 @@
   --chart-tooltip: #252525;
   --table-hover: #f0e9df;
   --font-body: "Manrope Variable", "Noto Sans SC Variable", "Source Han Sans CN", "PingFang SC", sans-serif;
-  --font-heading: "Noto Serif SC Variable", "Source Han Serif CN", "Songti SC", serif;
+  --font-heading: Georgia, "Times New Roman", "Noto Serif CJK SC", "Noto Serif SC Variable", "Source Han Serif CN", "Songti SC", serif;
   --font-mono: "DM Mono", "Noto Sans SC Variable", "Source Han Sans CN", monospace;
 }
 

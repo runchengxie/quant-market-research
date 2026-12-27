@@ -16,14 +16,14 @@ const colors=['var(--accent)','var(--replication-blue)'];
   <h3 id={'chart-'+chart.id}><T as="span" text={b(chart.title)}/></h3>
   <T class="chart-context" text={b(chart.context)}/>
   <T class="chart-metric" text={b(chart.metric)}/>
-  <ul class="replication-legend">{chart.series.map((series,index)=><li><span style={'background:'+colors[index%colors.length]}></span><T as="span" text={b(series.label)}/></li>)}</ul>
+  <ul class="replication-legend">{chart.series.map((series,index)=><li><span style={'background-color:'+colors[index%colors.length]}></span><T as="span" text={b(series.label)}/></li>)}</ul>
   <T class="chart-scale" text={chart.id==='breadth'?c.barScale:c.turnScale}/>
   <div class="replication-bars" role="list">
     {chart.categories.map((category,i)=><div class="replication-bar-group" role="listitem">
       <p class="replication-bar-category"><span>{category['en-US']}</span> <T as="span" text={c.holdingUnit}/></p>
       <div>{chart.series.map((series,j)=>{const value=series.values[i];return <div class="replication-bar-row">
         <T class="replication-bar-label" as="span" text={b(series.label)}/>
-        <div class="replication-bar-track" aria-hidden="true"><span style={'width:'+(value===null?0:value/top*100)+'%;background:'+colors[j%colors.length]}></span></div>
+        <div class="replication-bar-track" aria-hidden="true"><span style={'width:'+(value===null?0:value/top*100)+'%;background-color:'+colors[j%colors.length]}></span></div>
         <span class="replication-bar-value">{fmt(value)}</span>
       </div>})}</div>
     </div>)}

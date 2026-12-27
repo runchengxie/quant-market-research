@@ -1,3 +1,4 @@
+import "./bar-ink";
 import * as echarts from "echarts/core";
 import type { EChartsOption } from "echarts";
 import { BarChart, LineChart } from "echarts/charts";
