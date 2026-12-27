@@ -5,8 +5,8 @@ const sourceNoteTranslations: Record<string, string> = {
   "网页发布年度和月度汇总及审计摘要；完整日频明细保留在仓库外的研究输出目录。": "The site publishes annual and monthly summaries plus an audit summary. Full daily details remain in the research output directory outside the repository.",
   "1999 年至 2021 年 3 月以前的历史主要属于回溯数据。": "Most observations before March 2021 were backfilled.",
   "月频最大回撤会低估日内和日间回撤。": "Monthly maximum drawdown understates intramonth and interday drawdowns.",
-  "公开资料参考口径不是 Tushare 直接返回的 Wind 原始序列。": "The public-reference series is not the raw Wind series returned directly by Tushare.",
-  "这是基于本地 Tushare 日线数据的规则重建，不是 Wind 8841431.WI 官方指数。": "This is a rule-based reconstruction from local Tushare daily data, not the official Wind 8841431.WI index.",
+  "公开资料参考口径不是 Tushare 直接返回的 Wind 原始序列。": "The public-reference series is not the raw Wind series returned directly by the data service.",
+  "这是基于本地 Tushare 日线数据的规则重建，不是 Wind 8841431.WI 官方指数。": "This is a rule-based reconstruction from local daily data, not the official Wind 8841431.WI index.",
   "使用复权收盘价计算，当前版本未模拟涨跌停无法成交、手续费、印花税、冲击成本和资金容量。": "Returns use adjusted closing prices. This version does not simulate unfilled trades at price limits, commissions, stamp duty, market impact, or capital capacity.",
   "调仓信号使用当日总市值，收益从下一交易日收盘价计算，保留了一天的持有滞后。": "Rebalancing signals use same-day total market value; returns begin at the next trading-day close, retaining a one-day holding lag.",
   "strict 是唯一主口径；其余均为敏感性，不用于替换网页主曲线。": "Strict is the sole primary basis. Other variants are sensitivities and do not replace the main site series.",
@@ -21,6 +21,8 @@ const sourceNoteTranslations: Record<string, string> = {
 };
 
 const chineseSourceNotes:Record<string,string>={
+ "这是基于本地 Tushare 日线数据的规则重建，不是 Wind 8841431.WI 官方指数。":"这套规则用本地日线重建净值，与官方指数 8841431.WI 的口径不同。",
+ "公开资料参考口径不是 Tushare 直接返回的 Wind 原始序列。":"公开资料参考口径与数据接口直接提供的官方原始序列不同。",
  "strict 是唯一主口径；其余均为敏感性，不用于替换网页主曲线。":"主图采用strict严格计价口径。其他假设分别保留为敏感性比较结果。",
 };
 export const sourceNoteTranslationsForAudit = sourceNoteTranslations;

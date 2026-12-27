@@ -28,11 +28,11 @@ const englishSnapshotCopy: Record<string, { source: string; caveats: string[] }>
     ],
   },
   microcap: {
-    source: "Tushare A-share daily data with reconstructed trading rules",
+    source: "A-share daily data with reconstructed trading rules",
     caveats: ["Membership, delistings, suspensions, and trading restrictions still require external audit."],
   },
   microcap_repair: {
-    source: "Tushare cleaned A-share daily data, suspension records, and special-treatment status audit",
+    source: "Cleaned A-share daily data, suspension records, and special-treatment status audit",
     caveats: [
       "This is a missing-price classification and return-sensitivity audit only; it does not replace the strict primary NAV.",
       "Of 1,848 positions with missing prices, 1,848 have suspension evidence; 210 also have special-treatment evidence. Another 274 remain unclassified. No reliable delisting-date evidence is currently available.",
@@ -40,7 +40,7 @@ const englishSnapshotCopy: Record<string, { source: string; caveats: string[] }>
     ],
   },
   turnover: {
-    source: "Tushare cleaned A-share daily prices and valuation data",
+    source: "Cleaned A-share daily prices and valuation data",
     caveats: [
       "The cleaned definition from 2015 onward is updated through the latest completed trading day, 2026-09-17.",
       "The historical definition from 2008 onward is also updated through 2026-09-17, but its special-treatment and suspension eligibility fields are incomplete.",
@@ -58,7 +58,7 @@ const englishSnapshotCopy: Record<string, { source: string; caveats: string[] }>
     ],
   },
   capacity_data_quality: {
-    source: "A-share published TuShare minute-to-daily reconciliation, platform coverage receipt and selected-date Level 2 aggregates",
+    source: "Published A-share minute-to-daily reconciliation, platform coverage receipt and selected-date Level 2 aggregates",
     caveats: [
       "Nine exchange-calendar gaps remain and the full native minute-data semantic rebaseline is incomplete.",
       "Market-wide daily totals agree closely, but 1.76% of matched security-days differ by more than 1%; the cause is unresolved.",
