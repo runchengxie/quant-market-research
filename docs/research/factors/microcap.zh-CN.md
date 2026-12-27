@@ -138,7 +138,7 @@ uv run --extra duckdb python scripts/audit_microcap_adjustments.py \
 
 ## 小微盘研究地图 历史、因子与执行
 
-本节于 2026-10-16 整理公开证据，没有重新运行实验，也没有延长各项样本。[专题入口](https://runchengxie.com/quant-market-research/research/microcap/)将相关问题串起来，原有详细记录继续保留。
+本节于 2026-10-16 整理公开证据，没有重新运行实验，也没有延长各项样本。[专题入口](https://runchengxie.github.io/quant-market-research/research/microcap/)将相关问题串起来，原有详细记录继续保留。
 
 | 问题 | 已有公开证据 | 主要限制 | 下一步 |
 | --- | --- | --- | --- |

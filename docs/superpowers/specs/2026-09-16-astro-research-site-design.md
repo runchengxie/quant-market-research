@@ -74,7 +74,7 @@ Astro 页面负责可静态确定的标题、描述、方法、解释和风险�
 
 实施前应核对 `main.tsx` 和组件中的锚点、导航文案与页面状态，确认表中的旧 hash 含义。若旧链接代表页面内区块，应跳转到新页面的对应区块；若只代表页面，应跳转到页面根部。不得让旧 hash 失效或意外落在总览页。
 
-现有说明站继续使用 `https://runchengxie.com/quant-market-research/docs/`，原 MkDocs 构建顺序和公开文档白名单保持有效。README 中网页与说明站的链接继续可用。
+现有说明站继续使用 `https://runchengxie.github.io/quant-market-research/docs/`，原 MkDocs 构建顺序和公开文档白名单保持有效。README 中网页与说明站的链接继续可用。
 
 ## 设计变量
 

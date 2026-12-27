@@ -16,7 +16,7 @@ The [microcap execution diagnostic](../experiments/microcap-execution-diagnostic
 
 ## Research map: history, factors and execution
 
-Public evidence synthesis reviewed on 2026-10-16. This review did not rerun the studies or extend their sample dates. The [micro-cap topic page](https://runchengxie.com/quant-market-research/research/microcap/) connects the following questions without treating them as one strategy.
+Public evidence synthesis reviewed on 2026-10-16. This review did not rerun the studies or extend their sample dates. The [micro-cap topic page](https://runchengxie.github.io/quant-market-research/research/microcap/) connects the following questions without treating them as one strategy.
 
 | Question | Available public evidence | Important boundary | Next useful evidence |
 | --- | --- | --- | --- |
