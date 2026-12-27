@@ -615,3 +615,20 @@ body { font-size: 15px; line-height: 1.75; }
 .research-image-export { margin:20px 0; }
 .research-image-export button { cursor:pointer; }
 .research-image-export button:disabled { cursor:wait; opacity:.7; }
+
+/* Textures clarify series without changing sign colors or bar geometry. */
+:root { --print-lines: repeating-linear-gradient(-45deg, transparent 0 3px, rgb(255 253 244 / 56%) 3px 4px); }
+main :is(.report-bar i,.evidence-bar-fill,.hub-bar,.operations-bar-track i,.correlation-track i,.valuation-gap-track > div,.factor-summary-bar),
+.replication-bar-group .replication-bar-row:not(:first-child) .replication-bar-track > span,
+.replication-legend li:not(:first-child) > span:first-child {
+  background-image:var(--print-lines);
+  border-radius:0;
+  print-color-adjust:exact;
+}
+main :is(.operations-bar-track,.evidence-bar-track){border-radius:0}
+main :is(table,figure,.factor-summary-track,.report-bar){font-variant-numeric:tabular-nums}
+main :is(figcaption,caption){line-height:1.65;text-wrap:pretty}
+main h2 {text-wrap:balance}
+@media(forced-colors:active){
+  main :is(.report-bar i,.evidence-bar-fill,.hub-bar,.replication-bar-track > span,.factor-summary-bar){forced-color-adjust:none;background:CanvasText}
+}
