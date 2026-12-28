@@ -43,8 +43,8 @@ A termination notice blocks new buys only after its available time. It cannot er
 
 ## Work sequence
 
-1. Use the existing positive-state table to publish a source-consistency check for 2025 ST candidates and selected dates. Fetch the separate `st` event endpoint only if a signal-relevant discrepancy remains.
-2. Before the first session under a replacement protocol, register hashes of the window, parameters, primary metrics and missing-data policy; then archive daily inputs and receipts.
+1. The [2025 ST cross-check](execution-validation-st-crosscheck.json) covered 9,680 decisions across 106 previously selected names. No positive state overlapped a target date. The panel lacked ST availability dates. Full candidate coverage and historical revisions remain unverified. Consider another event source only for signal-relevant discrepancies.
+2. The 2026-12-28 directory check found the historical suite but no designated prospective cohort directory. Rehearse daily capture under the [archive contract](execution-validation-holdout-archive.md), register hashes of the replacement window, parameters, primary metrics and missing-data policy before the first session, then archive daily inputs and receipts.
 3. Only if candidate-wide termination filtering is a required hypothesis and the account's access is confirmed, sample TuShare announcements or issuer-specific notices. Manually audit title recall, `rec_time`, original PDFs and source coverage.
 4. To measure queueing and own impact, obtain timestamped historical trades, changes in at least ten book levels and actual parent/child order and fill records. TuShare points, daily bars and minute bars do not replace these records.
 
