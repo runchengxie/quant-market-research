@@ -56,13 +56,14 @@ class Query:
             and isinstance(self.sql, str)
             and self.sql.lstrip().upper().startswith(("SELECT ", "WITH "))
             and hashlib.sha256(self.sql.encode()).hexdigest() == self.sql_sha256
-            and len(self.cells) == len(set(self.cells)) == 60
-            and len({c[0] for c in self.cells}) == 5
-            and len({c[1] for c in self.cells}) == 12
+            and len(self.cells) == 60
             and all(
                 isinstance(c, tuple) and len(c) == 2 and all(isinstance(v, str) and v for v in c)
                 for c in self.cells
             )
+            and len(set(self.cells)) == 60
+            and len({c[0] for c in self.cells}) == 5
+            and len({c[1] for c in self.cells}) == 12
         )
 
 

@@ -149,6 +149,19 @@ def test_invalid_frozen_request_denied_without_writes(query):
     assert transport.calls == []
 
 
+@pytest.mark.parametrize(
+    "cell",
+    [(), (CELLS[0][0],), (*CELLS[0], "extra"), list(CELLS[0]), None, ("", "S0"), ("date", 1)],
+)
+def test_malformed_grid_cell_denied_before_transport(cell):
+    query = replace(QUERY, cells=(cell, *CELLS[1:]))
+    result, transport, _ = check(query=query)
+    assert result.outcome == "DENIED"
+    assert result.operations == []
+    assert transport.calls == []
+    assert query.valid() is False
+
+
 def test_start_lost_response_gets_state_before_any_submit_and_never_reposts():
     result, transport, _ = check({"warehouse_start": [TimeoutError()]})
     assert result.outcome == "UNKNOWN"
