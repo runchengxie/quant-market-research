@@ -2,6 +2,8 @@
 
 [English README](README.md)
 
+只在两处排任务。[策略探索](docs/research-closeout-status.zh-CN.md)按问题查证据，小微盘子任务沿用 SC 编号。[代码与算法](docs/execution-validation-next-stage.zh-CN.md)维护数据与执行验证顺序。旧方案和启动检查表只作复核依据。
+
 本项目维护可复现的公开市场研究代码、方法说明和研究网页，主题包括指数与 ETF、流动性、微盘股、现金流和风格因子。原始行情和完整运行结果保存在仓库之外。
 
 本项目属于 Quant Research 项目系列，与同系列的数据、研究框架和交付项目各自独立维护、按接口协作。私有策略和模型由 `quant-research` 管理，市场原始数据由 `quant-market-data-platform` 管理，通用回测能力由 `quant-platform` 提供。
