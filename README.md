@@ -2,6 +2,8 @@
 
 [中文 README](README.zh-CN.md)
 
+Maintain two queues. Use [strategy research](docs/research-closeout-status.md) for questions and existing SC identifiers for small-cap work. Use [engineering and algorithms](docs/execution-validation-next-stage.md) for data and execution checks. Past protocols and launch criteria are reference material.
+
 Reproducible public market research methods, reviewed derived results, and a research website covering indices and ETFs, liquidity, microcaps, cash flow, and style factors. Raw market data and complete run outputs remain outside the repository.
 
 Private strategies and models are maintained by `quant-research`. Market data is owned by `quant-market-data-platform`. Shared backtesting and execution simulation come from `quant-platform`.

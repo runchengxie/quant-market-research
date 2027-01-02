@@ -69,9 +69,9 @@ After 252 eligible sessions, freeze the archive and independently verify the reg
 
 ## Start checklist
 
-- [ ] A new protocol version is reviewed and its exact bytes are archived without changing v1.
-- [ ] Registration contains the fields above and is timestamped before the first eligible session.
-- [ ] External DATA_ROOT destination, permissions, immutable retention and backups are verified.
-- [ ] Daily capture and completeness-only validation have passed the documented synthetic rehearsal; tests create no real session or DATA_ROOT file.
-- [ ] Failure handling prevents late data from being relabeled as timely and corrections from overwriting original inputs.
-- [ ] Interim access is restricted to completeness metadata; performance output remains unavailable until one-time closeout.
+- A new protocol version is reviewed and its exact bytes are archived without changing v1.
+- Registration contains the fields above and is timestamped before the first eligible session.
+- External DATA_ROOT destination, permissions, immutable retention and backups are verified.
+- Daily capture and completeness-only validation have passed the documented synthetic rehearsal; tests create no real session or DATA_ROOT file.
+- Failure handling prevents late data from being relabeled as timely and corrections from overwriting original inputs.
+- Interim access is restricted to completeness metadata; performance output remains unavailable until one-time closeout.
