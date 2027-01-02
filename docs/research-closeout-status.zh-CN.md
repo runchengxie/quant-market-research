@@ -2,6 +2,13 @@
 
 [English page](research-closeout-status.md)
 
+## 策略探索待办
+
+低换手与小微盘沿用下方登记表，状态只在登记表中更新。其他方向按以下条件重启，旧协议保留原始设计。
+
+- 风格归因先比较四项质量子因子与 ROE、ROA 口径，同时报告覆盖率和组合暴露变化。
+- 板块与 ETF 先核对共同覆盖期，再检验费用与跟踪误差。代表性配对无法说明全市场表现。
+
 ## 小微盘研究还缺哪些证据？
 
 [11 月 29 日复核的任务清单](https://github.com/runchengxie/quant-market-research/blob/main/studies/smallcap_investability/README.zh-CN.md)记录了 30 项交付。6 项完成限定范围内的工作，16 项部分完成，8 项等待证据。进度以清单为准。

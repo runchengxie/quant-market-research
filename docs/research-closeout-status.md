@@ -2,6 +2,13 @@
 
 [Chinese version](research-closeout-status.zh-CN.md)
 
+## Strategy research queue
+
+Update turnover and small-cap tasks only in the registry below. Reopen other studies under these conditions. Historical protocols preserve the original design.
+
+- For style attribution, compare the four quality components and ROE versus ROA. Report changes in coverage and portfolio exposure.
+- For sector and ETF comparisons, align dates before measuring fees and tracking error. Representative pairs cannot establish market-wide performance.
+
 ## What still blocks the small-cap study?
 
 The [29 November 2026 checklist](https://github.com/runchengxie/quant-market-research/blob/main/studies/smallcap_investability/README.md) recorded 30 deliverables. Six were complete within scope, 16 partial and eight waiting for evidence. Follow the checklist for changes.
