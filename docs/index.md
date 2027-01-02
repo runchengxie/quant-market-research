@@ -2,9 +2,7 @@
 
 [Chinese version](index.zh-CN.md)
 
-This site explains what public factor research has found so far, how the numbers were produced, and what is still uncertain. Start with a topic's plain-language takeaway, then use the tables and method notes to check the details.
-
-English and Chinese pages have separate stable URLs. Use the language link at the top of a page to switch versions, or share that page's URL directly.
+Use the table for findings. Check [research closeout status](research-closeout-status.md) for conflicting small-cap replays and prospective validation requirements.
 
 ## Research index
 

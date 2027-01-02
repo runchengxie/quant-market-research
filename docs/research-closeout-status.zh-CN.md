@@ -1,14 +1,22 @@
-# 研究收口状态（2026-09-18）
+# 研究收口状态
 
 [English page](research-closeout-status.md)
 
-这页记录公开研究目前处于什么阶段，已经完成哪些整理，以及还缺哪些数据或人工核验。这里的状态只描述研究证据，不代表策略已经可以直接交易。
+## 小微盘研究还缺哪些证据？
 
-## 当前状态
+[11 月 29 日复核的任务清单](https://github.com/runchengxie/quant-market-research/blob/main/studies/smallcap_investability/README.zh-CN.md)记录了 30 项交付。6 项完成限定范围内的工作，16 项部分完成，8 项等待证据。进度以清单为准。
+
+| 问题 | 目前能判断什么 | 复核入口 |
+| --- | --- | --- |
+| 120 个交易日的结果能引用哪个？ | 7.60%、4.22% 和 6.26% 还没有对齐。找回文件也不足以还原原始运行。 | [SC-002](https://github.com/runchengxie/quant-market-research/blob/main/studies/smallcap_investability/README.zh-CN.md#sc-002) 核对输入、生成代码和样本筛选规则。 |
+| 三组目标名单能比较净收益吗？ | 名单已生成。历史成员、公司行动、缺价退市处理和现金账本仍未全部核实。 | [SC-009](https://github.com/runchengxie/quant-market-research/blob/main/studies/smallcap_investability/README.zh-CN.md#sc-009) 列出四项前置检查。 |
+| 前瞻验证已经开始了吗？ | 协议仍是草案，12 期和 24 期两个版本尚未统一。历史数据不能补作前瞻样本。 | [SC-027](https://github.com/runchengxie/quant-market-research/blob/main/studies/smallcap_investability/README.zh-CN.md#sc-027) 记录冻结条件。 |
+
+## 2026 年 9 月 18 日复核记录
 
 状态词的意思 `exploration` 表示仍在探索，结论可能随新检查改变。`incomplete` 表示关键数据或核验还缺失。`derived` 表示这是从其他数据加工出的结果，并不自动等于已独立验证。表格中的 PIT 是点时数据，即研究当时已经能够获得的信息。ADV 是一段时间内的平均成交额，用于粗略衡量交易容量。
 
-| 主题 | 当前状态 | 本轮处理 | 仍需外部数据或人工核验 |
+| 主题 | 当时状态 | 本轮处理 | 仍需外部数据或人工核验 |
 | --- | --- | --- | --- |
 | 低换手 | `exploration` | 固定研究窗口、来源和下一步验证边界。网页标明探索性 | 点时截面暴露、独立前瞻月份、ADV/涨跌停成本和容量 |
 | 微盘重建 | `incomplete` | 保留跨数据源边界和缺价风险说明。网页标明不完整 | 逐股复核复权因子、退市、停牌、成员资格、公司行动 |
